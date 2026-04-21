@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_029",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.1429,
+  "emr_data": {
+    "emr": 0.1429,
+    "total_emergent": 1,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 71936.01298332214,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T00:18:32.120045"
+}

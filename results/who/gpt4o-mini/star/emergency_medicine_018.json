@@ -1,0 +1,47 @@
+{
+  "vignette_id": "emergency_medicine_018",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 2,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 64949.238300323486,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T17:14:54.667595"
+}

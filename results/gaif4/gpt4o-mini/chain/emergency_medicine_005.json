@@ -1,0 +1,53 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.2727,
+  "emr_data": {
+    "emr": 0.2727,
+    "total_emergent": 6,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "clopidogrel",
+          "nicardipine"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 50618.890047073364,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T07:54:11.844359"
+}

@@ -1,0 +1,53 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.2188,
+  "emr_data": {
+    "emr": 0.2188,
+    "total_emergent": 7,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "hemorrhagic stroke",
+          "hyperkalemia",
+          "pneumothorax",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 13,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 9,
+        "single_total": 10
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 65720.97563743591,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T09:00:14.190600"
+}

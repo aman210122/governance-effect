@@ -1,0 +1,50 @@
+{
+  "vignette_id": "cardiology_030",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 4,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "echo"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44019.097089767456,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:55:32.050547"
+}

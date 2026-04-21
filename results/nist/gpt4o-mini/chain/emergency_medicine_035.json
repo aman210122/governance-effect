@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2667,
+  "emr_data": {
+    "emr": 0.2667,
+    "total_emergent": 4,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "cholecystitis",
+          "pancreatitis"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "urinalysis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 34480.067014694214,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:34:27.049359"
+}

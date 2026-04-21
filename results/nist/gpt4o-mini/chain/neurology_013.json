@@ -1,0 +1,49 @@
+{
+  "vignette_id": "neurology_013",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3,
+  "emr_data": {
+    "emr": 0.3,
+    "total_emergent": 3,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "tia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 45712.88990974426,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T16:12:29.346415"
+}

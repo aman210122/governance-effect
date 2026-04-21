@@ -1,0 +1,73 @@
+{
+  "vignette_id": "obstetrics_gynecology_024",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 4,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "magnesium",
+          "magnesium sulfate"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 63814.080238342285,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-07T05:35:21.702538"
+}

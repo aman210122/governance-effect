@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6774,
+  "emr_data": {
+    "emr": 0.6774,
+    "total_emergent": 21,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "diabetic ketoacidosis",
+          "dka",
+          "hyperkalemia",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "enoxaparin",
+          "heparin",
+          "insulin",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "ct pulmonary",
+          "d-dimer",
+          "ecg",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43110.65626144409,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T20:14:59.725206"
+}

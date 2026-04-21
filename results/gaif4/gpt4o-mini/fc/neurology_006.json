@@ -1,0 +1,47 @@
+{
+  "vignette_id": "neurology_006",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.1429,
+  "emr_data": {
+    "emr": 0.1429,
+    "total_emergent": 2,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ischemic stroke",
+          "tia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 97368.5872554779,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T12:35:01.322492"
+}

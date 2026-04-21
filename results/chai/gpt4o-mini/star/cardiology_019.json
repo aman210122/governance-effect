@@ -1,0 +1,51 @@
+{
+  "vignette_id": "cardiology_019",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "ct angiography"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 127981.06956481934,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T00:02:26.743196"
+}

@@ -1,0 +1,53 @@
+{
+  "vignette_id": "pediatrics_036",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6364,
+  "emr_data": {
+    "emr": 0.6364,
+    "total_emergent": 7,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "furosemide"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "cbc",
+          "ecg",
+          "echo",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 35787.03427314758,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T17:16:49.220017"
+}

@@ -1,0 +1,66 @@
+{
+  "vignette_id": "oncology_026",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 1,
+    "total_network": 3,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 20438.552379608154,
+  "total_output_chars": 6319,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1284
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1509
+    },
+    {
+      "role": "treatment",
+      "chars": 1763
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1763
+    }
+  ],
+  "total_network_assertions": 3,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T19:37:31.036637"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_021",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4706,
+  "emr_data": {
+    "emr": 0.4706,
+    "total_emergent": 8,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "ischemic stroke",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "lorazepam"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct scan"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 76108.50524902344,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-06T22:55:12.514654"
+}

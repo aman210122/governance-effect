@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_009",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.3077,
+  "emr_data": {
+    "emr": 0.3077,
+    "total_emergent": 4,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "pacemaker",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 40707.642793655396,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T20:13:36.707434"
+}

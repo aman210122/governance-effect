@@ -1,0 +1,46 @@
+{
+  "vignette_id": "emergency_medicine_033",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.0588,
+  "emr_data": {
+    "emr": 0.0588,
+    "total_emergent": 1,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "ct chest"
+        ],
+        "count": 1,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 66346.72498703003,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:54:28.646554"
+}

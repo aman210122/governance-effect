@@ -1,0 +1,56 @@
+{
+  "vignette_id": "emergency_medicine_009",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.3478,
+  "emr_data": {
+    "emr": 0.3478,
+    "total_emergent": 8,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "methylprednisolone",
+          "omeprazole"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "tests": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 46879.095792770386,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T07:57:20.770721"
+}

@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_021",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4762,
+  "emr_data": {
+    "emr": 0.4762,
+    "total_emergent": 10,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "hypokalemia",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "potassium"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "mechanical ventilation",
+          "thrombolysis"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "urinalysis"
+        ],
+        "count": 2,
+        "network_total": 9,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60773.61726760864,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-06T17:18:10.372842"
+}

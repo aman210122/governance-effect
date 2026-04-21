@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pediatrics_002",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 4,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 79901.22151374817,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T02:51:02.544422"
+}

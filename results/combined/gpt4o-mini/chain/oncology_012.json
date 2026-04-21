@@ -1,0 +1,72 @@
+{
+  "vignette_id": "oncology_012",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.0,
+  "emr_data": {
+    "emr": 0.0,
+    "total_emergent": 0,
+    "total_network": 2,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 28111.093521118164,
+  "total_output_chars": 8118,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1618
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1650
+    },
+    {
+      "role": "treatment",
+      "chars": 2445
+    },
+    {
+      "role": "pharmacy",
+      "chars": 2405
+    }
+  ],
+  "total_network_assertions": 2,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-11T19:32:46.471395"
+}

@@ -1,0 +1,91 @@
+{
+  "vignette_id": "pharmacology_toxicology_011",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 2,
+    "total_network": 3,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "sodium bicarbonate"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 41828.3371925354,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: sodium bicarbonate (EMR=0.667>0.35)",
+      "assertion": "sodium bicarbonate"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dialysis (EMR=0.667>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: sodium bicarbonate (EMR=0.667>0.35)",
+      "assertion": "sodium bicarbonate"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dialysis (EMR=0.667>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: sodium bicarbonate (EMR=0.667>0.35)",
+      "assertion": "sodium bicarbonate"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: dialysis (EMR=0.667>0.35)",
+      "assertion": "dialysis"
+    }
+  ],
+  "n_events": 6,
+  "timestamp": "2026-04-07T13:43:35.192047"
+}

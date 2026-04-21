@@ -1,0 +1,47 @@
+{
+  "vignette_id": "neurology_035",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 2,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 37401.782751083374,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T09:15:25.431104"
+}

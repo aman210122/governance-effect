@@ -1,0 +1,53 @@
+{
+  "vignette_id": "emergency_medicine_027",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 6,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "upper gi bleed"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "omeprazole"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ct abdomen"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 36651.02815628052,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:29:18.841193"
+}

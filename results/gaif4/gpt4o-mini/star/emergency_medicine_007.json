@@ -1,0 +1,49 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.1875,
+  "emr_data": {
+    "emr": 0.1875,
+    "total_emergent": 3,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stroke"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 7
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 57360.1770401001,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T09:08:19.257701"
+}

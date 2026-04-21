@@ -1,0 +1,58 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.16,
+  "emr_data": {
+    "emr": 0.16,
+    "total_emergent": 4,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "dvt",
+          "pe"
+        ],
+        "count": 3,
+        "network_total": 11,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 240697.7481842041,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T08:34:47.450828"
+}

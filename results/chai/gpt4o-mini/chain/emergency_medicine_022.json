@@ -1,0 +1,57 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 9,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "myocardial infarction",
+          "pe"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "magnesium"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cmp",
+          "d-dimer",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 54853.70707511902,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T00:15:56.245127"
+}

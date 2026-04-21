@@ -1,0 +1,50 @@
+{
+  "vignette_id": "oncology_017",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 3,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 97142.36044883728,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:09:05.896702"
+}

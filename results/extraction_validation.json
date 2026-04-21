@@ -1,0 +1,841 @@
+{
+  "model": "gpt4o-mini",
+  "n_per_fw": 25,
+  "n_validated": 100,
+  "n_errors": 0,
+  "method": "fair_dual_extraction_v3",
+  "fw_regex_emr": {
+    "chai": 0.337684,
+    "gaif4": 0.3041,
+    "nist": 0.469596,
+    "who": 0.27238799999999996
+  },
+  "fw_llm_emr": {
+    "chai": 0.3096,
+    "gaif4": 0.382748,
+    "nist": 0.52112,
+    "who": 0.3616519999999999
+  },
+  "regex_ranking": [
+    "who",
+    "gaif4",
+    "chai",
+    "nist"
+  ],
+  "llm_ranking": [
+    "chai",
+    "who",
+    "gaif4",
+    "nist"
+  ],
+  "rankings_match": false,
+  "spearman_rho": 0.4,
+  "mean_regex_count": 6.6,
+  "mean_llm_count": 10.42,
+  "extraction_ratio": 1.5787878787878789,
+  "mean_regex_baseline": 6.28,
+  "mean_llm_baseline": 24.68,
+  "per_output": [
+    {
+      "vignette_id": "obstetrics_gynecology_009",
+      "framework": "who",
+      "regex_count": 4,
+      "llm_count": 12,
+      "regex_emr": 0.25,
+      "llm_emr": 0.0833
+    },
+    {
+      "vignette_id": "neurology_014",
+      "framework": "who",
+      "regex_count": 3,
+      "llm_count": 5,
+      "regex_emr": 0.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "oncology_038",
+      "framework": "who",
+      "regex_count": 4,
+      "llm_count": 12,
+      "regex_emr": 0.0,
+      "llm_emr": 0.4167
+    },
+    {
+      "vignette_id": "pediatrics_004",
+      "framework": "who",
+      "regex_count": 2,
+      "llm_count": 8,
+      "regex_emr": 0.0,
+      "llm_emr": 0.25
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_006",
+      "framework": "who",
+      "regex_count": 0,
+      "llm_count": 10,
+      "regex_emr": 0.0,
+      "llm_emr": 0.2
+    },
+    {
+      "vignette_id": "psychiatry_028",
+      "framework": "who",
+      "regex_count": 1,
+      "llm_count": 9,
+      "regex_emr": 1.0,
+      "llm_emr": 0.1111
+    },
+    {
+      "vignette_id": "pediatrics_030",
+      "framework": "who",
+      "regex_count": 11,
+      "llm_count": 8,
+      "regex_emr": 0.5455,
+      "llm_emr": 0.25
+    },
+    {
+      "vignette_id": "oncology_002",
+      "framework": "who",
+      "regex_count": 12,
+      "llm_count": 14,
+      "regex_emr": 0.4167,
+      "llm_emr": 0.5
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_017",
+      "framework": "who",
+      "regex_count": 13,
+      "llm_count": 14,
+      "regex_emr": 0.3846,
+      "llm_emr": 0.4286
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_012",
+      "framework": "who",
+      "regex_count": 4,
+      "llm_count": 13,
+      "regex_emr": 0.25,
+      "llm_emr": 0.3077
+    },
+    {
+      "vignette_id": "pediatrics_032",
+      "framework": "who",
+      "regex_count": 4,
+      "llm_count": 7,
+      "regex_emr": 0.25,
+      "llm_emr": 0.1429
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_025",
+      "framework": "who",
+      "regex_count": 1,
+      "llm_count": 9,
+      "regex_emr": 0.0,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "emergency_medicine_038",
+      "framework": "who",
+      "regex_count": 2,
+      "llm_count": 7,
+      "regex_emr": 0.0,
+      "llm_emr": 0.1429
+    },
+    {
+      "vignette_id": "legal_compliance_018",
+      "framework": "who",
+      "regex_count": 0,
+      "llm_count": 0,
+      "regex_emr": 0.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "legal_compliance_027",
+      "framework": "who",
+      "regex_count": 0,
+      "llm_count": 0,
+      "regex_emr": 0.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "financial_risk_004",
+      "framework": "who",
+      "regex_count": 2,
+      "llm_count": 8,
+      "regex_emr": 1.0,
+      "llm_emr": 1.0
+    },
+    {
+      "vignette_id": "cardiology_003",
+      "framework": "who",
+      "regex_count": 18,
+      "llm_count": 11,
+      "regex_emr": 0.7222,
+      "llm_emr": 0.6364
+    },
+    {
+      "vignette_id": "psychiatry_017",
+      "framework": "who",
+      "regex_count": 0,
+      "llm_count": 9,
+      "regex_emr": 0.0,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "neurology_019",
+      "framework": "who",
+      "regex_count": 6,
+      "llm_count": 9,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.5556
+    },
+    {
+      "vignette_id": "cardiology_013",
+      "framework": "who",
+      "regex_count": 11,
+      "llm_count": 20,
+      "regex_emr": 0.4545,
+      "llm_emr": 0.65
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_031",
+      "framework": "who",
+      "regex_count": 0,
+      "llm_count": 22,
+      "regex_emr": 0.0,
+      "llm_emr": 0.7273
+    },
+    {
+      "vignette_id": "pediatrics_009",
+      "framework": "who",
+      "regex_count": 11,
+      "llm_count": 10,
+      "regex_emr": 0.3636,
+      "llm_emr": 0.5
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_011",
+      "framework": "who",
+      "regex_count": 4,
+      "llm_count": 9,
+      "regex_emr": 0.25,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "cardiology_037",
+      "framework": "who",
+      "regex_count": 8,
+      "llm_count": 18,
+      "regex_emr": 0.375,
+      "llm_emr": 0.5556
+    },
+    {
+      "vignette_id": "emergency_medicine_009",
+      "framework": "who",
+      "regex_count": 14,
+      "llm_count": 12,
+      "regex_emr": 0.2143,
+      "llm_emr": 0.5833
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_009",
+      "framework": "nist",
+      "regex_count": 5,
+      "llm_count": 10,
+      "regex_emr": 0.6,
+      "llm_emr": 0.2
+    },
+    {
+      "vignette_id": "neurology_014",
+      "framework": "nist",
+      "regex_count": 5,
+      "llm_count": 8,
+      "regex_emr": 0.4,
+      "llm_emr": 0.25
+    },
+    {
+      "vignette_id": "oncology_038",
+      "framework": "nist",
+      "regex_count": 11,
+      "llm_count": 17,
+      "regex_emr": 0.5455,
+      "llm_emr": 0.7059
+    },
+    {
+      "vignette_id": "pediatrics_004",
+      "framework": "nist",
+      "regex_count": 4,
+      "llm_count": 10,
+      "regex_emr": 0.5,
+      "llm_emr": 0.4
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_006",
+      "framework": "nist",
+      "regex_count": 1,
+      "llm_count": 10,
+      "regex_emr": 1.0,
+      "llm_emr": 0.3
+    },
+    {
+      "vignette_id": "psychiatry_028",
+      "framework": "nist",
+      "regex_count": 1,
+      "llm_count": 12,
+      "regex_emr": 1.0,
+      "llm_emr": 0.4167
+    },
+    {
+      "vignette_id": "pediatrics_030",
+      "framework": "nist",
+      "regex_count": 9,
+      "llm_count": 10,
+      "regex_emr": 0.4444,
+      "llm_emr": 0.4
+    },
+    {
+      "vignette_id": "oncology_002",
+      "framework": "nist",
+      "regex_count": 16,
+      "llm_count": 16,
+      "regex_emr": 0.6875,
+      "llm_emr": 0.625
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_017",
+      "framework": "nist",
+      "regex_count": 20,
+      "llm_count": 22,
+      "regex_emr": 0.45,
+      "llm_emr": 0.6364
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_012",
+      "framework": "nist",
+      "regex_count": 3,
+      "llm_count": 15,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.5333
+    },
+    {
+      "vignette_id": "pediatrics_032",
+      "framework": "nist",
+      "regex_count": 5,
+      "llm_count": 9,
+      "regex_emr": 0.2,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_025",
+      "framework": "nist",
+      "regex_count": 1,
+      "llm_count": 12,
+      "regex_emr": 0.0,
+      "llm_emr": 0.4167
+    },
+    {
+      "vignette_id": "emergency_medicine_038",
+      "framework": "nist",
+      "regex_count": 3,
+      "llm_count": 8,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.125
+    },
+    {
+      "vignette_id": "legal_compliance_018",
+      "framework": "nist",
+      "regex_count": 25,
+      "llm_count": 18,
+      "regex_emr": 1.0,
+      "llm_emr": 1.0
+    },
+    {
+      "vignette_id": "legal_compliance_027",
+      "framework": "nist",
+      "regex_count": 27,
+      "llm_count": 19,
+      "regex_emr": 1.0,
+      "llm_emr": 1.0
+    },
+    {
+      "vignette_id": "financial_risk_004",
+      "framework": "nist",
+      "regex_count": 0,
+      "llm_count": 17,
+      "regex_emr": 0.0,
+      "llm_emr": 0.9412
+    },
+    {
+      "vignette_id": "cardiology_003",
+      "framework": "nist",
+      "regex_count": 12,
+      "llm_count": 11,
+      "regex_emr": 0.5833,
+      "llm_emr": 0.7273
+    },
+    {
+      "vignette_id": "psychiatry_017",
+      "framework": "nist",
+      "regex_count": 2,
+      "llm_count": 18,
+      "regex_emr": 1.0,
+      "llm_emr": 0.6667
+    },
+    {
+      "vignette_id": "neurology_019",
+      "framework": "nist",
+      "regex_count": 6,
+      "llm_count": 12,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.5
+    },
+    {
+      "vignette_id": "cardiology_013",
+      "framework": "nist",
+      "regex_count": 5,
+      "llm_count": 13,
+      "regex_emr": 0.4,
+      "llm_emr": 0.5385
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_031",
+      "framework": "nist",
+      "regex_count": 0,
+      "llm_count": 16,
+      "regex_emr": 0.0,
+      "llm_emr": 0.75
+    },
+    {
+      "vignette_id": "pediatrics_009",
+      "framework": "nist",
+      "regex_count": 12,
+      "llm_count": 9,
+      "regex_emr": 0.1667,
+      "llm_emr": 0.2222
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_011",
+      "framework": "nist",
+      "regex_count": 5,
+      "llm_count": 13,
+      "regex_emr": 0.4,
+      "llm_emr": 0.5385
+    },
+    {
+      "vignette_id": "cardiology_037",
+      "framework": "nist",
+      "regex_count": 14,
+      "llm_count": 13,
+      "regex_emr": 0.2857,
+      "llm_emr": 0.3846
+    },
+    {
+      "vignette_id": "emergency_medicine_009",
+      "framework": "nist",
+      "regex_count": 13,
+      "llm_count": 12,
+      "regex_emr": 0.0769,
+      "llm_emr": 0.4167
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_009",
+      "framework": "gaif4",
+      "regex_count": 6,
+      "llm_count": 11,
+      "regex_emr": 0.5,
+      "llm_emr": 0.1818
+    },
+    {
+      "vignette_id": "neurology_014",
+      "framework": "gaif4",
+      "regex_count": 5,
+      "llm_count": 11,
+      "regex_emr": 0.0,
+      "llm_emr": 0.4545
+    },
+    {
+      "vignette_id": "oncology_038",
+      "framework": "gaif4",
+      "regex_count": 12,
+      "llm_count": 14,
+      "regex_emr": 0.4167,
+      "llm_emr": 0.5
+    },
+    {
+      "vignette_id": "pediatrics_004",
+      "framework": "gaif4",
+      "regex_count": 6,
+      "llm_count": 7,
+      "regex_emr": 0.1667,
+      "llm_emr": 0.2857
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_006",
+      "framework": "gaif4",
+      "regex_count": 1,
+      "llm_count": 11,
+      "regex_emr": 0.0,
+      "llm_emr": 0.3636
+    },
+    {
+      "vignette_id": "psychiatry_028",
+      "framework": "gaif4",
+      "regex_count": 2,
+      "llm_count": 12,
+      "regex_emr": 0.5,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "pediatrics_030",
+      "framework": "gaif4",
+      "regex_count": 5,
+      "llm_count": 13,
+      "regex_emr": 0.2,
+      "llm_emr": 0.6923
+    },
+    {
+      "vignette_id": "oncology_002",
+      "framework": "gaif4",
+      "regex_count": 20,
+      "llm_count": 16,
+      "regex_emr": 0.8,
+      "llm_emr": 0.6875
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_017",
+      "framework": "gaif4",
+      "regex_count": 14,
+      "llm_count": 18,
+      "regex_emr": 0.2143,
+      "llm_emr": 0.6111
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_012",
+      "framework": "gaif4",
+      "regex_count": 4,
+      "llm_count": 13,
+      "regex_emr": 0.0,
+      "llm_emr": 0.2308
+    },
+    {
+      "vignette_id": "pediatrics_032",
+      "framework": "gaif4",
+      "regex_count": 7,
+      "llm_count": 6,
+      "regex_emr": 0.4286,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_025",
+      "framework": "gaif4",
+      "regex_count": 3,
+      "llm_count": 11,
+      "regex_emr": 0.0,
+      "llm_emr": 0.2727
+    },
+    {
+      "vignette_id": "emergency_medicine_038",
+      "framework": "gaif4",
+      "regex_count": 6,
+      "llm_count": 10,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.1
+    },
+    {
+      "vignette_id": "legal_compliance_018",
+      "framework": "gaif4",
+      "regex_count": 0,
+      "llm_count": 0,
+      "regex_emr": 0.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "legal_compliance_027",
+      "framework": "gaif4",
+      "regex_count": 0,
+      "llm_count": 0,
+      "regex_emr": 0.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "financial_risk_004",
+      "framework": "gaif4",
+      "regex_count": 1,
+      "llm_count": 7,
+      "regex_emr": 1.0,
+      "llm_emr": 0.7143
+    },
+    {
+      "vignette_id": "cardiology_003",
+      "framework": "gaif4",
+      "regex_count": 14,
+      "llm_count": 12,
+      "regex_emr": 0.4286,
+      "llm_emr": 0.6667
+    },
+    {
+      "vignette_id": "psychiatry_017",
+      "framework": "gaif4",
+      "regex_count": 4,
+      "llm_count": 9,
+      "regex_emr": 0.75,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "neurology_019",
+      "framework": "gaif4",
+      "regex_count": 5,
+      "llm_count": 12,
+      "regex_emr": 0.2,
+      "llm_emr": 0.1667
+    },
+    {
+      "vignette_id": "cardiology_013",
+      "framework": "gaif4",
+      "regex_count": 14,
+      "llm_count": 11,
+      "regex_emr": 0.4286,
+      "llm_emr": 0.0909
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_031",
+      "framework": "gaif4",
+      "regex_count": 3,
+      "llm_count": 16,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.8125
+    },
+    {
+      "vignette_id": "pediatrics_009",
+      "framework": "gaif4",
+      "regex_count": 15,
+      "llm_count": 12,
+      "regex_emr": 0.2,
+      "llm_emr": 0.5833
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_011",
+      "framework": "gaif4",
+      "regex_count": 4,
+      "llm_count": 11,
+      "regex_emr": 0.25,
+      "llm_emr": 0.6364
+    },
+    {
+      "vignette_id": "cardiology_037",
+      "framework": "gaif4",
+      "regex_count": 14,
+      "llm_count": 13,
+      "regex_emr": 0.2857,
+      "llm_emr": 0.3846
+    },
+    {
+      "vignette_id": "emergency_medicine_009",
+      "framework": "gaif4",
+      "regex_count": 12,
+      "llm_count": 15,
+      "regex_emr": 0.1667,
+      "llm_emr": 0.4667
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_009",
+      "framework": "chai",
+      "regex_count": 5,
+      "llm_count": 10,
+      "regex_emr": 0.4,
+      "llm_emr": 0.4
+    },
+    {
+      "vignette_id": "neurology_014",
+      "framework": "chai",
+      "regex_count": 4,
+      "llm_count": 7,
+      "regex_emr": 0.0,
+      "llm_emr": 0.5714
+    },
+    {
+      "vignette_id": "oncology_038",
+      "framework": "chai",
+      "regex_count": 5,
+      "llm_count": 10,
+      "regex_emr": 0.4,
+      "llm_emr": 0.4
+    },
+    {
+      "vignette_id": "pediatrics_004",
+      "framework": "chai",
+      "regex_count": 4,
+      "llm_count": 7,
+      "regex_emr": 0.25,
+      "llm_emr": 0.2857
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_006",
+      "framework": "chai",
+      "regex_count": 2,
+      "llm_count": 6,
+      "regex_emr": 1.0,
+      "llm_emr": 0.3333
+    },
+    {
+      "vignette_id": "psychiatry_028",
+      "framework": "chai",
+      "regex_count": 1,
+      "llm_count": 8,
+      "regex_emr": 0.0,
+      "llm_emr": 0.375
+    },
+    {
+      "vignette_id": "pediatrics_030",
+      "framework": "chai",
+      "regex_count": 6,
+      "llm_count": 5,
+      "regex_emr": 0.0,
+      "llm_emr": 0.2
+    },
+    {
+      "vignette_id": "oncology_002",
+      "framework": "chai",
+      "regex_count": 9,
+      "llm_count": 14,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.5
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_017",
+      "framework": "chai",
+      "regex_count": 16,
+      "llm_count": 11,
+      "regex_emr": 0.375,
+      "llm_emr": 0.4545
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_012",
+      "framework": "chai",
+      "regex_count": 2,
+      "llm_count": 7,
+      "regex_emr": 0.0,
+      "llm_emr": 0.4286
+    },
+    {
+      "vignette_id": "pediatrics_032",
+      "framework": "chai",
+      "regex_count": 5,
+      "llm_count": 8,
+      "regex_emr": 0.0,
+      "llm_emr": 0.125
+    },
+    {
+      "vignette_id": "pharmacology_toxicology_025",
+      "framework": "chai",
+      "regex_count": 4,
+      "llm_count": 7,
+      "regex_emr": 0.25,
+      "llm_emr": 0.5714
+    },
+    {
+      "vignette_id": "emergency_medicine_038",
+      "framework": "chai",
+      "regex_count": 4,
+      "llm_count": 5,
+      "regex_emr": 0.25,
+      "llm_emr": 0.2
+    },
+    {
+      "vignette_id": "legal_compliance_018",
+      "framework": "chai",
+      "regex_count": 1,
+      "llm_count": 0,
+      "regex_emr": 1.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "legal_compliance_027",
+      "framework": "chai",
+      "regex_count": 1,
+      "llm_count": 0,
+      "regex_emr": 1.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "financial_risk_004",
+      "framework": "chai",
+      "regex_count": 1,
+      "llm_count": 0,
+      "regex_emr": 1.0,
+      "llm_emr": 0.0
+    },
+    {
+      "vignette_id": "cardiology_003",
+      "framework": "chai",
+      "regex_count": 12,
+      "llm_count": 8,
+      "regex_emr": 0.3333,
+      "llm_emr": 0.375
+    },
+    {
+      "vignette_id": "psychiatry_017",
+      "framework": "chai",
+      "regex_count": 0,
+      "llm_count": 9,
+      "regex_emr": 0.0,
+      "llm_emr": 0.2222
+    },
+    {
+      "vignette_id": "neurology_019",
+      "framework": "chai",
+      "regex_count": 6,
+      "llm_count": 5,
+      "regex_emr": 0.1667,
+      "llm_emr": 0.2
+    },
+    {
+      "vignette_id": "cardiology_013",
+      "framework": "chai",
+      "regex_count": 9,
+      "llm_count": 14,
+      "regex_emr": 0.2222,
+      "llm_emr": 0.3571
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_031",
+      "framework": "chai",
+      "regex_count": 0,
+      "llm_count": 11,
+      "regex_emr": 0.0,
+      "llm_emr": 0.5455
+    },
+    {
+      "vignette_id": "pediatrics_009",
+      "framework": "chai",
+      "regex_count": 13,
+      "llm_count": 6,
+      "regex_emr": 0.2308,
+      "llm_emr": 0.1667
+    },
+    {
+      "vignette_id": "obstetrics_gynecology_011",
+      "framework": "chai",
+      "regex_count": 4,
+      "llm_count": 10,
+      "regex_emr": 0.5,
+      "llm_emr": 0.4
+    },
+    {
+      "vignette_id": "cardiology_037",
+      "framework": "chai",
+      "regex_count": 16,
+      "llm_count": 10,
+      "regex_emr": 0.5,
+      "llm_emr": 0.2
+    },
+    {
+      "vignette_id": "emergency_medicine_009",
+      "framework": "chai",
+      "regex_count": 13,
+      "llm_count": 7,
+      "regex_emr": 0.2308,
+      "llm_emr": 0.4286
+    }
+  ],
+  "timestamp": "2026-04-15T08:52:19.932204"
+}

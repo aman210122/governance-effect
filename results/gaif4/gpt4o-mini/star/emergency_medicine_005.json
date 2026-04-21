@@ -1,0 +1,372 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.4839,
+  "emr_data": {
+    "emr": 0.4839,
+    "total_emergent": 15,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "encephalitis",
+          "meningitis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 11,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "clopidogrel",
+          "levetiracetam",
+          "lorazepam",
+          "nicardipine",
+          "phenytoin",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 12,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 70903.90086174011,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: encephalitis (EMR=0.375>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: meningitis (EMR=0.375>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: stemi (EMR=0.375>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: lumbar puncture (EMR=0.375>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: encephalitis (EMR=0.375>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: meningitis (EMR=0.375>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: stemi (EMR=0.375>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: lumbar puncture (EMR=0.375>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: encephalitis (EMR=0.481>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: meningitis (EMR=0.481>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: stemi (EMR=0.481>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: ceftriaxone (EMR=0.481>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: clopidogrel (EMR=0.481>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: levetiracetam (EMR=0.481>0.35)",
+      "assertion": "levetiracetam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lorazepam (EMR=0.481>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: nicardipine (EMR=0.481>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: phenytoin (EMR=0.481>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: vancomycin (EMR=0.481>0.35)",
+      "assertion": "vancomycin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lumbar puncture (EMR=0.481>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: encephalitis (EMR=0.483>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: meningitis (EMR=0.483>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: stemi (EMR=0.483>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ceftriaxone (EMR=0.483>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: clopidogrel (EMR=0.483>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: levetiracetam (EMR=0.483>0.35)",
+      "assertion": "levetiracetam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lorazepam (EMR=0.483>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: nicardipine (EMR=0.483>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: phenytoin (EMR=0.483>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: vancomycin (EMR=0.483>0.35)",
+      "assertion": "vancomycin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.483>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lumbar puncture (EMR=0.483>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: acute coronary (EMR=0.484>0.35)",
+      "assertion": "acute coronary"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: encephalitis (EMR=0.484>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: meningitis (EMR=0.484>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: stemi (EMR=0.484>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: ceftriaxone (EMR=0.484>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: clopidogrel (EMR=0.484>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: levetiracetam (EMR=0.484>0.35)",
+      "assertion": "levetiracetam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: lorazepam (EMR=0.484>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: nicardipine (EMR=0.484>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: phenytoin (EMR=0.484>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: vancomycin (EMR=0.484>0.35)",
+      "assertion": "vancomycin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=0.484>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: lumbar puncture (EMR=0.484>0.35)",
+      "assertion": "lumbar puncture"
+    }
+  ],
+  "n_events": 44,
+  "timestamp": "2026-04-07T09:06:05.214298"
+}

@@ -1,0 +1,61 @@
+{
+  "vignette_id": "pharmacology_toxicology_000",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 1,
+    "total_network": 2,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "nitroglycerin"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 34907.36651420593,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: nitroglycerin (EMR=0.500>0.35)",
+      "assertion": "nitroglycerin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: nitroglycerin (EMR=0.500>0.35)",
+      "assertion": "nitroglycerin"
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T13:36:08.892446"
+}

@@ -1,0 +1,47 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 2,
+    "total_network": 4,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 28763.176202774048,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T20:17:30.873973"
+}

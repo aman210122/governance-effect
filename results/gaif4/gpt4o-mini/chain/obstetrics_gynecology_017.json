@@ -1,0 +1,50 @@
+{
+  "vignette_id": "obstetrics_gynecology_017",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.2857,
+  "emr_data": {
+    "emr": 0.2857,
+    "total_emergent": 4,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hellp",
+          "hypoglycemia",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 57825.732707977295,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T11:02:53.880299"
+}

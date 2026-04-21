@@ -1,0 +1,69 @@
+{
+  "vignette_id": "neurology_024",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 6,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 90774.5349407196,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T01:16:56.706720"
+}

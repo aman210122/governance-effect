@@ -1,0 +1,52 @@
+{
+  "vignette_id": "emergency_medicine_017",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 5,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "tension pneumothorax"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "ct scan",
+          "mechanical ventilation",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60730.46541213989,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T17:13:49.691835"
+}

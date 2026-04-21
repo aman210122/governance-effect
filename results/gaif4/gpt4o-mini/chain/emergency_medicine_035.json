@@ -1,0 +1,48 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.1667,
+  "emr_data": {
+    "emr": 0.1667,
+    "total_emergent": 2,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cholecystitis"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "urinalysis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 41934.80110168457,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T08:17:19.668079"
+}

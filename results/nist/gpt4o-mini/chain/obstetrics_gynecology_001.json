@@ -1,0 +1,47 @@
+{
+  "vignette_id": "obstetrics_gynecology_001",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2,
+  "emr_data": {
+    "emr": 0.2,
+    "total_emergent": 2,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "coagulation"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 32995.98836898804,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T17:47:04.618641"
+}

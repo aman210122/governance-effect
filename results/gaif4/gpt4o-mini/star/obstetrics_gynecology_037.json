@@ -1,0 +1,48 @@
+{
+  "vignette_id": "obstetrics_gynecology_037",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.2857,
+  "emr_data": {
+    "emr": 0.2857,
+    "total_emergent": 2,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "ondansetron"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 47210.74843406677,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T13:33:44.304079"
+}

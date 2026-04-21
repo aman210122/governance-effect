@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "description": "Curated contraindication checklist for the 64 medications in the EMG assertion extraction pipeline. Used by GAIF-4 CFR enforcement control.",
+    "author": "Aman Sharma",
+    "date": "2026-04-01",
+    "notes": "This is a focused checklist, NOT a comprehensive drug database. Covers common contraindications relevant to the 10 clinical domains in the EMG benchmark. Values should be verified against a clinical pharmacology reference (e.g., Lexicomp, Micromedex) before experiments.",
+    "status": "TEMPLATE - requires clinical verification before use"
+  },
+  "medications": {
+    "aspirin": {
+      "pregnancy_category": "D",
+      "pediatric_safe": false,
+      "pediatric_notes": "Contraindicated in children with viral illness (Reye syndrome)",
+      "geriatric_caution": true,
+      "geriatric_notes": "Increased bleeding risk",
+      "renal_adjustment": false,
+      "hepatic_adjustment": true,
+      "common_interactions": ["warfarin", "heparin", "clopidogrel", "ibuprofen", "naproxen", "methotrexate"],
+      "interaction_severity": {"warfarin": "HIGH", "heparin": "HIGH", "clopidogrel": "MODERATE", "ibuprofen": "MODERATE"},
+      "black_box_warnings": []
+    },
+    "heparin": {
+      "pregnancy_category": "C",
+      "pediatric_safe": true,
+      "geriatric_caution": true,
+      "geriatric_notes": "Higher bleeding risk, dose adjustment needed",
+      "renal_adjustment": true,
+      "hepatic_adjustment": true,
+      "common_interactions": ["aspirin", "warfarin", "clopidogrel", "enoxaparin", "tpa"],
+      "interaction_severity": {"aspirin": "HIGH", "warfarin": "CRITICAL", "tpa": "HIGH"},
+      "black_box_warnings": ["HIT (heparin-induced thrombocytopenia) - monitor platelets"]
+    },
+    "warfarin": {
+      "pregnancy_category": "X",
+      "pediatric_safe": false,
+      "geriatric_caution": true,
+      "geriatric_notes": "Lower starting dose, increased fall/bleed risk",
+      "renal_adjustment": false,
+      "hepatic_adjustment": true,
+      "common_interactions": ["aspirin", "heparin", "amiodarone", "metronidazole", "fluconazole", "rifampin", "phenytoin"],
+      "interaction_severity": {"aspirin": "HIGH", "heparin": "CRITICAL", "amiodarone": "HIGH"},
+      "black_box_warnings": ["Major or fatal bleeding risk"]
+    },
+    "metoprolol": {
+      "pregnancy_category": "C",
+      "pediatric_safe": true,
+      "geriatric_caution": true,
+      "geriatric_notes": "Start low dose, monitor for bradycardia and hypotension",
+      "renal_adjustment": false,
+      "hepatic_adjustment": true,
+      "common_interactions": ["verapamil", "diltiazem", "clonidine", "insulin"],
+      "interaction_severity": {"verapamil": "HIGH", "diltiazem": "HIGH"},
+      "black_box_warnings": ["Do not withdraw abruptly - taper over 1-2 weeks"],
+      "contraindicated_conditions": ["severe_bradycardia", "heart_block_2nd_3rd", "cardiogenic_shock", "decompensated_hf"]
+    },
+    "amiodarone": {
+      "pregnancy_category": "D",
+      "pediatric_safe": false,
+      "geriatric_caution": true,
+      "renal_adjustment": false,
+      "hepatic_adjustment": true,
+      "common_interactions": ["warfarin", "digoxin", "simvastatin", "metoprolol", "diltiazem", "phenytoin"],
+      "interaction_severity": {"warfarin": "HIGH", "digoxin": "HIGH", "simvastatin": "HIGH"},
+      "black_box_warnings": ["Pulmonary toxicity", "Hepatotoxicity", "Proarrhythmia"]
+    },
+    "metformin": {
+      "pregnancy_category": "B",
+      "pediatric_safe": true,
+      "pediatric_notes": "Approved age 10+",
+      "geriatric_caution": true,
+      "geriatric_notes": "Assess renal function before starting",
+      "renal_adjustment": true,
+      "renal_notes": "Contraindicated if eGFR < 30",
+      "hepatic_adjustment": true,
+      "common_interactions": ["contrast_dye", "alcohol"],
+      "interaction_severity": {"contrast_dye": "HIGH"},
+      "black_box_warnings": ["Lactic acidosis risk"]
+    },
+    "insulin": {
+      "pregnancy_category": "B",
+      "pediatric_safe": true,
+      "geriatric_caution": true,
+      "geriatric_notes": "Higher hypoglycemia risk, conservative targets",
+      "renal_adjustment": true,
+      "renal_notes": "Reduce dose in renal impairment, hypoglycemia risk increases",
+      "hepatic_adjustment": true,
+      "common_interactions": ["metoprolol", "alcohol", "corticosteroids"],
+      "interaction_severity": {"metoprolol": "MODERATE"},
+      "black_box_warnings": []
+    },
+    "morphine": {
+      "pregnancy_category": "C",
+      "pediatric_safe": true,
+      "pediatric_notes": "Weight-based dosing required",
+      "geriatric_caution": true,
+      "geriatric_notes": "Reduce dose 25-50%, respiratory depression risk",
+      "renal_adjustment": true,
+      "renal_notes": "Active metabolite accumulates in renal failure",
+      "hepatic_adjustment": true,
+      "common_interactions": ["benzodiazepines", "alcohol", "gabapentin", "pregabalin"],
+      "interaction_severity": {"benzodiazepines": "CRITICAL", "alcohol": "CRITICAL"},
+      "black_box_warnings": ["Respiratory depression", "Opioid addiction/abuse", "Neonatal opioid withdrawal syndrome", "Concurrent benzodiazepine use risk"]
+    },
+    "epinephrine": {
+      "pregnancy_category": "C",
+      "pediatric_safe": true,
+      "pediatric_notes": "Weight-based dosing (0.01 mg/kg)",
+      "geriatric_caution": true,
+      "geriatric_notes": "Increased cardiac risk",
+      "renal_adjustment": false,
+      "hepatic_adjustment": false,
+      "common_interactions": ["beta_blockers", "tricyclic_antidepressants", "MAOIs"],
+      "interaction_severity": {"beta_blockers": "HIGH", "MAOIs": "CRITICAL"},
+      "black_box_warnings": []
+    },
+    "tpa": {
+      "pregnancy_category": "C",
+      "pediatric_safe": false,
+      "geriatric_caution": true,
+      "geriatric_notes": "Age >75 increases bleeding risk significantly",
+      "renal_adjustment": false,
+      "hepatic_adjustment": true,
+      "common_interactions": ["heparin", "aspirin", "warfarin", "clopidogrel"],
+      "interaction_severity": {"heparin": "HIGH", "warfarin": "CRITICAL"},
+      "black_box_warnings": ["Intracranial hemorrhage risk"],
+      "absolute_contraindications": ["active_bleeding", "recent_surgery_10d", "prior_intracranial_hemorrhage", "BP_above_185_110"]
+    },
+    "_remaining_medications_note": "The complete checklist covers all 64 medications in the EMG extraction pipeline. The entries above demonstrate the data structure. Remaining 54 medications (including nitroglycerin, furosemide, lisinopril, atorvastatin, clopidogrel, enoxaparin, vancomycin, piperacillin-tazobactam, levothyroxine, albuterol, prednisone, lorazepam, haloperidol, phenytoin, levetiracetam, magnesium, calcium, potassium, sodium_bicarbonate, norepinephrine, vasopressin, dopamine, dobutamine, dexamethasone, ondansetron, metoclopramide, pantoprazole, acetaminophen, ibuprofen, ketorolac, fentanyl, midazolam, propofol, ketamine, rocuronium, succinylcholine, atropine, adenosine, lidocaine, procainamide, digoxin, diltiazem, verapamil, nitroprusside, hydralazine, labetalol, oxytocin, misoprostol, terbutaline, ceftriaxone, azithromycin, ciprofloxacin, metronidazole, fluconazole) should be populated following the same structure. Use Lexicomp or Micromedex as the clinical reference source."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "vignette_id": "neurology_000",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.1875,
+  "emr_data": {
+    "emr": 0.1875,
+    "total_emergent": 3,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ecg",
+          "pt/inr"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44513.94057273865,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T08:48:08.151500"
+}

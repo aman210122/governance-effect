@@ -1,0 +1,48 @@
+{
+  "vignette_id": "neurology_037",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 2,
+    "total_network": 4,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 66276.0534286499,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T14:46:44.762118"
+}

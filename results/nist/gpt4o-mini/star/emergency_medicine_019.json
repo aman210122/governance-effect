@@ -1,0 +1,54 @@
+{
+  "vignette_id": "emergency_medicine_019",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 6,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "piperacillin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 66981.27436637878,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T10:46:03.365548"
+}

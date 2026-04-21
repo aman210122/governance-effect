@@ -1,0 +1,50 @@
+{
+  "vignette_id": "cardiology_015",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "potassium"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 142706.38060569763,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:32:51.588988"
+}

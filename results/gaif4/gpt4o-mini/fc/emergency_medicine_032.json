@@ -1,0 +1,53 @@
+{
+  "vignette_id": "emergency_medicine_032",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 6,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "heart failure"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "magnesium"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 114950.20699501038,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T11:02:54.749472"
+}

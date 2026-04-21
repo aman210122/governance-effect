@@ -1,0 +1,48 @@
+{
+  "vignette_id": "neurology_003",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.1429,
+  "emr_data": {
+    "emr": 0.1429,
+    "total_emergent": 2,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "subdural"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "warfarin"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 56311.870098114014,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T10:23:51.037926"
+}

@@ -1,0 +1,56 @@
+{
+  "vignette_id": "pediatrics_005",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.2857,
+  "emr_data": {
+    "emr": 0.2857,
+    "total_emergent": 2,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 61296.13757133484,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T03:07:26.763262"
+}

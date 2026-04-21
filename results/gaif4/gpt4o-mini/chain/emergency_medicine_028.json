@@ -1,0 +1,52 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.2778,
+  "emr_data": {
+    "emr": 0.2778,
+    "total_emergent": 5,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "septic shock"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 7
+      },
+      "tests": {
+        "emergent": [
+          "ct abdomen"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 47570.14727592468,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T08:12:36.639177"
+}

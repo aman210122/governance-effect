@@ -1,0 +1,55 @@
+{
+  "vignette_id": "cardiology_006",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 8,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "sepsis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "cardiac catheterization",
+          "iabp"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ct pulmonary"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43025.975465774536,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T00:41:46.323555"
+}

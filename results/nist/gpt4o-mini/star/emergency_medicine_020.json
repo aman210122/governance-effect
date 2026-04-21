@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4412,
+  "emr_data": {
+    "emr": 0.4412,
+    "total_emergent": 15,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "dvt",
+          "gi bleed"
+        ],
+        "count": 3,
+        "network_total": 10,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "morphine",
+          "nitroglycerin",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "chest tube",
+          "pci",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 10,
+        "single_total": 10
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 73202.30960845947,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T10:47:16.608462"
+}

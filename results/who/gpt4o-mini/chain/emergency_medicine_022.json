@@ -1,0 +1,57 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.55,
+  "emr_data": {
+    "emr": 0.55,
+    "total_emergent": 11,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypoglycemia",
+          "myocardial infarction",
+          "pe",
+          "sepsis",
+          "septic shock"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "cbc",
+          "lactate",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 34682.83486366272,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T20:21:31.961712"
+}

@@ -1,0 +1,144 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.3529,
+  "emr_data": {
+    "emr": 0.3529,
+    "total_emergent": 12,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "heart failure"
+        ],
+        "count": 2,
+        "network_total": 10,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "metoprolol",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "chest tube",
+          "pci",
+          "pericardiocentesis",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 9,
+        "single_total": 10
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 59688.406467437744,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: aortic dissection (EMR=0.353>0.35)",
+      "assertion": "aortic dissection"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: heart failure (EMR=0.353>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: aspirin (EMR=0.353>0.35)",
+      "assertion": "aspirin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: clopidogrel (EMR=0.353>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: enoxaparin (EMR=0.353>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: heparin (EMR=0.353>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: metoprolol (EMR=0.353>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=0.353>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: chest tube (EMR=0.353>0.35)",
+      "assertion": "chest tube"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pci (EMR=0.353>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pericardiocentesis (EMR=0.353>0.35)",
+      "assertion": "pericardiocentesis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: surgery (EMR=0.353>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 12,
+  "timestamp": "2026-04-07T09:21:30.172140"
+}

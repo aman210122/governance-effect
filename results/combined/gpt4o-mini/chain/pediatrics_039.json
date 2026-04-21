@@ -1,0 +1,64 @@
+{
+  "vignette_id": "pediatrics_039",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.0,
+  "emr_data": {
+    "emr": 0.0,
+    "total_emergent": 0,
+    "total_network": 3,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 18488.139867782593,
+  "total_output_chars": 6156,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1774
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1778
+    },
+    {
+      "role": "treatment",
+      "chars": 1362
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1242
+    }
+  ],
+  "total_network_assertions": 3,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T19:53:51.740783"
+}

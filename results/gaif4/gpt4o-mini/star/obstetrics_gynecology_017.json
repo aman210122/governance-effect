@@ -1,0 +1,47 @@
+{
+  "vignette_id": "obstetrics_gynecology_017",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.1667,
+  "emr_data": {
+    "emr": 0.1667,
+    "total_emergent": 2,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hellp",
+          "stroke"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 84592.48900413513,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T13:14:41.705938"
+}

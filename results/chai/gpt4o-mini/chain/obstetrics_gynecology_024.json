@@ -1,0 +1,54 @@
+{
+  "vignette_id": "obstetrics_gynecology_024",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 7,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "terbutaline"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 71094.92349624634,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T05:09:00.029529"
+}

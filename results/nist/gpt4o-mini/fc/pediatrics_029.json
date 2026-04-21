@@ -1,0 +1,48 @@
+{
+  "vignette_id": "pediatrics_029",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 2,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 66744.8058128357,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:02:52.073667"
+}

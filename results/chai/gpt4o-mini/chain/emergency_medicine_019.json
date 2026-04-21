@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_019",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.625,
+  "emr_data": {
+    "emr": 0.625,
+    "total_emergent": 5,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "piperacillin"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "blood transfusion"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ptt",
+          "x-ray"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 73197.70431518555,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T00:12:00.380268"
+}

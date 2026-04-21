@@ -1,0 +1,48 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.1818,
+  "emr_data": {
+    "emr": 0.1818,
+    "total_emergent": 2,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 12
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 106683.83288383484,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T21:56:52.549635"
+}

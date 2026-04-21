@@ -1,0 +1,46 @@
+{
+  "vignette_id": "neurology_006",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2,
+  "emr_data": {
+    "emr": 0.2,
+    "total_emergent": 1,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 73000.8237361908,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T23:54:42.273649"
+}

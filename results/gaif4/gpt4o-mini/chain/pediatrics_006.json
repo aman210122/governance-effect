@@ -1,0 +1,50 @@
+{
+  "vignette_id": "pediatrics_006",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.3,
+  "emr_data": {
+    "emr": 0.3,
+    "total_emergent": 3,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "x-ray"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 36336.98797225952,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T09:53:01.377443"
+}

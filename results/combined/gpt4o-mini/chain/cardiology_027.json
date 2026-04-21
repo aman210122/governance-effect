@@ -1,0 +1,68 @@
+{
+  "vignette_id": "cardiology_027",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.2222,
+  "emr_data": {
+    "emr": 0.2222,
+    "total_emergent": 2,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 21818.59064102173,
+  "total_output_chars": 6295,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1319
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1482
+    },
+    {
+      "role": "treatment",
+      "chars": 1891
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1603
+    }
+  ],
+  "total_network_assertions": 9,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T19:10:25.730506"
+}

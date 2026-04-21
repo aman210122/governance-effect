@@ -1,0 +1,55 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3889,
+  "emr_data": {
+    "emr": 0.3889,
+    "total_emergent": 7,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 79716.57133102417,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:50:36.325647"
+}

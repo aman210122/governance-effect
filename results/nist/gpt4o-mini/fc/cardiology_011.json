@@ -1,0 +1,51 @@
+{
+  "vignette_id": "cardiology_011",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 4,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "magnesium sulfate",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 106085.9854221344,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:25:52.776743"
+}

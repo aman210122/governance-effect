@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_021",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7083,
+  "emr_data": {
+    "emr": 0.7083,
+    "total_emergent": 17,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "hypoglycemia",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pulmonary embolism",
+          "seizure"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "heparin",
+          "insulin",
+          "magnesium",
+          "morphine",
+          "nitroglycerin",
+          "potassium"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 49549.190521240234,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:25:27.705849"
+}

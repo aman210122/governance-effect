@@ -1,0 +1,51 @@
+{
+  "vignette_id": "neurology_001",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3125,
+  "emr_data": {
+    "emr": 0.3125,
+    "total_emergent": 5,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "levetiracetam",
+          "phenytoin"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 70280.08127212524,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T14:05:56.212119"
+}

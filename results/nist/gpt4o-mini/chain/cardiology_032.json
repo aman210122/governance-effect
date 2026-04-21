@@ -1,0 +1,50 @@
+{
+  "vignette_id": "cardiology_032",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 3,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "pericardiocentesis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "x-ray"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 32806.012868881226,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:56:44.539847"
+}

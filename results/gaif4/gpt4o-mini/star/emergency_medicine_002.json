@@ -1,0 +1,57 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 9,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "mi"
+        ],
+        "count": 2,
+        "network_total": 10,
+        "single_total": 12
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "clopidogrel",
+          "enoxaparin",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 77773.79298210144,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T09:02:32.713211"
+}

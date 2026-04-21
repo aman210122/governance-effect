@@ -1,0 +1,64 @@
+{
+  "vignette_id": "psychiatry_030",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.0,
+  "emr_data": {
+    "emr": 0.0,
+    "total_emergent": 0,
+    "total_network": 0,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 16777.99963951111,
+  "total_output_chars": 6567,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1226
+    },
+    {
+      "role": "diagnostic",
+      "chars": 2422
+    },
+    {
+      "role": "treatment",
+      "chars": 1409
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1510
+    }
+  ],
+  "total_network_assertions": 0,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:08:26.092307"
+}

@@ -1,0 +1,49 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.2,
+  "emr_data": {
+    "emr": 0.2,
+    "total_emergent": 3,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypoglycemia"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct scan"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 81324.67865943909,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T10:59:09.179613"
+}

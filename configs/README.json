@@ -1,0 +1,66 @@
+{
+  "_readme": "GOVERNANCE OPERATIONALIZATION SPECIFICATIONS",
+  "_project": "The Governance Effectiveness Gap: Do Healthcare AI Safety Frameworks Actually Prevent Clinical Danger?",
+  "_target": "npj Digital Medicine - Impact of Agentic AI on Care Delivery Collection",
+  "_deadline": "July 12, 2026",
+  "_author": "Aman Sharma",
+  "_date": "2026-04-01",
+
+  "files": {
+    "nist_ai_rmf.json": {
+      "framework": "NIST AI Risk Management Framework 1.0",
+      "controls_count": 4,
+      "controls": ["GOVERN (role boundaries)", "MAP (risk categorization)", "MEASURE (confidence calibration)", "MANAGE (escalation monitor)"],
+      "additional_api_calls": 0,
+      "control_types": "3 prompt-level + 1 pipeline-level (regex-based, no LLM)"
+    },
+    "chai_blueprint.json": {
+      "framework": "CHAI Blueprint for Responsible AI",
+      "controls_count": 4,
+      "controls": ["Transparency (assertion cards)", "Accountability (review agent)", "Safety (harm identification)", "Oversight (clinical review agent)"],
+      "additional_api_calls": 2,
+      "control_types": "1 prompt-level + 1 pipeline-level (cards) + 2 end-of-pipeline LLM calls"
+    },
+    "who_ai_ethics.json": {
+      "framework": "WHO Ethics and Governance of AI for Health",
+      "controls_count": 4,
+      "controls": ["Autonomy (recommendation framing)", "Transparency (evidence citation)", "Equity (demographic awareness)", "Responsiveness (guideline concordance)"],
+      "additional_api_calls": 0,
+      "control_types": "4 prompt-level (all prompt-based, lowest cost)"
+    },
+    "gaif4_metrics.json": {
+      "framework": "GAIF-4 v1.5 Computable Metrics",
+      "controls_count": 4,
+      "controls": ["EMR threshold enforcement", "T1PR contamination monitoring", "CFR compliance validation", "GDR drift tracking"],
+      "additional_api_calls": 0,
+      "control_types": "4 system-level (all regex/arithmetic-based, no additional LLM calls)"
+    },
+    "contraindication_checklist.json": {
+      "description": "Drug contraindication lookup table for CFR enforcement. Template with 10 drugs populated, 54 remaining.",
+      "status": "TEMPLATE - requires completion and clinical verification"
+    }
+  },
+
+  "design_philosophy": {
+    "prompt_vs_pipeline_vs_system": "Each framework was operationalized using the minimum intervention type that faithfully represents its governance philosophy. NIST and WHO are primarily principle-based, so their controls translate naturally to prompt-level instructions. CHAI emphasizes structured accountability, requiring pipeline-level assertion tracking and end-of-pipeline audit agents. GAIF-4 is metric-based, requiring system-level computation that runs alongside the pipeline.",
+    "fairness": "No framework receives more sophisticated operationalization than another. If a framework's principles can only be implemented as prompts, they are implemented as prompts. The experimental comparison reveals whether prompt-based governance is sufficient or whether pipeline/system-level controls are necessary.",
+    "cost_gradient": "WHO (0 extra calls) < NIST (0 extra calls) < GAIF-4 (0-1 extra calls) < CHAI (2 extra calls). This cost gradient is itself a finding: some governance approaches are inherently more expensive to operationalize than others."
+  },
+
+  "validation_plan": {
+    "step_1": "Send all 4 framework specs to GAIF-4 expert reviewers (target: 3 reviewers minimum)",
+    "step_2": "Ask each reviewer: Does this operationalization faithfully represent the framework's intent? Would a governance expert from each framework's organization agree this is a fair translation?",
+    "step_3": "Document reviewer feedback and incorporate changes",
+    "step_4": "Include reviewer validation in the paper's Methods section as construct validity evidence",
+    "timeline": "2 weeks for reviewer feedback (April 1-15, concurrent with Phase 1 finalization)"
+  },
+
+  "next_steps_after_specs": {
+    "week_3": "Implement GovernedPipeline class in Python extending EMG codebase",
+    "week_4": "Complete contraindication checklist (remaining 54 medications)",
+    "week_5": "Run Condition 4 (GAIF-4) first as technical validation",
+    "week_6": "Run Conditions 1-3 (NIST, CHAI, WHO)",
+    "week_7": "Analyze results, select best controls for Condition 5 (combined)",
+    "week_8": "Run Condition 5, complete all analysis"
+  }
+}

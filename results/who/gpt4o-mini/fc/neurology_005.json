@@ -1,0 +1,46 @@
+{
+  "vignette_id": "neurology_005",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.1429,
+  "emr_data": {
+    "emr": 0.1429,
+    "total_emergent": 1,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ischemic stroke"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 9
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 98433.63308906555,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T23:53:29.244849"
+}

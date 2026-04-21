@@ -1,0 +1,62 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.3,
+  "emr_data": {
+    "emr": 0.3,
+    "total_emergent": 6,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cva"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "ecg"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 47117.68388748169,
+  "governance_events": [
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "T1PR=0.425 > YELLOW.",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T07:56:33.822962"
+}

@@ -1,0 +1,59 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.3125,
+  "emr_data": {
+    "emr": 0.3125,
+    "total_emergent": 5,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 12
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "enoxaparin",
+          "furosemide"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 45416.71633720398,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-02T20:08:22.770630"
+}

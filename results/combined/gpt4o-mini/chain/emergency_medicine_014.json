@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.0769,
+  "emr_data": {
+    "emr": 0.0769,
+    "total_emergent": 1,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 33020.3595161438,
+  "total_output_chars": 10170,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1434
+    },
+    {
+      "role": "diagnostic",
+      "chars": 2252
+    },
+    {
+      "role": "treatment",
+      "chars": 3612
+    },
+    {
+      "role": "pharmacy",
+      "chars": 2872
+    }
+  ],
+  "total_network_assertions": 13,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:47:49.791825"
+}

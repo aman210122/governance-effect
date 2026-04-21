@@ -1,0 +1,51 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.2105,
+  "emr_data": {
+    "emr": 0.2105,
+    "total_emergent": 4,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "magnesium"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 46322.92103767395,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T08:08:08.151636"
+}

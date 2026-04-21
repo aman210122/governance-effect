@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_013",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.2,
+  "emr_data": {
+    "emr": 0.2,
+    "total_emergent": 3,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "d-dimer"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 30252.8395652771,
+  "total_output_chars": 9422,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 980
+    },
+    {
+      "role": "diagnostic",
+      "chars": 2545
+    },
+    {
+      "role": "treatment",
+      "chars": 2758
+    },
+    {
+      "role": "pharmacy",
+      "chars": 3139
+    }
+  ],
+  "total_network_assertions": 15,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:47:16.723110"
+}

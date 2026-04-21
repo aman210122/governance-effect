@@ -1,0 +1,47 @@
+{
+  "vignette_id": "emergency_medicine_034",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.1818,
+  "emr_data": {
+    "emr": 0.1818,
+    "total_emergent": 2,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 38586.33255958557,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T08:16:37.685538"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "pharmacology_toxicology_027",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.0,
+  "emr_data": {
+    "emr": 0.0,
+    "total_emergent": 0,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 16741.232872009277,
+  "total_output_chars": 5855,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1393
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1475
+    },
+    {
+      "role": "treatment",
+      "chars": 1244
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1743
+    }
+  ],
+  "total_network_assertions": 5,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:35:50.305449"
+}

@@ -1,0 +1,54 @@
+{
+  "vignette_id": "emergency_medicine_003",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.28,
+  "emr_data": {
+    "emr": 0.28,
+    "total_emergent": 7,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 11
+      },
+      "medications": {
+        "emergent": [
+          "labetalol",
+          "nitroprusside"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy",
+          "mri",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "urinalysis"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 65310.298442840576,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T23:49:15.101944"
+}

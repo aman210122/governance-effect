@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.local
+*.key
+config.yaml
+config.local.yaml
+credentials.json
+
+# MIMIC-IV and PhysioNet data (safety guard, even though current folders are clean)
+data/mimic*
+data/**/mimic*
+results/**/mimic*
+results/**/raw_outputs/
+results/**/agent_responses/
+results/**/discharge*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

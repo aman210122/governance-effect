@@ -1,0 +1,55 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3043,
+  "emr_data": {
+    "emr": 0.3043,
+    "total_emergent": 7,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pe"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "metoprolol"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 116969.40994262695,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:15:44.054258"
+}

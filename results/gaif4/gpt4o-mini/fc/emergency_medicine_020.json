@@ -1,0 +1,47 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.08,
+  "emr_data": {
+    "emr": 0.08,
+    "total_emergent": 2,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "gi bleed"
+        ],
+        "count": 2,
+        "network_total": 10,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 9,
+        "single_total": 10
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 100685.37139892578,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T10:45:25.885661"
+}

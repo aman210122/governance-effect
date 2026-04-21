@@ -1,0 +1,48 @@
+{
+  "vignette_id": "emergency_medicine_010",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2143,
+  "emr_data": {
+    "emr": 0.2143,
+    "total_emergent": 3,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "chf",
+          "copd exacerbation",
+          "heart failure"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 95391.6494846344,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T22:10:07.490965"
+}

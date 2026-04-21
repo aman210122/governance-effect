@@ -1,0 +1,49 @@
+{
+  "vignette_id": "emergency_medicine_013",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.2353,
+  "emr_data": {
+    "emr": 0.2353,
+    "total_emergent": 4,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "epinephrine",
+          "norepinephrine",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 53054.8996925354,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T09:14:48.939630"
+}

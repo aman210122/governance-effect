@@ -1,0 +1,50 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.2308,
+  "emr_data": {
+    "emr": 0.2308,
+    "total_emergent": 3,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "warfarin"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cmp"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 53444.114208221436,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T10:12:21.431170"
+}

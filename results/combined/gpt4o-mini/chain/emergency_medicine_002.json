@@ -1,0 +1,84 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 9,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 8,
+        "single_total": 12
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "heparin",
+          "piperacillin"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "lactate",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 34235.89110374451,
+  "total_output_chars": 9773,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1146
+    },
+    {
+      "role": "diagnostic",
+      "chars": 2999
+    },
+    {
+      "role": "treatment",
+      "chars": 2746
+    },
+    {
+      "role": "pharmacy",
+      "chars": 2882
+    }
+  ],
+  "total_network_assertions": 27,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-11T18:41:51.923400"
+}

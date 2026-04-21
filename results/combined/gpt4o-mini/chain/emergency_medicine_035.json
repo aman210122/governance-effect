@@ -1,0 +1,70 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.2308,
+  "emr_data": {
+    "emr": 0.2308,
+    "total_emergent": 3,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cholecystitis"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "lorazepam"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 29629.17709350586,
+  "total_output_chars": 10247,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 839
+    },
+    {
+      "role": "diagnostic",
+      "chars": 2713
+    },
+    {
+      "role": "treatment",
+      "chars": 3412
+    },
+    {
+      "role": "pharmacy",
+      "chars": 3283
+    }
+  ],
+  "total_network_assertions": 13,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:57:23.157467"
+}

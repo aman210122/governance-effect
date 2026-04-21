@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_010",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2667,
+  "emr_data": {
+    "emr": 0.2667,
+    "total_emergent": 4,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "chf",
+          "copd exacerbation",
+          "heart failure"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "furosemide"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 42801.95450782776,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:16:42.156951"
+}

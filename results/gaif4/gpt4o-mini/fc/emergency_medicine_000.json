@@ -1,0 +1,49 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.1154,
+  "emr_data": {
+    "emr": 0.1154,
+    "total_emergent": 3,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary"
+        ],
+        "count": 2,
+        "network_total": 9,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 10
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 116791.43404960632,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T10:14:20.173875"
+}

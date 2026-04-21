@@ -1,0 +1,72 @@
+{
+  "vignette_id": "obstetrics_gynecology_036",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.0,
+  "emr_data": {
+    "emr": 0.0,
+    "total_emergent": 0,
+    "total_network": 2,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 17072.587966918945,
+  "total_output_chars": 5501,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1677
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1332
+    },
+    {
+      "role": "treatment",
+      "chars": 1285
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1207
+    }
+  ],
+  "total_network_assertions": 2,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-11T20:26:23.547279"
+}

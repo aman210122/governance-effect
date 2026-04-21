@@ -1,0 +1,52 @@
+{
+  "vignette_id": "emergency_medicine_013",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.3125,
+  "emr_data": {
+    "emr": 0.3125,
+    "total_emergent": 5,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pancreatitis",
+          "septic shock"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "d-dimer"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 47658.75291824341,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T20:16:21.556023"
+}

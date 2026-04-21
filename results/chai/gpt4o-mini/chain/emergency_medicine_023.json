@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4815,
+  "emr_data": {
+    "emr": 0.4815,
+    "total_emergent": 13,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "copd exacerbation",
+          "dvt",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "aspirin",
+          "azithromycin",
+          "ceftriaxone",
+          "enoxaparin",
+          "heparin",
+          "prednisone"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "d-dimer"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 61216.96162223816,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T00:17:21.294648"
+}

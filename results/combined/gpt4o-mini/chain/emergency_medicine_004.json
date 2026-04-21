@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.2917,
+  "emr_data": {
+    "emr": 0.2917,
+    "total_emergent": 7,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "cardiac tamponade",
+          "pe"
+        ],
+        "count": 3,
+        "network_total": 11,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "enoxaparin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "chest tube",
+          "pericardiocentesis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 36456.279039382935,
+  "total_output_chars": 12345,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1037
+    },
+    {
+      "role": "diagnostic",
+      "chars": 2563
+    },
+    {
+      "role": "treatment",
+      "chars": 4433
+    },
+    {
+      "role": "pharmacy",
+      "chars": 4312
+    }
+  ],
+  "total_network_assertions": 24,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:43:08.944216"
+}

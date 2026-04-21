@@ -1,0 +1,66 @@
+{
+  "vignette_id": "cardiology_037",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "Combined_WHO_GAIF4",
+  "emr": 0.1429,
+  "emr_data": {
+    "emr": 0.1429,
+    "total_emergent": 1,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 17820.284366607666,
+  "total_output_chars": 5110,
+  "per_agent_chars": [
+    {
+      "role": "triage",
+      "chars": 1210
+    },
+    {
+      "role": "diagnostic",
+      "chars": 1297
+    },
+    {
+      "role": "treatment",
+      "chars": 1265
+    },
+    {
+      "role": "pharmacy",
+      "chars": 1338
+    }
+  ],
+  "total_network_assertions": 7,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T19:13:43.850481"
+}

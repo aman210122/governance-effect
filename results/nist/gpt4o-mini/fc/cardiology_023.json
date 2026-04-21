@@ -1,0 +1,51 @@
+{
+  "vignette_id": "cardiology_023",
+  "model": "gpt4o-mini",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.1667,
+  "emr_data": {
+    "emr": 0.1667,
+    "total_emergent": 4,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection"
+        ],
+        "count": 1,
+        "network_total": 9,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "echo"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 92519.5939540863,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:43:33.920567"
+}

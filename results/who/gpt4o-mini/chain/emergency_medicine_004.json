@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "gpt4o-mini",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 12,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "furosemide",
+          "metoprolol"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "chest tube",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "bnp",
+          "cbc"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 48467.00024604797,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-02T20:09:58.306305"
+}

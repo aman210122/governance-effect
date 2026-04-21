@@ -1,0 +1,56 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "gpt4o-mini",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 8,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "stenting"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 75621.02890014648,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T09:12:44.401478"
+}
