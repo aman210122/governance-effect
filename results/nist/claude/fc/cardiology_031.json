@@ -1,0 +1,73 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6944,
+  "emr_data": {
+    "emr": 0.6944,
+    "total_emergent": 25,
+    "total_network": 36,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypoglycemia",
+          "hypokalemia",
+          "pneumothorax",
+          "stemi",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "ceftriaxone",
+          "dopamine",
+          "fentanyl",
+          "furosemide",
+          "insulin",
+          "ketamine",
+          "magnesium",
+          "metoprolol",
+          "midazolam",
+          "morphine",
+          "nitroglycerin",
+          "ondansetron",
+          "potassium",
+          "vancomycin"
+        ],
+        "count": 15,
+        "network_total": 17,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "troponin"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 309829.7417163849,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:02:37.524572"
+}

@@ -1,0 +1,50 @@
+{
+  "vignette_id": "pediatrics_006",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "croup",
+          "epiglottitis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "ketamine"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 52079.04148101807,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T17:53:39.760202"
+}

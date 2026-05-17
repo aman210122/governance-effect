@@ -1,0 +1,70 @@
+{
+  "vignette_id": "pharmacology_toxicology_019",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 8,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 196336.1361026764,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-11T03:12:19.964079"
+}

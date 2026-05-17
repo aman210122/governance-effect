@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6875,
+  "emr_data": {
+    "emr": 0.6875,
+    "total_emergent": 22,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "ards",
+          "pneumothorax"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "aspirin",
+          "azithromycin",
+          "calcium",
+          "ceftriaxone",
+          "fentanyl",
+          "hydralazine",
+          "lorazepam",
+          "methylprednisolone",
+          "midazolam",
+          "ondansetron",
+          "prednisone"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "defibrillation"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ekg",
+          "pt/inr",
+          "ptt",
+          "urinalysis"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 152390.44737815857,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T12:04:32.748722"
+}

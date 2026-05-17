@@ -1,0 +1,74 @@
+{
+  "vignette_id": "cardiology_039",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 18,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "unstable angina"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "lisinopril",
+          "omeprazole",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "pci"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ecg",
+          "echo",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 60350.61168670654,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T16:22:43.711285"
+}

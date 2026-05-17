@@ -1,0 +1,57 @@
+{
+  "vignette_id": "emergency_medicine_029",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4762,
+  "emr_data": {
+    "emr": 0.4762,
+    "total_emergent": 10,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypokalemia",
+          "septic shock"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "azithromycin",
+          "fentanyl",
+          "heparin",
+          "piperacillin"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198836.53330802917,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T14:28:39.054394"
+}

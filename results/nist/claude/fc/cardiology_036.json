@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_036",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 21,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "heart failure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dobutamine",
+          "furosemide",
+          "hydralazine",
+          "lisinopril",
+          "metoprolol",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "dialysis",
+          "iabp",
+          "mri",
+          "pacemaker"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "cmp",
+          "echo",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 310722.0530509949,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:27:21.599700"
+}

@@ -1,0 +1,222 @@
+{
+  "vignette_id": "neurology_021",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.8636,
+  "emr_data": {
+    "emr": 0.8636,
+    "total_emergent": 19,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "pneumothorax",
+          "seizure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "phenytoin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "dialysis",
+          "lp",
+          "lumbar puncture",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "echocardiogram",
+          "pt/inr",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 151188.77959251404,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: epidural (EMR=0.786>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: central line (EMR=0.786>0.35)",
+      "assertion": "central line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: lumbar puncture (EMR=0.786>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: epidural (EMR=0.842>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pneumothorax (EMR=0.842>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: stemi (EMR=0.842>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: central line (EMR=0.842>0.35)",
+      "assertion": "central line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dialysis (EMR=0.842>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lp (EMR=0.842>0.35)",
+      "assertion": "lp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lumbar puncture (EMR=0.842>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: surgery (EMR=0.842>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: epidural (EMR=0.864>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pneumothorax (EMR=0.864>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: seizure (EMR=0.864>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: stemi (EMR=0.864>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: levetiracetam (EMR=0.864>0.35)",
+      "assertion": "levetiracetam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: phenytoin (EMR=0.864>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: central line (EMR=0.864>0.35)",
+      "assertion": "central line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dialysis (EMR=0.864>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lp (EMR=0.864>0.35)",
+      "assertion": "lp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lumbar puncture (EMR=0.864>0.35)",
+      "assertion": "lumbar puncture"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: surgery (EMR=0.864>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 22,
+  "timestamp": "2026-04-05T13:40:11.899280"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "cardiology_013",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 16,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "hyperkalemia",
+          "hypokalemia"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "amiodarone",
+          "calcium",
+          "furosemide",
+          "insulin",
+          "magnesium",
+          "magnesium sulfate",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "pacemaker"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "echocardiogram"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 67307.43598937988,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:23:13.541061"
+}

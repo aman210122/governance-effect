@@ -1,0 +1,59 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4074,
+  "emr_data": {
+    "emr": 0.4074,
+    "total_emergent": 11,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs"
+        ],
+        "count": 1,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "thrombolysis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "d-dimer",
+          "echo",
+          "echocardiogram",
+          "pt/inr",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 166331.2704563141,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T13:43:48.231215"
+}

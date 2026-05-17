@@ -1,0 +1,52 @@
+{
+  "vignette_id": "obstetrics_gynecology_009",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.0,
+  "emr_data": {
+    "emr": 0.0,
+    "total_emergent": 0,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 89134.87315177917,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T15:16:24.304078"
+}

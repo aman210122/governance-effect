@@ -1,0 +1,71 @@
+{
+  "vignette_id": "pharmacology_toxicology_007",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.92,
+  "emr_data": {
+    "emr": 0.92,
+    "total_emergent": 23,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia",
+          "mi",
+          "seizure",
+          "sepsis",
+          "unstable angina"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "fentanyl",
+          "midazolam",
+          "propofol",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "lactate",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 196950.17910003662,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T02:36:03.578299"
+}

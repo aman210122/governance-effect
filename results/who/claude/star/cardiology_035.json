@@ -1,0 +1,65 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6296,
+  "emr_data": {
+    "emr": 0.6296,
+    "total_emergent": 17,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "clopidogrel",
+          "metoprolol",
+          "omeprazole",
+          "pantoprazole",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "icd",
+          "pericardiocentesis",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "echocardiogram",
+          "procalcitonin",
+          "pt/inr",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 12,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 205722.91779518127,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:02:54.796795"
+}

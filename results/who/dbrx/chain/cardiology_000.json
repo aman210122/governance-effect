@@ -1,0 +1,76 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7647,
+  "emr_data": {
+    "emr": 0.7647,
+    "total_emergent": 13,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "copd exacerbation",
+          "pulmonary embolism"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "metoprolol",
+          "nitroglycerin",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct angiography",
+          "ecg",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43861.08088493347,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T10:39:13.446177"
+}

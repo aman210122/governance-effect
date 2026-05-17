@@ -1,0 +1,67 @@
+{
+  "vignette_id": "oncology_038",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.76,
+  "emr_data": {
+    "emr": 0.76,
+    "total_emergent": 19,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dka",
+          "encephalitis",
+          "hyperkalemia",
+          "pe",
+          "seizure",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "hydrocortisone",
+          "insulin",
+          "metformin",
+          "methylprednisolone",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "lp"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "ecg",
+          "troponin"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 304423.9773750305,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T03:17:29.703506"
+}

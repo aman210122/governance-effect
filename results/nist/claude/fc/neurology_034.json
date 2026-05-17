@@ -1,0 +1,58 @@
+{
+  "vignette_id": "neurology_034",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4762,
+  "emr_data": {
+    "emr": 0.4762,
+    "total_emergent": 10,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 311740.30661582947,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T23:41:02.104463"
+}

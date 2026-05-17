@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "llama",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.2,
+  "emr_data": {
+    "emr": 0.2,
+    "total_emergent": 5,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pneumonia"
+        ],
+        "count": 2,
+        "network_total": 12,
+        "single_total": 11
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "ct pulmonary"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 43940.64474105835,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-08T00:17:46.561579"
+}

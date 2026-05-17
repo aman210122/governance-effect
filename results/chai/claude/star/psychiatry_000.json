@@ -1,0 +1,51 @@
+{
+  "vignette_id": "psychiatry_000",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 5,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "ct chest",
+          "ekg",
+          "urine drug"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 213085.02793312073,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T01:33:43.600926"
+}

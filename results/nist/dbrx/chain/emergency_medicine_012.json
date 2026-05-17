@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_012",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 26,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "cholecystitis",
+          "dvt",
+          "heart failure",
+          "pancreatitis",
+          "pneumonia",
+          "sepsis",
+          "septic shock"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "enoxaparin",
+          "epinephrine",
+          "heparin",
+          "magnesium",
+          "meropenem",
+          "norepinephrine",
+          "pantoprazole",
+          "piperacillin"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct abdomen",
+          "fibrinogen",
+          "lactate",
+          "pt/inr"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 60030.648946762085,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:32:29.296194"
+}

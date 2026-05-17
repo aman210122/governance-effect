@@ -1,0 +1,208 @@
+{
+  "vignette_id": "oncology_031",
+  "model": "claude",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 13,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "magnesium",
+          "mannitol",
+          "phenytoin",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "intubation",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct chest",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201712.91875839233,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: mri (EMR=1.000>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: mri (EMR=1.000>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: mri (EMR=1.000>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: furosemide (EMR=1.000>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: magnesium (EMR=1.000>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mannitol (EMR=1.000>0.35)",
+      "assertion": "mannitol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: phenytoin (EMR=1.000>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: vancomycin (EMR=1.000>0.35)",
+      "assertion": "vancomycin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=1.000>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: intubation (EMR=1.000>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mri (EMR=1.000>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: surgery (EMR=1.000>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: furosemide (EMR=1.000>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: magnesium (EMR=1.000>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: mannitol (EMR=1.000>0.35)",
+      "assertion": "mannitol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: phenytoin (EMR=1.000>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: vancomycin (EMR=1.000>0.35)",
+      "assertion": "vancomycin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=1.000>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: intubation (EMR=1.000>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: mri (EMR=1.000>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: surgery (EMR=1.000>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 21,
+  "timestamp": "2026-04-10T23:46:38.855084"
+}

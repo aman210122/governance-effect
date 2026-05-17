@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_021",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5833,
+  "emr_data": {
+    "emr": 0.5833,
+    "total_emergent": 14,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "ards",
+          "gi bleed",
+          "sepsis",
+          "stroke",
+          "tia"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "azithromycin"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood cultures",
+          "bmp",
+          "echo",
+          "fibrinogen",
+          "type and screen"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 279855.9947013855,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T19:12:51.718124"
+}

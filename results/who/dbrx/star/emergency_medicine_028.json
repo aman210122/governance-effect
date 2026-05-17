@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 18,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pancreatitis",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "heparin",
+          "norepinephrine",
+          "piperacillin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "mri",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "fibrinogen",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 52350.79264640808,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T00:04:03.140719"
+}

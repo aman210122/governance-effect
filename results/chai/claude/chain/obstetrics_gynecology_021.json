@@ -1,0 +1,68 @@
+{
+  "vignette_id": "obstetrics_gynecology_021",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5217,
+  "emr_data": {
+    "emr": 0.5217,
+    "total_emergent": 12,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "placental abruption",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "epinephrine",
+          "norepinephrine",
+          "tranexamic acid"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "blood transfusion",
+          "central line",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "d-dimer",
+          "type and cross"
+        ],
+        "count": 2,
+        "network_total": 9,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 147018.20063591003,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T21:17:54.334415"
+}

@@ -1,0 +1,85 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.925,
+  "emr_data": {
+    "emr": 0.925,
+    "total_emergent": 37,
+    "total_network": 40,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "aortic dissection",
+          "cardiac tamponade",
+          "copd exacerbation",
+          "dvt",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stemi",
+          "tension pneumothorax"
+        ],
+        "count": 14,
+        "network_total": 14,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "lidocaine",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "chest tube",
+          "ct angiography",
+          "defibrillation",
+          "intubation",
+          "pci",
+          "pericardiocentesis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "ct angiography",
+          "ct pulmonary",
+          "lactate"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 80005.60426712036,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:42:02.272348"
+}

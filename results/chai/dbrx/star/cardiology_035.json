@@ -1,0 +1,78 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.92,
+  "emr_data": {
+    "emr": 0.92,
+    "total_emergent": 23,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "myocardial infarction"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "heparin",
+          "lisinopril",
+          "metoprolol",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood cultures",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echocardiogram",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 81130.59139251709,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T08:51:58.750852"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "pharmacology_toxicology_025",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8421,
+  "emr_data": {
+    "emr": 0.8421,
+    "total_emergent": 16,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "gi bleed",
+          "meningitis",
+          "mi",
+          "sepsis"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "insulin",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ecg",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 138691.3959980011,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T03:29:25.753743"
+}

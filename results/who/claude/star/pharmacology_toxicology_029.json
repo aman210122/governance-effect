@@ -1,0 +1,71 @@
+{
+  "vignette_id": "pharmacology_toxicology_029",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8519,
+  "emr_data": {
+    "emr": 0.8519,
+    "total_emergent": 23,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "encephalitis",
+          "hellp",
+          "hypoglycemia",
+          "meningitis",
+          "placental abruption",
+          "preeclampsia",
+          "status epilepticus"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "diazepam",
+          "lidocaine",
+          "lorazepam",
+          "magnesium",
+          "magnesium sulfate"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "mri",
+          "urinalysis",
+          "urine drug"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 195508.45789909363,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T06:35:09.163919"
+}

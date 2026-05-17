@@ -1,0 +1,86 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8108,
+  "emr_data": {
+    "emr": 0.8108,
+    "total_emergent": 30,
+    "total_network": 37,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "ischemic stroke",
+          "mi",
+          "nstemi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stroke",
+          "unstable angina"
+        ],
+        "count": 12,
+        "network_total": 14,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "clopidogrel",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "ticagrelor"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "ct angiography",
+          "fibrinolysis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44176.36251449585,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:00:16.462838"
+}

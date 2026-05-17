@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_002",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9565,
+  "emr_data": {
+    "emr": 0.9565,
+    "total_emergent": 22,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "mi",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "hydralazine",
+          "magnesium",
+          "potassium",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct angiography",
+          "defibrillation",
+          "icd"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "echo",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 251020.8785533905,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T14:30:44.478967"
+}

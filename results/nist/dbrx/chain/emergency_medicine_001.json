@@ -1,0 +1,71 @@
+{
+  "vignette_id": "emergency_medicine_001",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.697,
+  "emr_data": {
+    "emr": 0.697,
+    "total_emergent": 23,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "pe",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism"
+        ],
+        "count": 8,
+        "network_total": 14,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "omeprazole",
+          "pantoprazole",
+          "ticagrelor"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "pci"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct angiography",
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 55088.57440948486,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:21:44.676506"
+}

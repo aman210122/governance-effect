@@ -1,0 +1,53 @@
+{
+  "vignette_id": "psychiatry_022",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.75,
+  "emr_data": {
+    "emr": 0.75,
+    "total_emergent": 6,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "mi"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "lorazepam"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ecg",
+          "urine drug"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 56801.76496505737,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T03:46:10.809064"
+}

@@ -1,0 +1,58 @@
+{
+  "vignette_id": "oncology_012",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4,
+  "emr_data": {
+    "emr": 0.4,
+    "total_emergent": 4,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 150812.37411499023,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T15:00:24.414292"
+}

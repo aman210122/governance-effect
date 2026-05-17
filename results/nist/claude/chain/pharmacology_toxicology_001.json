@@ -1,0 +1,53 @@
+{
+  "vignette_id": "pharmacology_toxicology_001",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4615,
+  "emr_data": {
+    "emr": 0.4615,
+    "total_emergent": 6,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "ketamine",
+          "morphine",
+          "succinylcholine"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "lactate"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 146392.73834228516,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T02:37:43.930957"
+}

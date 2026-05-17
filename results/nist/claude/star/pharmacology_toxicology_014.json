@@ -1,0 +1,50 @@
+{
+  "vignette_id": "pharmacology_toxicology_014",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "endoscopy"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201913.23065757751,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T06:03:58.041340"
+}

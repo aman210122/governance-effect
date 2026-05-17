@@ -1,0 +1,97 @@
+{
+  "vignette_id": "obstetrics_gynecology_034",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9286,
+  "emr_data": {
+    "emr": 0.9286,
+    "total_emergent": 13,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "preeclampsia",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "oxytocin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 124638.06128501892,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 5,
+  "timestamp": "2026-04-11T02:00:27.172953"
+}

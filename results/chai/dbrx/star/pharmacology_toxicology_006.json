@@ -1,0 +1,78 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8846,
+  "emr_data": {
+    "emr": 0.8846,
+    "total_emergent": 23,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "chf",
+          "heart failure",
+          "hypoglycemia",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "labetalol",
+          "levetiracetam",
+          "magnesium",
+          "nicardipine",
+          "nitroglycerin",
+          "phenytoin",
+          "rocuronium",
+          "sodium bicarbonate",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "lactate",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 65178.05624008179,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T13:24:28.743433"
+}

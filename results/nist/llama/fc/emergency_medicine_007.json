@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2,
+  "emr_data": {
+    "emr": 0.2,
+    "total_emergent": 4,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "seizure"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "levetiracetam"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 7
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 58730.205059051514,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:26:57.805162"
+}

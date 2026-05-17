@@ -1,0 +1,50 @@
+{
+  "vignette_id": "psychiatry_037",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.625,
+  "emr_data": {
+    "emr": 0.625,
+    "total_emergent": 5,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "azithromycin",
+          "metoprolol",
+          "ondansetron",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 156744.58646774292,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:53:34.225523"
+}

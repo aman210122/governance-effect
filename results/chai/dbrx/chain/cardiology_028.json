@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_028",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8125,
+  "emr_data": {
+    "emr": 0.8125,
+    "total_emergent": 13,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "stroke",
+          "unstable angina"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "nitroglycerin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "ecg",
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 40634.852170944214,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:11:35.983143"
+}

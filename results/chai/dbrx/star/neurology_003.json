@@ -1,0 +1,89 @@
+{
+  "vignette_id": "neurology_003",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8684,
+  "emr_data": {
+    "emr": 0.8684,
+    "total_emergent": 33,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "chf",
+          "encephalitis",
+          "hyperkalemia",
+          "hypoglycemia",
+          "meningitis",
+          "pneumonia",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "fentanyl",
+          "levetiracetam",
+          "mannitol",
+          "nicardipine",
+          "phenytoin",
+          "propofol",
+          "succinylcholine"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "ct head",
+          "intubation",
+          "lumbar puncture",
+          "mechanical ventilation"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "coagulation",
+          "ct angiography",
+          "ct head",
+          "lactate",
+          "pt/inr",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60995.68581581116,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T09:02:13.153566"
+}

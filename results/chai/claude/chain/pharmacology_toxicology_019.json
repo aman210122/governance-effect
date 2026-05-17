@@ -1,0 +1,69 @@
+{
+  "vignette_id": "pharmacology_toxicology_019",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.65,
+  "emr_data": {
+    "emr": 0.65,
+    "total_emergent": 13,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypoglycemia",
+          "pneumonia"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "fentanyl",
+          "magnesium sulfate",
+          "ondansetron",
+          "sodium bicarbonate"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "defibrillation",
+          "dialysis",
+          "intubation"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 144766.27659797668,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "7 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T23:07:27.486706"
+}

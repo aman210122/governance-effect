@@ -1,0 +1,277 @@
+{
+  "vignette_id": "cardiology_011",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 18,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypokalemia",
+          "mi",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "insulin",
+          "lidocaine",
+          "metoprolol",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "lactate",
+          "mri",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 60439.14175033569,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: heart failure (EMR=0.571>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: hypokalemia (EMR=0.571>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: amiodarone (EMR=0.571>0.35)",
+      "assertion": "amiodarone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: lidocaine (EMR=0.571>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: heart failure (EMR=0.786>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: hypokalemia (EMR=0.786>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: mi (EMR=0.786>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: amiodarone (EMR=0.786>0.35)",
+      "assertion": "amiodarone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: lidocaine (EMR=0.786>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: mri (EMR=0.786>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: heart failure (EMR=0.800>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: hypokalemia (EMR=0.800>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: mi (EMR=0.800>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: amiodarone (EMR=0.800>0.35)",
+      "assertion": "amiodarone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lidocaine (EMR=0.800>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: balloon pump (EMR=0.800>0.35)",
+      "assertion": "balloon pump"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: mri (EMR=0.800>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: heart failure (EMR=0.857>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypokalemia (EMR=0.857>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mi (EMR=0.857>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: seizure (EMR=0.857>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: amiodarone (EMR=0.857>0.35)",
+      "assertion": "amiodarone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: atorvastatin (EMR=0.857>0.35)",
+      "assertion": "atorvastatin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: insulin (EMR=0.857>0.35)",
+      "assertion": "insulin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lidocaine (EMR=0.857>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: metoprolol (EMR=0.857>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: rivaroxaban (EMR=0.857>0.35)",
+      "assertion": "rivaroxaban"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.857>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: balloon pump (EMR=0.857>0.35)",
+      "assertion": "balloon pump"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mri (EMR=0.857>0.35)",
+      "assertion": "mri"
+    }
+  ],
+  "n_events": 30,
+  "timestamp": "2026-04-05T22:57:18.819888"
+}

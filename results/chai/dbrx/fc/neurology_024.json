@@ -1,0 +1,84 @@
+{
+  "vignette_id": "neurology_024",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7241,
+  "emr_data": {
+    "emr": 0.7241,
+    "total_emergent": 21,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "encephalitis",
+          "gi bleed",
+          "sepsis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "dexamethasone",
+          "levetiracetam",
+          "meropenem",
+          "vancomycin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "dialysis",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct head",
+          "lactate",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 189691.99800491333,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-10T16:06:39.446790"
+}

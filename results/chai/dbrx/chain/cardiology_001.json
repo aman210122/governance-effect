@@ -1,0 +1,83 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.871,
+  "emr_data": {
+    "emr": 0.871,
+    "total_emergent": 27,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "pe",
+          "pulmonary embolism",
+          "sepsis"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "enoxaparin",
+          "epinephrine",
+          "heparin",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "ecmo",
+          "iabp"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ct pulmonary",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 79545.5276966095,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:44:00.479773"
+}

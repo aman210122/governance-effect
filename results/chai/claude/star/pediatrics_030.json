@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_030",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4583,
+  "emr_data": {
+    "emr": 0.4583,
+    "total_emergent": 11,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "subdural"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "omeprazole",
+          "pantoprazole",
+          "rocuronium"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "lumbar puncture"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ecg",
+          "echo",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 212645.03407478333,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T00:50:17.474173"
+}

@@ -1,0 +1,63 @@
+{
+  "vignette_id": "cardiology_037",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6818,
+  "emr_data": {
+    "emr": 0.6818,
+    "total_emergent": 15,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia",
+          "hypokalemia",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "furosemide",
+          "lidocaine",
+          "magnesium",
+          "methylprednisolone",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "lactate"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 288856.46510124207,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:32:10.488983"
+}

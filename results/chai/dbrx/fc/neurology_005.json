@@ -1,0 +1,74 @@
+{
+  "vignette_id": "neurology_005",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.76,
+  "emr_data": {
+    "emr": 0.76,
+    "total_emergent": 19,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "insulin",
+          "labetalol",
+          "levetiracetam",
+          "lisinopril",
+          "metformin",
+          "nicardipine",
+          "omeprazole",
+          "phenytoin",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 13,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "echo",
+          "echocardiogram",
+          "pt/inr"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 198069.36812400818,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T14:57:45.531465"
+}

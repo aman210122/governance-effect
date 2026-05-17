@@ -1,0 +1,65 @@
+{
+  "vignette_id": "pharmacology_toxicology_021",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.75,
+  "emr_data": {
+    "emr": 0.75,
+    "total_emergent": 9,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "heart failure"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "succinylcholine"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "cbc",
+          "cmp",
+          "coagulation"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 203328.13262939453,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T08:23:36.919724"
+}

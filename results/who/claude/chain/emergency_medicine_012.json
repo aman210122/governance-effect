@@ -1,0 +1,52 @@
+{
+  "vignette_id": "emergency_medicine_012",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2778,
+  "emr_data": {
+    "emr": 0.2778,
+    "total_emergent": 5,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cmp",
+          "ct abdomen"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 125784.41214561462,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T15:37:15.503805"
+}

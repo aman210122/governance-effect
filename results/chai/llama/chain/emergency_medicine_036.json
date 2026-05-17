@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_036",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 6,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "tranexamic acid"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "cbc",
+          "coagulation",
+          "fibrinogen",
+          "ptt"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 37113.53397369385,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "treatment",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-03T22:38:14.850642"
+}

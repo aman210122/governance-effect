@@ -1,0 +1,77 @@
+{
+  "vignette_id": "emergency_medicine_033",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "tension pneumothorax"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "fentanyl",
+          "labetalol",
+          "nicardipine",
+          "nitroprusside"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "lactate",
+          "mri"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 36001.02686882019,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:34:11.249081"
+}

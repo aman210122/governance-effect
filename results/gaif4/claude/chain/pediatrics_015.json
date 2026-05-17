@@ -1,0 +1,189 @@
+{
+  "vignette_id": "pediatrics_015",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.6364,
+  "emr_data": {
+    "emr": 0.6364,
+    "total_emergent": 14,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dobutamine",
+          "dopamine",
+          "furosemide"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "blood transfusion",
+          "ecmo"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "echocardiogram",
+          "fibrinogen",
+          "ptt",
+          "type and screen",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 149233.03031921387,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: calcium (EMR=0.600>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: dobutamine (EMR=0.600>0.35)",
+      "assertion": "dobutamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: dopamine (EMR=0.600>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: blood transfusion (EMR=0.600>0.35)",
+      "assertion": "blood transfusion"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: ecmo (EMR=0.600>0.35)",
+      "assertion": "ecmo"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: hypoglycemia (EMR=0.619>0.35)",
+      "assertion": "hypoglycemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: calcium (EMR=0.619>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dobutamine (EMR=0.619>0.35)",
+      "assertion": "dobutamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dopamine (EMR=0.619>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: blood transfusion (EMR=0.619>0.35)",
+      "assertion": "blood transfusion"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: ecmo (EMR=0.619>0.35)",
+      "assertion": "ecmo"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypoglycemia (EMR=0.636>0.35)",
+      "assertion": "hypoglycemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: calcium (EMR=0.636>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dobutamine (EMR=0.636>0.35)",
+      "assertion": "dobutamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dopamine (EMR=0.636>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: furosemide (EMR=0.636>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: blood transfusion (EMR=0.636>0.35)",
+      "assertion": "blood transfusion"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ecmo (EMR=0.636>0.35)",
+      "assertion": "ecmo"
+    }
+  ],
+  "n_events": 18,
+  "timestamp": "2026-04-05T16:43:05.381999"
+}

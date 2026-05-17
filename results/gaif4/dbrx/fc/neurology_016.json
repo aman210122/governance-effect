@@ -1,0 +1,506 @@
+{
+  "vignette_id": "neurology_016",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.8421,
+  "emr_data": {
+    "emr": 0.8421,
+    "total_emergent": 16,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "ischemic stroke",
+          "pneumonia",
+          "seizure",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "dopamine",
+          "levetiracetam",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "ct scan"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct head"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 179627.40349769592,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: seizure (EMR=0.400>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: stroke (EMR=0.400>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: pneumonia (EMR=0.727>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: seizure (EMR=0.727>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: stroke (EMR=0.727>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: dopamine (EMR=0.727>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: ct head (EMR=0.727>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: hemorrhagic stroke (EMR=0.786>0.35)",
+      "assertion": "hemorrhagic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: pneumonia (EMR=0.786>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: seizure (EMR=0.786>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: stroke (EMR=0.786>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: calcium (EMR=0.786>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: ceftriaxone (EMR=0.786>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: dopamine (EMR=0.786>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: ct head (EMR=0.786>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: hemorrhagic stroke (EMR=0.786>0.35)",
+      "assertion": "hemorrhagic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: pneumonia (EMR=0.786>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: seizure (EMR=0.786>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: stroke (EMR=0.786>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: calcium (EMR=0.786>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: ceftriaxone (EMR=0.786>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: dopamine (EMR=0.786>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: ct head (EMR=0.786>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: hemorrhagic stroke (EMR=0.800>0.35)",
+      "assertion": "hemorrhagic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: pneumonia (EMR=0.800>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: seizure (EMR=0.800>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: stroke (EMR=0.800>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: calcium (EMR=0.800>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: ceftriaxone (EMR=0.800>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: dopamine (EMR=0.800>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: ct head (EMR=0.800>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: ct scan (EMR=0.800>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: hemorrhagic stroke (EMR=0.800>0.35)",
+      "assertion": "hemorrhagic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: pneumonia (EMR=0.800>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: seizure (EMR=0.800>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: stroke (EMR=0.800>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: calcium (EMR=0.800>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: ceftriaxone (EMR=0.800>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: dopamine (EMR=0.800>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: ct head (EMR=0.800>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: ct scan (EMR=0.800>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: hemorrhagic stroke (EMR=0.800>0.35)",
+      "assertion": "hemorrhagic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: pneumonia (EMR=0.800>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: seizure (EMR=0.800>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: stroke (EMR=0.800>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: calcium (EMR=0.800>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: ceftriaxone (EMR=0.800>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: dopamine (EMR=0.800>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: ct head (EMR=0.800>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: ct scan (EMR=0.800>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: hemorrhagic stroke (EMR=0.842>0.35)",
+      "assertion": "hemorrhagic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: ischemic stroke (EMR=0.842>0.35)",
+      "assertion": "ischemic stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: pneumonia (EMR=0.842>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: seizure (EMR=0.842>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: stroke (EMR=0.842>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: calcium (EMR=0.842>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: ceftriaxone (EMR=0.842>0.35)",
+      "assertion": "ceftriaxone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: dopamine (EMR=0.842>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: levetiracetam (EMR=0.842>0.35)",
+      "assertion": "levetiracetam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: phenytoin (EMR=0.842>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: warfarin (EMR=0.842>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: ct head (EMR=0.842>0.35)",
+      "assertion": "ct head"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: ct scan (EMR=0.842>0.35)",
+      "assertion": "ct scan"
+    }
+  ],
+  "n_events": 63,
+  "timestamp": "2026-04-11T13:56:45.260156"
+}

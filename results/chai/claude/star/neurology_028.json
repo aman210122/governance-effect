@@ -1,0 +1,79 @@
+{
+  "vignette_id": "neurology_028",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "hypokalemia",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "epinephrine",
+          "methylprednisolone",
+          "ondansetron"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ecg",
+          "echocardiogram",
+          "mri",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 200119.69017982483,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T19:30:20.738318"
+}

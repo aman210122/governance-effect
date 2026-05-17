@@ -1,0 +1,68 @@
+{
+  "vignette_id": "cardiology_024",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7143,
+  "emr_data": {
+    "emr": 0.7143,
+    "total_emergent": 20,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "gi bleed",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "lisinopril",
+          "metoprolol",
+          "pantoprazole",
+          "potassium",
+          "ticagrelor"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "ct angiography",
+          "stenting",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ct angiography",
+          "ecg",
+          "echocardiogram"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 55573.899269104004,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T08:37:10.980607"
+}

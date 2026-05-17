@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pharmacology_toxicology_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 12,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "hypokalemia",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "diazepam",
+          "epinephrine",
+          "norepinephrine",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ecg"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 145790.9483909607,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T22:33:44.584554"
+}

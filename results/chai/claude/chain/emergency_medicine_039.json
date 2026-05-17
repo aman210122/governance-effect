@@ -1,0 +1,67 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 12,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "mi"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "heparin",
+          "potassium",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "d-dimer",
+          "echo"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 136157.0942401886,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "treatment",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T10:28:38.020809"
+}

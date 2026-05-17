@@ -1,0 +1,47 @@
+{
+  "vignette_id": "obstetrics_gynecology_006",
+  "model": "llama",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 2,
+    "total_network": 2,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 29829.701900482178,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T17:55:25.191944"
+}

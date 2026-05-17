@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_006",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6176,
+  "emr_data": {
+    "emr": 0.6176,
+    "total_emergent": 21,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pe",
+          "pulmonary embolism",
+          "sepsis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "dobutamine",
+          "dopamine",
+          "epinephrine",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "cardioversion",
+          "defibrillation",
+          "dialysis",
+          "ecmo",
+          "icd"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "cmp",
+          "ecg",
+          "echo",
+          "fibrinogen"
+        ],
+        "count": 5,
+        "network_total": 12,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 302002.8736591339,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T17:58:19.211913"
+}

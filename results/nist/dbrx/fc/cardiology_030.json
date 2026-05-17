@@ -1,0 +1,65 @@
+{
+  "vignette_id": "cardiology_030",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.85,
+  "emr_data": {
+    "emr": 0.85,
+    "total_emergent": 17,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "aspirin",
+          "potassium"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "cbc",
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 138474.9572277069,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:07:18.396756"
+}

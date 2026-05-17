@@ -1,0 +1,70 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5238,
+  "emr_data": {
+    "emr": 0.5238,
+    "total_emergent": 22,
+    "total_network": 42,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "dvt",
+          "gi bleed",
+          "ischemic stroke",
+          "pulmonary embolism",
+          "stemi",
+          "stroke"
+        ],
+        "count": 9,
+        "network_total": 15,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "azithromycin",
+          "heparin",
+          "lidocaine",
+          "ondansetron",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "chest tube",
+          "surgery",
+          "surgical consult",
+          "thrombolysis"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood gas"
+        ],
+        "count": 1,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201663.32268714905,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:03:53.016716"
+}

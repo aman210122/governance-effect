@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pediatrics_031",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 12,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "pancreatitis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "diazepam",
+          "lorazepam",
+          "magnesium",
+          "phenytoin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 71772.64642715454,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T20:57:52.898046"
+}

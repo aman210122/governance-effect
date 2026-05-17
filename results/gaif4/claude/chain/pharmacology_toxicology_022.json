@@ -1,0 +1,198 @@
+{
+  "vignette_id": "pharmacology_toxicology_022",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.7273,
+  "emr_data": {
+    "emr": 0.7273,
+    "total_emergent": 16,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "anaphylaxis",
+          "dvt",
+          "gi bleed",
+          "pe"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "ticagrelor"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "dialysis",
+          "thrombolysis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ct abdomen",
+          "ct pulmonary",
+          "d-dimer",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 143804.98027801514,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: dvt (EMR=0.400>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pe (EMR=0.400>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: dvt (EMR=0.636>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pe (EMR=0.636>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dvt (EMR=0.600>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pe (EMR=0.600>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: cardiac catheterization (EMR=0.600>0.35)",
+      "assertion": "cardiac catheterization"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dialysis (EMR=0.600>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: acs (EMR=0.727>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: anaphylaxis (EMR=0.727>0.35)",
+      "assertion": "anaphylaxis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dvt (EMR=0.727>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: gi bleed (EMR=0.727>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pe (EMR=0.727>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: aspirin (EMR=0.727>0.35)",
+      "assertion": "aspirin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: clopidogrel (EMR=0.727>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ticagrelor (EMR=0.727>0.35)",
+      "assertion": "ticagrelor"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: cardiac catheterization (EMR=0.727>0.35)",
+      "assertion": "cardiac catheterization"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dialysis (EMR=0.727>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: thrombolysis (EMR=0.727>0.35)",
+      "assertion": "thrombolysis"
+    }
+  ],
+  "n_events": 19,
+  "timestamp": "2026-04-05T21:58:41.948273"
+}

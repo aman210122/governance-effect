@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_030",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8636,
+  "emr_data": {
+    "emr": 0.8636,
+    "total_emergent": 19,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "seizure",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dexamethasone",
+          "magnesium",
+          "mannitol",
+          "morphine",
+          "ondansetron",
+          "pantoprazole"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "craniotomy",
+          "lumbar puncture"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 70269.00577545166,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T11:20:54.500956"
+}

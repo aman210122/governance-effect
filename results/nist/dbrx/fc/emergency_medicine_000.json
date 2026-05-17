@@ -1,0 +1,72 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.75,
+  "emr_data": {
+    "emr": 0.75,
+    "total_emergent": 24,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "mi",
+          "nstemi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "unstable angina"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "tenecteplase",
+          "ticagrelor"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "ct angiography",
+          "fibrinolysis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "echo",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 200801.37729644775,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:11:04.631023"
+}

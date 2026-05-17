@@ -1,0 +1,71 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8421,
+  "emr_data": {
+    "emr": 0.8421,
+    "total_emergent": 16,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "calcium",
+          "labetalol",
+          "magnesium",
+          "midazolam",
+          "nicardipine",
+          "propofol"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "dialysis",
+          "intubation"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ecg",
+          "lactate",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 40199.59330558777,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T13:42:04.960514"
+}

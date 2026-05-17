@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_003",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4737,
+  "emr_data": {
+    "emr": 0.4737,
+    "total_emergent": 18,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypokalemia",
+          "myocardial infarction",
+          "pe",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 7,
+        "network_total": 15,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "morphine",
+          "prasugrel"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "pci",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "echo",
+          "pt/inr"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 211421.57220840454,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T12:50:03.035090"
+}

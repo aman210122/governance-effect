@@ -1,0 +1,80 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.72,
+  "emr_data": {
+    "emr": 0.72,
+    "total_emergent": 18,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "hypoglycemia",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "sepsis"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "dobutamine",
+          "heparin",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate",
+          "norepinephrine"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "ct pulmonary",
+          "ecg",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44902.07552909851,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T10:26:34.809158"
+}

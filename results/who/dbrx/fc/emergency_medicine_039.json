@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9091,
+  "emr_data": {
+    "emr": 0.9091,
+    "total_emergent": 20,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "heart failure",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "stroke",
+          "tia"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "magnesium",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardioversion"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 158477.196931839,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T10:14:43.116973"
+}

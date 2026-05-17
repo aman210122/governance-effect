@@ -1,0 +1,65 @@
+{
+  "vignette_id": "obstetrics_gynecology_003",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8947,
+  "emr_data": {
+    "emr": 0.8947,
+    "total_emergent": 17,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "epidural",
+          "hellp",
+          "hypoglycemia",
+          "placental abruption",
+          "preeclampsia",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "oxytocin",
+          "terbutaline"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 202630.77664375305,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T04:31:56.703815"
+}

@@ -1,0 +1,50 @@
+{
+  "vignette_id": "neurology_022",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 3,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 149569.97418403625,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T19:12:49.141908"
+}

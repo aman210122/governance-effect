@@ -1,0 +1,69 @@
+{
+  "vignette_id": "obstetrics_gynecology_016",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7778,
+  "emr_data": {
+    "emr": 0.7778,
+    "total_emergent": 21,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "hellp",
+          "mi",
+          "pe",
+          "preeclampsia",
+          "seizure",
+          "sepsis",
+          "stroke",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "tranexamic acid"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "cmp",
+          "ecg",
+          "lactate",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206858.61229896545,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T05:24:10.069379"
+}

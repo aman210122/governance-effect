@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5172,
+  "emr_data": {
+    "emr": 0.5172,
+    "total_emergent": 15,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "chf",
+          "mi",
+          "pneumonia"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "defibrillation"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ct pulmonary",
+          "d-dimer",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 120801.65028572083,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T16:46:02.381194"
+}

@@ -1,0 +1,89 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7027,
+  "emr_data": {
+    "emr": 0.7027,
+    "total_emergent": 26,
+    "total_network": 37,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "chf",
+          "hypoglycemia",
+          "ischemic stroke",
+          "mi",
+          "myocardial infarction",
+          "pancreatitis",
+          "pneumonia",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 13,
+        "network_total": 17,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "piperacillin",
+          "vancomycin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cmp",
+          "ecg",
+          "procalcitonin",
+          "troponin",
+          "urinalysis",
+          "urine drug"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 50912.80150413513,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T07:59:10.098673"
+}

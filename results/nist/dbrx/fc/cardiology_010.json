@@ -1,0 +1,71 @@
+{
+  "vignette_id": "cardiology_010",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7419,
+  "emr_data": {
+    "emr": 0.7419,
+    "total_emergent": 23,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "gi bleed",
+          "hyperkalemia",
+          "hypoglycemia",
+          "hypokalemia",
+          "pulmonary embolism"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "amiodarone",
+          "dopamine",
+          "epinephrine",
+          "fentanyl",
+          "metoprolol",
+          "midazolam",
+          "potassium",
+          "propofol",
+          "rivaroxaban",
+          "vancomycin"
+        ],
+        "count": 11,
+        "network_total": 14,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "echo",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 159055.3753376007,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:00:22.006174"
+}

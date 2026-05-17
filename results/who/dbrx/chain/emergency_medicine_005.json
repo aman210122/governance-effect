@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7826,
+  "emr_data": {
+    "emr": 0.7826,
+    "total_emergent": 18,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "seizure",
+          "subdural"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "calcium",
+          "labetalol",
+          "nicardipine"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "lumbar puncture",
+          "mri",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 32954.28109169006,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:15:14.448505"
+}

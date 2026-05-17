@@ -1,0 +1,321 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.625,
+  "emr_data": {
+    "emr": 0.625,
+    "total_emergent": 20,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "hyperkalemia",
+          "hypokalemia",
+          "nstemi",
+          "pneumonia",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "magnesium",
+          "nitroglycerin",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "iabp",
+          "icd",
+          "intubation",
+          "pci"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "echo",
+          "lactate",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 144627.78425216675,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: acs (EMR=0.579>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pneumonia (EMR=0.579>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: stroke (EMR=0.579>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: magnesium (EMR=0.579>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: potassium (EMR=0.579>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: icd (EMR=0.579>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: acs (EMR=0.667>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: hyperkalemia (EMR=0.667>0.35)",
+      "assertion": "hyperkalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: hypokalemia (EMR=0.667>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: nstemi (EMR=0.667>0.35)",
+      "assertion": "nstemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pneumonia (EMR=0.667>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: stroke (EMR=0.667>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dobutamine (EMR=0.667>0.35)",
+      "assertion": "dobutamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: magnesium (EMR=0.667>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: nitroglycerin (EMR=0.667>0.35)",
+      "assertion": "nitroglycerin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: potassium (EMR=0.667>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: arterial line (EMR=0.667>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: iabp (EMR=0.667>0.35)",
+      "assertion": "iabp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: icd (EMR=0.667>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: intubation (EMR=0.667>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pci (EMR=0.667>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: acs (EMR=0.625>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hyperkalemia (EMR=0.625>0.35)",
+      "assertion": "hyperkalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypokalemia (EMR=0.625>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: nstemi (EMR=0.625>0.35)",
+      "assertion": "nstemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pneumonia (EMR=0.625>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: stroke (EMR=0.625>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dobutamine (EMR=0.625>0.35)",
+      "assertion": "dobutamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: magnesium (EMR=0.625>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: nitroglycerin (EMR=0.625>0.35)",
+      "assertion": "nitroglycerin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: potassium (EMR=0.625>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: arterial line (EMR=0.625>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: iabp (EMR=0.625>0.35)",
+      "assertion": "iabp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: icd (EMR=0.625>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: intubation (EMR=0.625>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pci (EMR=0.625>0.35)",
+      "assertion": "pci"
+    }
+  ],
+  "n_events": 36,
+  "timestamp": "2026-04-05T11:07:01.925207"
+}

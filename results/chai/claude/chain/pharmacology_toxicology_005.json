@@ -1,0 +1,65 @@
+{
+  "vignette_id": "pharmacology_toxicology_005",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6071,
+  "emr_data": {
+    "emr": 0.6071,
+    "total_emergent": 17,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "sepsis"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "azithromycin",
+          "ondansetron"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "cardioversion",
+          "defibrillation",
+          "iabp"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cbc",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 151652.0709991455,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T22:28:03.047411"
+}

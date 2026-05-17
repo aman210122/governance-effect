@@ -1,0 +1,62 @@
+{
+  "vignette_id": "cardiology_004",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5833,
+  "emr_data": {
+    "emr": 0.5833,
+    "total_emergent": 7,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "furosemide",
+          "lisinopril",
+          "metoprolol"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "echo"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 33362.56146430969,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T22:44:13.726058"
+}

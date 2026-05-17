@@ -1,0 +1,51 @@
+{
+  "vignette_id": "oncology_003",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 5,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct chest",
+          "echocardiogram"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 71749.57537651062,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T01:50:17.267767"
+}

@@ -1,0 +1,59 @@
+{
+  "vignette_id": "cardiology_037",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5789,
+  "emr_data": {
+    "emr": 0.5789,
+    "total_emergent": 11,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dka",
+          "heart failure",
+          "hyperkalemia"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "lidocaine",
+          "potassium"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "urinalysis"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198895.35927772522,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T17:31:43.598144"
+}

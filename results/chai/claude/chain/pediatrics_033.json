@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_033",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.76,
+  "emr_data": {
+    "emr": 0.76,
+    "total_emergent": 19,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "meningitis",
+          "pneumonia",
+          "sepsis",
+          "status epilepticus",
+          "stemi",
+          "stroke"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dexamethasone",
+          "magnesium",
+          "midazolam",
+          "prednisone",
+          "propofol"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "cmp",
+          "lactate",
+          "urinalysis"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 143996.9789981842,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T17:56:32.752442"
+}

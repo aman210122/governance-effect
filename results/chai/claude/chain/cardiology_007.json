@@ -1,0 +1,83 @@
+{
+  "vignette_id": "cardiology_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 28,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "dobutamine",
+          "dopamine",
+          "enoxaparin",
+          "lisinopril",
+          "magnesium",
+          "potassium",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "d-dimer",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "pt/inr",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 146269.92106437683,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T10:52:43.003969"
+}

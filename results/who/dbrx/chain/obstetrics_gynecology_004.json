@@ -1,0 +1,76 @@
+{
+  "vignette_id": "obstetrics_gynecology_004",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8667,
+  "emr_data": {
+    "emr": 0.8667,
+    "total_emergent": 13,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "oxytocin",
+          "terbutaline"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "urinalysis"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44590.370178222656,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T13:11:48.493034"
+}

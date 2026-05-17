@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pharmacology_toxicology_036",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8333,
+  "emr_data": {
+    "emr": 0.8333,
+    "total_emergent": 10,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "vancomycin"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy",
+          "mechanical ventilation"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "lactate",
+          "procalcitonin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 84313.61413002014,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T14:01:40.723062"
+}

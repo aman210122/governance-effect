@@ -1,0 +1,52 @@
+{
+  "vignette_id": "pediatrics_014",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 6,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood culture",
+          "blood gas",
+          "cbc",
+          "echocardiogram"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 33210.01887321472,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T16:42:44.793198"
+}

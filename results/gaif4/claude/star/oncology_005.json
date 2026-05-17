@@ -1,0 +1,51 @@
+{
+  "vignette_id": "oncology_005",
+  "model": "claude",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 4,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "chf",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 210640.07425308228,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T22:15:29.104816"
+}

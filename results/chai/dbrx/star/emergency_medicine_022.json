@@ -1,0 +1,82 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7429,
+  "emr_data": {
+    "emr": 0.7429,
+    "total_emergent": 26,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "cardiac tamponade",
+          "gi bleed",
+          "hypoglycemia",
+          "hypokalemia",
+          "mi",
+          "pe",
+          "pulmonary embolism",
+          "seizure"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "aspirin",
+          "heparin",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "mechanical ventilation",
+          "pci"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "ecg",
+          "echo",
+          "lactate",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 88599.6196269989,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T07:48:40.018588"
+}

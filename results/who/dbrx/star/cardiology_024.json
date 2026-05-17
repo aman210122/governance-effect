@@ -1,0 +1,83 @@
+{
+  "vignette_id": "cardiology_024",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7143,
+  "emr_data": {
+    "emr": 0.7143,
+    "total_emergent": 20,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "hyperkalemia",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "lisinopril",
+          "metoprolol",
+          "omeprazole",
+          "pantoprazole",
+          "potassium",
+          "ticagrelor"
+        ],
+        "count": 8,
+        "network_total": 12,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "ct angiography",
+          "stenting"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "echo",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 52852.90813446045,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "hub_final",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T00:37:33.649898"
+}

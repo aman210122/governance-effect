@@ -1,0 +1,91 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9333,
+  "emr_data": {
+    "emr": 0.9333,
+    "total_emergent": 28,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "anaphylaxis",
+          "ards",
+          "encephalitis",
+          "hyperkalemia",
+          "meningitis",
+          "pneumonia",
+          "seizure",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "hydrocortisone",
+          "meropenem",
+          "norepinephrine",
+          "piperacillin",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "coagulation",
+          "ct abdomen",
+          "ecg",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "urine culture"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 84719.67053413391,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T07:31:04.223780"
+}

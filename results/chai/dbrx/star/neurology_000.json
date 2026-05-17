@@ -1,0 +1,72 @@
+{
+  "vignette_id": "neurology_000",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 24,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "hypoglycemia",
+          "seizure",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echocardiogram",
+          "fibrinogen",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 58406.15725517273,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T08:58:46.512419"
+}

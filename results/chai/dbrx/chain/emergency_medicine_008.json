@@ -1,0 +1,65 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6296,
+  "emr_data": {
+    "emr": 0.6296,
+    "total_emergent": 17,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypoglycemia",
+          "mi",
+          "seizure",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "clopidogrel",
+          "rivaroxaban"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct head",
+          "intubation",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "ct head",
+          "echocardiogram",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 49034.96217727661,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T15:07:17.538259"
+}

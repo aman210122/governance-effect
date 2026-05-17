@@ -1,0 +1,55 @@
+{
+  "vignette_id": "obstetrics_gynecology_000",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.2917,
+  "emr_data": {
+    "emr": 0.2917,
+    "total_emergent": 7,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "hypoglycemia",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "oxytocin",
+          "succinylcholine"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 151721.70305252075,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T19:31:31.346035"
+}

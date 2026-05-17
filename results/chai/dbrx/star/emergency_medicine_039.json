@@ -1,0 +1,90 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9643,
+  "emr_data": {
+    "emr": 0.9643,
+    "total_emergent": 27,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "heart failure",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "potassium",
+          "rivaroxaban"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardioversion"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "urine drug"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 52683.627128601074,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T08:09:02.667556"
+}

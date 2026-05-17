@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_038",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.88,
+  "emr_data": {
+    "emr": 0.88,
+    "total_emergent": 22,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "hyperkalemia",
+          "pe",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "fentanyl",
+          "heparin",
+          "hydralazine",
+          "lisinopril",
+          "morphine",
+          "nicardipine",
+          "nifedipine",
+          "nitroprusside",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 13,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "echocardiogram",
+          "lactate",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201071.0735321045,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T17:35:27.504198"
+}

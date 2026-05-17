@@ -1,0 +1,60 @@
+{
+  "vignette_id": "neurology_011",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 12,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pancreatitis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "meropenem",
+          "phenytoin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cmp",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 168887.98213005066,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T17:13:56.165089"
+}

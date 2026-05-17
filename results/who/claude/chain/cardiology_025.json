@@ -1,0 +1,58 @@
+{
+  "vignette_id": "cardiology_025",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6111,
+  "emr_data": {
+    "emr": 0.6111,
+    "total_emergent": 11,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "lisinopril",
+          "magnesium",
+          "metformin",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri",
+          "stenting"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "urinalysis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 150693.0410861969,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T17:41:10.855936"
+}

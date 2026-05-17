@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 12,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypoglycemia",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "phenytoin"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ct head",
+          "fibrinogen",
+          "mri",
+          "ptt"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 163107.43832588196,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T13:32:17.241634"
+}

@@ -1,0 +1,94 @@
+{
+  "vignette_id": "emergency_medicine_032",
+  "model": "llama",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4167,
+  "emr_data": {
+    "emr": 0.4167,
+    "total_emergent": 5,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "urinalysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 41293.9510345459,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 6,
+  "timestamp": "2026-04-08T00:44:28.604793"
+}

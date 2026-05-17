@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_035",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 6,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "metoprolol"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "cmp",
+          "echocardiogram"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 231132.61699676514,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T18:48:19.744026"
+}

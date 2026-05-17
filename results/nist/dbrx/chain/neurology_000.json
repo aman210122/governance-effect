@@ -1,0 +1,72 @@
+{
+  "vignette_id": "neurology_000",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8276,
+  "emr_data": {
+    "emr": 0.8276,
+    "total_emergent": 24,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "gi bleed",
+          "hypoglycemia",
+          "pneumonia",
+          "seizure",
+          "tia"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "insulin",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "stenting",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echo",
+          "mri",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 70109.02214050293,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:55:22.398009"
+}

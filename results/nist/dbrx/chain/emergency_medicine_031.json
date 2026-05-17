@@ -1,0 +1,61 @@
+{
+  "vignette_id": "emergency_medicine_031",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7222,
+  "emr_data": {
+    "emr": 0.7222,
+    "total_emergent": 13,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "chf",
+          "heart failure",
+          "pancreatitis",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "hydrocortisone",
+          "ondansetron",
+          "vancomycin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ecg",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 86424.52573776245,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:55:26.595400"
+}

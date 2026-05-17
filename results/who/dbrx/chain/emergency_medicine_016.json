@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_016",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8947,
+  "emr_data": {
+    "emr": 0.8947,
+    "total_emergent": 17,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "cardiac tamponade",
+          "hyperkalemia",
+          "pneumothorax"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "fentanyl",
+          "ketamine",
+          "succinylcholine",
+          "tranexamic acid"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "coagulation",
+          "ct angiography",
+          "fibrinogen",
+          "lactate",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 48917.77539253235,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:22:28.301144"
+}

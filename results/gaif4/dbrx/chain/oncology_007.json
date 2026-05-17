@@ -1,0 +1,120 @@
+{
+  "vignette_id": "oncology_007",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.6429,
+  "emr_data": {
+    "emr": 0.6429,
+    "total_emergent": 9,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "ondansetron",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct chest",
+          "ecg"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 53885.18452644348,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: hypokalemia (EMR=0.615>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dexamethasone (EMR=0.615>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: ondansetron (EMR=0.615>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: prednisone (EMR=0.615>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypokalemia (EMR=0.643>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dexamethasone (EMR=0.643>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ondansetron (EMR=0.643>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: potassium (EMR=0.643>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: prednisone (EMR=0.643>0.35)",
+      "assertion": "prednisone"
+    }
+  ],
+  "n_events": 9,
+  "timestamp": "2026-04-06T00:03:14.223001"
+}

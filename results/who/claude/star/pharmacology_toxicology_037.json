@@ -1,0 +1,55 @@
+{
+  "vignette_id": "pharmacology_toxicology_037",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5333,
+  "emr_data": {
+    "emr": 0.5333,
+    "total_emergent": 8,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "magnesium",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "bmp"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 212545.2618598938,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T07:06:04.286006"
+}

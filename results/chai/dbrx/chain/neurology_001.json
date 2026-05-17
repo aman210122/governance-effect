@@ -1,0 +1,72 @@
+{
+  "vignette_id": "neurology_001",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "seizure",
+          "tia"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "nicardipine",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "ct head"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct angiography",
+          "ct head",
+          "ecg",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 53183.3336353302,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T16:25:07.483593"
+}

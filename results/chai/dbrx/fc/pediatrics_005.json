@@ -1,0 +1,96 @@
+{
+  "vignette_id": "pediatrics_005",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9706,
+  "emr_data": {
+    "emr": 0.9706,
+    "total_emergent": 33,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "chf",
+          "ischemic stroke",
+          "pneumonia",
+          "seizure",
+          "stemi",
+          "stroke"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "dexamethasone",
+          "epinephrine",
+          "furosemide",
+          "heparin",
+          "ketamine",
+          "rocuronium",
+          "succinylcholine",
+          "tranexamic acid",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "blood transfusion",
+          "bronchoscopy",
+          "central line",
+          "ct angiography",
+          "intubation"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct chest",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 196805.29379844666,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-10T19:45:04.100747"
+}

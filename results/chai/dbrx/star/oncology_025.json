@@ -1,0 +1,74 @@
+{
+  "vignette_id": "oncology_025",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 11,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "stenting",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 95592.49997138977,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T10:21:47.079683"
+}

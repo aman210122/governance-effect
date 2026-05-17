@@ -1,0 +1,63 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 15,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "hyperkalemia",
+          "meningitis"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "midazolam",
+          "ondansetron",
+          "phenytoin",
+          "propofol",
+          "sodium bicarbonate"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "intubation",
+          "lp"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "coagulation",
+          "fibrinogen",
+          "urine drug"
+        ],
+        "count": 4,
+        "network_total": 11,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 283753.4952163696,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T13:50:38.921138"
+}

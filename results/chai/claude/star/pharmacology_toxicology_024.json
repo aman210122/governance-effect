@@ -1,0 +1,65 @@
+{
+  "vignette_id": "pharmacology_toxicology_024",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4583,
+  "emr_data": {
+    "emr": 0.4583,
+    "total_emergent": 11,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "hyperkalemia",
+          "hypokalemia",
+          "seizure"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "calcium",
+          "methylprednisolone",
+          "metoprolol",
+          "ondansetron",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 196086.91024780273,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T08:34:34.693810"
+}

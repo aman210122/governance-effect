@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_011",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 22,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "heart failure",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "hydralazine",
+          "metoprolol",
+          "potassium",
+          "propofol",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "defibrillation",
+          "mri",
+          "pacemaker"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "echocardiogram",
+          "mri",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 45098.363637924194,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T15:54:01.608234"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "cardiology_005",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 9,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pe",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "furosemide",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 55691.922187805176,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T08:15:54.334465"
+}

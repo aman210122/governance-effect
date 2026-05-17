@@ -1,0 +1,73 @@
+{
+  "vignette_id": "neurology_000",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8065,
+  "emr_data": {
+    "emr": 0.8065,
+    "total_emergent": 25,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "myocardial infarction",
+          "seizure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "heparin",
+          "rivaroxaban",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "fibrinolysis",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 47900.80642700195,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T18:54:09.697025"
+}

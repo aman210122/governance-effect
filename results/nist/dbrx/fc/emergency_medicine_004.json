@@ -1,0 +1,85 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8222,
+  "emr_data": {
+    "emr": 0.8222,
+    "total_emergent": 37,
+    "total_network": 45,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "dvt",
+          "gi bleed",
+          "mi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "sepsis",
+          "septic shock",
+          "tension pneumothorax"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "enoxaparin",
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "norepinephrine",
+          "ticagrelor"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "cath lab",
+          "central line",
+          "ct angiography",
+          "ecmo",
+          "surgical consult"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "lactate",
+          "troponin"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 224941.22219085693,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:25:45.591347"
+}

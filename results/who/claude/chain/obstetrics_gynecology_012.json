@@ -1,0 +1,61 @@
+{
+  "vignette_id": "obstetrics_gynecology_012",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7222,
+  "emr_data": {
+    "emr": 0.7222,
+    "total_emergent": 13,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "magnesium sulfate"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "fibrinogen",
+          "ptt"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 138485.71944236755,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T01:30:59.394549"
+}

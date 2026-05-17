@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pharmacology_toxicology_037",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 12,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "epinephrine",
+          "methylprednisolone",
+          "piperacillin",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood culture"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 287805.5148124695,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T16:19:01.668947"
+}

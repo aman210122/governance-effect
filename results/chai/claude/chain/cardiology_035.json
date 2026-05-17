@@ -1,0 +1,78 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6875,
+  "emr_data": {
+    "emr": 0.6875,
+    "total_emergent": 22,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "clopidogrel",
+          "furosemide",
+          "insulin",
+          "lisinopril",
+          "metoprolol",
+          "omeprazole",
+          "pantoprazole",
+          "prasugrel",
+          "prednisone",
+          "rivaroxaban",
+          "ticagrelor"
+        ],
+        "count": 13,
+        "network_total": 16,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "pericardiocentesis",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cmp",
+          "echocardiogram",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 5,
+        "network_total": 12,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 147671.46468162537,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T12:16:11.452555"
+}

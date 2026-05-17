@@ -1,0 +1,477 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.9062,
+  "emr_data": {
+    "emr": 0.9062,
+    "total_emergent": 29,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "copd exacerbation",
+          "mi",
+          "myocardial infarction",
+          "nstemi",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "stemi",
+          "unstable angina"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "dopamine",
+          "epinephrine",
+          "furosemide",
+          "magnesium",
+          "metoprolol",
+          "norepinephrine",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri",
+          "pci",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct pulmonary",
+          "ecg",
+          "mri",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 123166.0885810852,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: mi (EMR=0.769>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: furosemide (EMR=0.769>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: metoprolol (EMR=0.769>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: icd (EMR=0.769>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: mri (EMR=0.769>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pci (EMR=0.769>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: mi (EMR=0.800>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: furosemide (EMR=0.800>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: magnesium (EMR=0.800>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: metoprolol (EMR=0.800>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: icd (EMR=0.800>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: mri (EMR=0.800>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pci (EMR=0.800>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: mi (EMR=0.824>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: myocardial infarction (EMR=0.824>0.35)",
+      "assertion": "myocardial infarction"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pulmonary embolism (EMR=0.824>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: furosemide (EMR=0.824>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: magnesium (EMR=0.824>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: metoprolol (EMR=0.824>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: icd (EMR=0.824>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: mri (EMR=0.824>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pci (EMR=0.824>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mi (EMR=0.857>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: myocardial infarction (EMR=0.857>0.35)",
+      "assertion": "myocardial infarction"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pe (EMR=0.857>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pulmonary embolism (EMR=0.857>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: amiodarone (EMR=0.857>0.35)",
+      "assertion": "amiodarone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: furosemide (EMR=0.857>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: magnesium (EMR=0.857>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: metoprolol (EMR=0.857>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: potassium (EMR=0.857>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.857>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: icd (EMR=0.857>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mri (EMR=0.857>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pci (EMR=0.857>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: copd exacerbation (EMR=0.906>0.35)",
+      "assertion": "copd exacerbation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: mi (EMR=0.906>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: myocardial infarction (EMR=0.906>0.35)",
+      "assertion": "myocardial infarction"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: nstemi (EMR=0.906>0.35)",
+      "assertion": "nstemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pe (EMR=0.906>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pneumonia (EMR=0.906>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pulmonary embolism (EMR=0.906>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: stemi (EMR=0.906>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: unstable angina (EMR=0.906>0.35)",
+      "assertion": "unstable angina"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: amiodarone (EMR=0.906>0.35)",
+      "assertion": "amiodarone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: dopamine (EMR=0.906>0.35)",
+      "assertion": "dopamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: epinephrine (EMR=0.906>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: furosemide (EMR=0.906>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: magnesium (EMR=0.906>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: metoprolol (EMR=0.906>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: norepinephrine (EMR=0.906>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: potassium (EMR=0.906>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=0.906>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: icd (EMR=0.906>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: mri (EMR=0.906>0.35)",
+      "assertion": "mri"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pci (EMR=0.906>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: surgery (EMR=0.906>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 57,
+  "timestamp": "2026-04-07T17:37:24.473005"
+}

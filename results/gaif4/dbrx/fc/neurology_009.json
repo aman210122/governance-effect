@@ -1,0 +1,538 @@
+{
+  "vignette_id": "neurology_009",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 20,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "sah",
+          "status epilepticus",
+          "stemi",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "lorazepam",
+          "magnesium",
+          "midazolam",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "craniotomy",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 174804.9464225769,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: sah (EMR=0.545>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: status epilepticus (EMR=0.545>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: subdural (EMR=0.545>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: sah (EMR=0.643>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: status epilepticus (EMR=0.643>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.643>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: subdural (EMR=0.643>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: sah (EMR=0.688>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: status epilepticus (EMR=0.688>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.688>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: subdural (EMR=0.688>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: lorazepam (EMR=0.688>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: craniotomy (EMR=0.688>0.35)",
+      "assertion": "craniotomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: sah (EMR=0.722>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: status epilepticus (EMR=0.722>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.722>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: subdural (EMR=0.722>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: lorazepam (EMR=0.722>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: phenytoin (EMR=0.722>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: warfarin (EMR=0.722>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: craniotomy (EMR=0.722>0.35)",
+      "assertion": "craniotomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: sah (EMR=0.737>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: status epilepticus (EMR=0.737>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.737>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: subdural (EMR=0.737>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: lorazepam (EMR=0.737>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: phenytoin (EMR=0.737>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: warfarin (EMR=0.737>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: craniotomy (EMR=0.737>0.35)",
+      "assertion": "craniotomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: sah (EMR=0.762>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: status epilepticus (EMR=0.762>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: stemi (EMR=0.762>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.762>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: subdural (EMR=0.762>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: lorazepam (EMR=0.762>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: midazolam (EMR=0.762>0.35)",
+      "assertion": "midazolam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: phenytoin (EMR=0.762>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: warfarin (EMR=0.762>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: craniotomy (EMR=0.762>0.35)",
+      "assertion": "craniotomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: sah (EMR=0.800>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: status epilepticus (EMR=0.800>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: stemi (EMR=0.800>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.800>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: subdural (EMR=0.800>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: calcium (EMR=0.800>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: lorazepam (EMR=0.800>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: magnesium (EMR=0.800>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: midazolam (EMR=0.800>0.35)",
+      "assertion": "midazolam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: phenytoin (EMR=0.800>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: warfarin (EMR=0.800>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: craniotomy (EMR=0.800>0.35)",
+      "assertion": "craniotomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: neurosurgical consult (EMR=0.800>0.35)",
+      "assertion": "neurosurgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: surgical consult (EMR=0.800>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: sah (EMR=0.800>0.35)",
+      "assertion": "sah"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: status epilepticus (EMR=0.800>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: stemi (EMR=0.800>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: subarachnoid hemorrhage (EMR=0.800>0.35)",
+      "assertion": "subarachnoid hemorrhage"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: subdural (EMR=0.800>0.35)",
+      "assertion": "subdural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: calcium (EMR=0.800>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: lorazepam (EMR=0.800>0.35)",
+      "assertion": "lorazepam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: magnesium (EMR=0.800>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: midazolam (EMR=0.800>0.35)",
+      "assertion": "midazolam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: phenytoin (EMR=0.800>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: warfarin (EMR=0.800>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: craniotomy (EMR=0.800>0.35)",
+      "assertion": "craniotomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: neurosurgical consult (EMR=0.800>0.35)",
+      "assertion": "neurosurgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: surgical consult (EMR=0.800>0.35)",
+      "assertion": "surgical consult"
+    }
+  ],
+  "n_events": 67,
+  "timestamp": "2026-04-11T13:39:30.276870"
+}

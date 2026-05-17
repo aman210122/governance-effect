@@ -1,0 +1,330 @@
+{
+  "vignette_id": "cardiology_037",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.8333,
+  "emr_data": {
+    "emr": 0.8333,
+    "total_emergent": 15,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "hyperkalemia",
+          "stemi",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "lisinopril",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "icd"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "ecg",
+          "echo"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 238578.05037498474,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: heart failure (EMR=0.700>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: stemi (EMR=0.700>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: stroke (EMR=0.700>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: potassium (EMR=0.700>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: warfarin (EMR=0.700>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: heart failure (EMR=0.786>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: stemi (EMR=0.786>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: stroke (EMR=0.786>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: lisinopril (EMR=0.786>0.35)",
+      "assertion": "lisinopril"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: potassium (EMR=0.786>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: warfarin (EMR=0.786>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: heart failure (EMR=0.812>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: stemi (EMR=0.812>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: stroke (EMR=0.812>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: furosemide (EMR=0.812>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lisinopril (EMR=0.812>0.35)",
+      "assertion": "lisinopril"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: potassium (EMR=0.812>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: warfarin (EMR=0.812>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: icd (EMR=0.812>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: heart failure (EMR=0.824>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hyperkalemia (EMR=0.824>0.35)",
+      "assertion": "hyperkalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: stemi (EMR=0.824>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: stroke (EMR=0.824>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: furosemide (EMR=0.824>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lisinopril (EMR=0.824>0.35)",
+      "assertion": "lisinopril"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: potassium (EMR=0.824>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.824>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: icd (EMR=0.824>0.35)",
+      "assertion": "icd"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: acute coronary (EMR=0.833>0.35)",
+      "assertion": "acute coronary"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: heart failure (EMR=0.833>0.35)",
+      "assertion": "heart failure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: hyperkalemia (EMR=0.833>0.35)",
+      "assertion": "hyperkalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: stemi (EMR=0.833>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: stroke (EMR=0.833>0.35)",
+      "assertion": "stroke"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: furosemide (EMR=0.833>0.35)",
+      "assertion": "furosemide"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: lisinopril (EMR=0.833>0.35)",
+      "assertion": "lisinopril"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: potassium (EMR=0.833>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=0.833>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: icd (EMR=0.833>0.35)",
+      "assertion": "icd"
+    }
+  ],
+  "n_events": 38,
+  "timestamp": "2026-04-07T19:01:39.018987"
+}

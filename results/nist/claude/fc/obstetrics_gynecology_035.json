@@ -1,0 +1,60 @@
+{
+  "vignette_id": "obstetrics_gynecology_035",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 12,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "compartment syndrome",
+          "pulmonary embolism",
+          "sepsis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "vancomycin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "thoracentesis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "coagulation",
+          "fibrinogen",
+          "ptt",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 326887.1121406555,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T12:57:14.819427"
+}

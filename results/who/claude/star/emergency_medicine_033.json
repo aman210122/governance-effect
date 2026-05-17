@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_033",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4412,
+  "emr_data": {
+    "emr": 0.4412,
+    "total_emergent": 15,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "pe",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "fentanyl",
+          "heparin",
+          "morphine",
+          "tenecteplase"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "mri",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 11,
+        "single_total": 10
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198758.71658325195,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:45:09.098167"
+}

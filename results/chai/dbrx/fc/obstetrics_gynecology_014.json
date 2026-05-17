@@ -1,0 +1,100 @@
+{
+  "vignette_id": "obstetrics_gynecology_014",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 16,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "epidural",
+          "hypokalemia",
+          "seizure"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "fentanyl",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "oxytocin",
+          "terbutaline",
+          "tranexamic acid"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "operating room"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "pt/inr",
+          "urinalysis"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 188840.14439582825,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy_r0",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "triage_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "treatment_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 5,
+  "timestamp": "2026-04-11T01:02:57.831614"
+}

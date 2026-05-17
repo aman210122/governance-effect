@@ -1,0 +1,82 @@
+{
+  "vignette_id": "pharmacology_toxicology_005",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 12,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "heart failure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "epinephrine",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "defibrillation",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 221830.72972297668,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "treatment",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-10T07:21:45.575060"
+}

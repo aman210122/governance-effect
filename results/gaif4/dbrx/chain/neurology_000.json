@@ -1,0 +1,296 @@
+{
+  "vignette_id": "neurology_000",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 16,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "gi bleed",
+          "hypoglycemia",
+          "meningitis",
+          "seizure",
+          "status epilepticus"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "insulin",
+          "levetiracetam",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 40781.40830993652,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: gi bleed (EMR=0.545>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: warfarin (EMR=0.545>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: surgery (EMR=0.545>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: encephalitis (EMR=0.684>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: gi bleed (EMR=0.684>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: hypoglycemia (EMR=0.684>0.35)",
+      "assertion": "hypoglycemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: meningitis (EMR=0.684>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: seizure (EMR=0.684>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: heparin (EMR=0.684>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: insulin (EMR=0.684>0.35)",
+      "assertion": "insulin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: warfarin (EMR=0.684>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: surgery (EMR=0.684>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: encephalitis (EMR=0.619>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: gi bleed (EMR=0.619>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: hypoglycemia (EMR=0.619>0.35)",
+      "assertion": "hypoglycemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: meningitis (EMR=0.619>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: seizure (EMR=0.619>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: heparin (EMR=0.619>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: insulin (EMR=0.619>0.35)",
+      "assertion": "insulin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: warfarin (EMR=0.619>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: surgery (EMR=0.619>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: encephalitis (EMR=0.667>0.35)",
+      "assertion": "encephalitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: gi bleed (EMR=0.667>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypoglycemia (EMR=0.667>0.35)",
+      "assertion": "hypoglycemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: meningitis (EMR=0.667>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: seizure (EMR=0.667>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: status epilepticus (EMR=0.667>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: heparin (EMR=0.667>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: insulin (EMR=0.667>0.35)",
+      "assertion": "insulin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: levetiracetam (EMR=0.667>0.35)",
+      "assertion": "levetiracetam"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: phenytoin (EMR=0.667>0.35)",
+      "assertion": "phenytoin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.667>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: surgery (EMR=0.667>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 33,
+  "timestamp": "2026-04-05T23:26:40.651849"
+}

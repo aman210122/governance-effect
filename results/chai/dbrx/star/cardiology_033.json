@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_033",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9333,
+  "emr_data": {
+    "emr": 0.9333,
+    "total_emergent": 14,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "stemi",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "magnesium",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ecg",
+          "echo",
+          "mri",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 73860.57591438293,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T08:48:38.680639"
+}

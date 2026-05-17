@@ -1,0 +1,81 @@
+{
+  "vignette_id": "neurology_003",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 33,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "status epilepticus",
+          "stemi",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "aspirin",
+          "clopidogrel",
+          "enoxaparin",
+          "fentanyl",
+          "heparin",
+          "levetiracetam",
+          "mannitol",
+          "nicardipine",
+          "omeprazole",
+          "phenytoin",
+          "prasugrel",
+          "propofol",
+          "rivaroxaban",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 17,
+        "network_total": 17,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct head",
+          "mri",
+          "thrombolysis"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "coagulation",
+          "ct angiography",
+          "ct head",
+          "fibrinogen",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 48189.86892700195,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T18:56:36.685596"
+}

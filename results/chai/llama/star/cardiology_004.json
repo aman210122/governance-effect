@@ -1,0 +1,48 @@
+{
+  "vignette_id": "cardiology_004",
+  "model": "llama",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 2,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 46274.15633201599,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T00:54:59.048442"
+}

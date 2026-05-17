@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.913,
+  "emr_data": {
+    "emr": 0.913,
+    "total_emergent": 21,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "copd exacerbation",
+          "hyperkalemia",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "stroke",
+          "tia"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "rivaroxaban"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardioversion"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "cbc",
+          "ct pulmonary",
+          "lactate",
+          "procalcitonin",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 73963.95492553711,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:05:18.172139"
+}

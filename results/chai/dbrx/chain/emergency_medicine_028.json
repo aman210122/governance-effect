@@ -1,0 +1,78 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.88,
+  "emr_data": {
+    "emr": 0.88,
+    "total_emergent": 22,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "myocardial infarction",
+          "pancreatitis",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "heparin",
+          "meropenem",
+          "piperacillin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "embolectomy",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echo",
+          "pt/inr",
+          "ptt",
+          "urinalysis"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 52312.55602836609,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:28:22.809464"
+}

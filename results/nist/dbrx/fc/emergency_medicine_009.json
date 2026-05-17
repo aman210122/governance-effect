@@ -1,0 +1,83 @@
+{
+  "vignette_id": "emergency_medicine_009",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 35,
+    "total_network": 40,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "seizure",
+          "stemi",
+          "subarachnoid hemorrhage",
+          "tia"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "labetalol",
+          "metoprolol",
+          "nicardipine",
+          "nitroglycerin",
+          "omeprazole",
+          "pantoprazole",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 14,
+        "network_total": 14,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "ct head",
+          "ct scan",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct head",
+          "ecg",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 172056.30016326904,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:41:07.559802"
+}

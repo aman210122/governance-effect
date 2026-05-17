@@ -1,0 +1,65 @@
+{
+  "vignette_id": "cardiology_020",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8095,
+  "emr_data": {
+    "emr": 0.8095,
+    "total_emergent": 17,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "hypokalemia"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "magnesium",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri",
+          "pacemaker"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp",
+          "bnp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "mri"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 59758.16798210144,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T08:32:39.153729"
+}

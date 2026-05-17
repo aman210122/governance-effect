@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6875,
+  "emr_data": {
+    "emr": 0.6875,
+    "total_emergent": 11,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "mi",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "heparin",
+          "magnesium",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 22775.150775909424,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-03T18:53:37.615622"
+}

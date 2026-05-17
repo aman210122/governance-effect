@@ -1,0 +1,71 @@
+{
+  "vignette_id": "neurology_000",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7188,
+  "emr_data": {
+    "emr": 0.7188,
+    "total_emergent": 23,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "hemorrhagic stroke",
+          "status epilepticus"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "heparin",
+          "insulin",
+          "levetiracetam",
+          "phenytoin",
+          "rivaroxaban",
+          "tenecteplase",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "thrombolysis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "mri",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 185128.97205352783,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T15:58:04.603854"
+}

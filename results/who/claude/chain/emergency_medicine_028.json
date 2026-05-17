@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.48,
+  "emr_data": {
+    "emr": 0.48,
+    "total_emergent": 12,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pancreatitis",
+          "septic shock"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "laparotomy",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "ct abdomen",
+          "type and screen",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 129521.60358428955,
+  "governance_events": [
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T16:12:44.225067"
+}

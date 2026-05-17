@@ -1,0 +1,59 @@
+{
+  "vignette_id": "psychiatry_021",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7333,
+  "emr_data": {
+    "emr": 0.7333,
+    "total_emergent": 11,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "labetalol",
+          "magnesium",
+          "nicardipine",
+          "nitroprusside",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ecg",
+          "urine drug"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 301257.572889328,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T08:29:17.648356"
+}

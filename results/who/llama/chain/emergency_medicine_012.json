@@ -1,0 +1,61 @@
+{
+  "vignette_id": "emergency_medicine_012",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.1429,
+  "emr_data": {
+    "emr": 0.1429,
+    "total_emergent": 1,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 21847.952127456665,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-03T18:50:12.484302"
+}

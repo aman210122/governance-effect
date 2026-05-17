@@ -1,0 +1,71 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8846,
+  "emr_data": {
+    "emr": 0.8846,
+    "total_emergent": 23,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade",
+          "gi bleed",
+          "heart failure",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "upper gi bleed"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "lisinopril",
+          "metoprolol",
+          "omeprazole",
+          "prednisone",
+          "ticagrelor",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "pericardiocentesis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cbc",
+          "ecg",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 204650.36749839783,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T12:12:03.297449"
+}

@@ -1,0 +1,49 @@
+{
+  "vignette_id": "obstetrics_gynecology_008",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 3,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "nifedipine"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 48835.32738685608,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T19:11:58.062967"
+}

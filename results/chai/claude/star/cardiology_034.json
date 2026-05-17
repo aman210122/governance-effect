@@ -1,0 +1,86 @@
+{
+  "vignette_id": "cardiology_034",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6765,
+  "emr_data": {
+    "emr": 0.6765,
+    "total_emergent": 23,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "hemorrhagic stroke",
+          "ischemic stroke",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "metformin",
+          "nicardipine",
+          "nitroprusside",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "cardiac catheterization",
+          "ct angiography",
+          "ecmo",
+          "iabp"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "ct abdomen",
+          "ct angiography",
+          "ct chest",
+          "ecg",
+          "echocardiogram"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 210489.87126350403,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T17:20:35.952246"
+}

@@ -1,0 +1,56 @@
+{
+  "vignette_id": "pediatrics_038",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 8,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "hyperkalemia"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "ptt",
+          "urinalysis"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 145465.4495716095,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T18:10:40.675856"
+}

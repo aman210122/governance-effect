@@ -1,0 +1,50 @@
+{
+  "vignette_id": "oncology_038",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 207455.21450042725,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T20:45:28.965294"
+}

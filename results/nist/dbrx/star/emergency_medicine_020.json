@@ -1,0 +1,95 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9216,
+  "emr_data": {
+    "emr": 0.9216,
+    "total_emergent": 47,
+    "total_network": 51,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "cardiac tamponade",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi",
+          "myocardial infarction",
+          "nstemi",
+          "pe",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 12,
+        "network_total": 12,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "fentanyl",
+          "heparin",
+          "insulin",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate",
+          "metoprolol",
+          "midazolam",
+          "norepinephrine",
+          "potassium",
+          "propofol",
+          "sodium bicarbonate",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 18,
+        "network_total": 19,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "cardiac catheterization",
+          "ct head",
+          "defibrillation",
+          "ecmo",
+          "pci",
+          "pericardiocentesis"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "coagulation",
+          "ct head",
+          "ct pulmonary",
+          "echo",
+          "lactate",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 68976.73606872559,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T17:59:36.548506"
+}

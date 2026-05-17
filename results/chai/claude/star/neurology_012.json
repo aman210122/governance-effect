@@ -1,0 +1,78 @@
+{
+  "vignette_id": "neurology_012",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 30,
+    "total_network": 45,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "hemorrhagic stroke",
+          "hyperkalemia",
+          "ischemic stroke",
+          "sah",
+          "sepsis"
+        ],
+        "count": 7,
+        "network_total": 15,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "dexamethasone",
+          "ketamine",
+          "labetalol",
+          "magnesium",
+          "magnesium sulfate",
+          "nicardipine",
+          "potassium",
+          "rocuronium",
+          "succinylcholine",
+          "vancomycin"
+        ],
+        "count": 11,
+        "network_total": 16,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct head",
+          "lp",
+          "mri",
+          "neurosurgical consult",
+          "surgical consult",
+          "thrombolysis"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "ct head",
+          "ecg",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 212201.58457756042,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T18:29:33.734469"
+}

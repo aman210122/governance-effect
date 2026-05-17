@@ -1,0 +1,99 @@
+{
+  "vignette_id": "neurology_003",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8148,
+  "emr_data": {
+    "emr": 0.8148,
+    "total_emergent": 22,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "encephalitis",
+          "meningitis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "levetiracetam",
+          "mannitol",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "dialysis",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "coagulation",
+          "ct angiography",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 218796.1301803589,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 4,
+  "timestamp": "2026-04-09T12:40:06.152681"
+}

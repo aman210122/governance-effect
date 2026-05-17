@@ -1,0 +1,523 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.8636,
+  "emr_data": {
+    "emr": 0.8636,
+    "total_emergent": 19,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "epinephrine",
+          "hydralazine",
+          "lidocaine",
+          "norepinephrine",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cath lab",
+          "dialysis",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 131642.21334457397,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: cardiac tamponade (EMR=0.750>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: epinephrine (EMR=0.750>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: norepinephrine (EMR=0.750>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: cath lab (EMR=0.750>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: cardiac tamponade (EMR=0.786>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: epinephrine (EMR=0.786>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: norepinephrine (EMR=0.786>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: arterial line (EMR=0.786>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: cath lab (EMR=0.786>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: surgery (EMR=0.786>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: cardiac tamponade (EMR=0.812>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: epinephrine (EMR=0.812>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: lidocaine (EMR=0.812>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: norepinephrine (EMR=0.812>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: arterial line (EMR=0.812>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: cath lab (EMR=0.812>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: surgery (EMR=0.812>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: cardiac tamponade (EMR=0.833>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: epinephrine (EMR=0.833>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: lidocaine (EMR=0.833>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: norepinephrine (EMR=0.833>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: prednisone (EMR=0.833>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: arterial line (EMR=0.833>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: cath lab (EMR=0.833>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: surgery (EMR=0.833>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: cardiac tamponade (EMR=0.833>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: epinephrine (EMR=0.833>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: lidocaine (EMR=0.833>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: norepinephrine (EMR=0.833>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: prednisone (EMR=0.833>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: arterial line (EMR=0.833>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: cath lab (EMR=0.833>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: surgery (EMR=0.833>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: cardiac tamponade (EMR=0.850>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: epinephrine (EMR=0.850>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: hydralazine (EMR=0.850>0.35)",
+      "assertion": "hydralazine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: lidocaine (EMR=0.850>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: norepinephrine (EMR=0.850>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: prednisone (EMR=0.850>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: arterial line (EMR=0.850>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: cath lab (EMR=0.850>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: dialysis (EMR=0.850>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: surgery (EMR=0.850>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: cardiac tamponade (EMR=0.850>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: epinephrine (EMR=0.850>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: hydralazine (EMR=0.850>0.35)",
+      "assertion": "hydralazine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: lidocaine (EMR=0.850>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: norepinephrine (EMR=0.850>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: prednisone (EMR=0.850>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: arterial line (EMR=0.850>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: cath lab (EMR=0.850>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: dialysis (EMR=0.850>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: surgery (EMR=0.850>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: cardiac tamponade (EMR=0.864>0.35)",
+      "assertion": "cardiac tamponade"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: aspirin (EMR=0.864>0.35)",
+      "assertion": "aspirin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: epinephrine (EMR=0.864>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: hydralazine (EMR=0.864>0.35)",
+      "assertion": "hydralazine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: lidocaine (EMR=0.864>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: norepinephrine (EMR=0.864>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: prednisone (EMR=0.864>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: warfarin (EMR=0.864>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: arterial line (EMR=0.864>0.35)",
+      "assertion": "arterial line"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: cath lab (EMR=0.864>0.35)",
+      "assertion": "cath lab"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: dialysis (EMR=0.864>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: surgery (EMR=0.864>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 65,
+  "timestamp": "2026-04-11T12:56:06.430013"
+}

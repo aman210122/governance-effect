@@ -1,0 +1,82 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9189,
+  "emr_data": {
+    "emr": 0.9189,
+    "total_emergent": 34,
+    "total_network": 37,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "aortic dissection",
+          "hyperkalemia",
+          "ischemic stroke",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "dobutamine",
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "magnesium",
+          "midazolam",
+          "norepinephrine",
+          "pantoprazole"
+        ],
+        "count": 12,
+        "network_total": 12,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "fibrinolysis",
+          "pci"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 52562.88528442383,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:22:37.271443"
+}

@@ -1,0 +1,84 @@
+{
+  "vignette_id": "emergency_medicine_018",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.913,
+  "emr_data": {
+    "emr": 0.913,
+    "total_emergent": 21,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "epidural",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "ondansetron",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture",
+          "mri",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "mri",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 83137.6302242279,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T07:42:09.842204"
+}

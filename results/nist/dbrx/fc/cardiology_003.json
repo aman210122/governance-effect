@@ -1,0 +1,62 @@
+{
+  "vignette_id": "cardiology_003",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 15,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "furosemide",
+          "insulin",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 263853.4286022186,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T14:35:08.361394"
+}

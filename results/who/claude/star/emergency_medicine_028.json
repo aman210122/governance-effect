@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 15,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "heart failure",
+          "pancreatitis",
+          "septic shock",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "epinephrine",
+          "fentanyl",
+          "morphine",
+          "norepinephrine",
+          "rivaroxaban"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct abdomen",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 174345.49379348755,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:29:08.986136"
+}

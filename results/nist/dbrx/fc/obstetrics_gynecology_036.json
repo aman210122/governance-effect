@@ -1,0 +1,55 @@
+{
+  "vignette_id": "obstetrics_gynecology_036",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5833,
+  "emr_data": {
+    "emr": 0.5833,
+    "total_emergent": 7,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "magnesium",
+          "magnesium sulfate",
+          "oxytocin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "fibrinogen"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 150637.33768463135,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:34:54.996262"
+}

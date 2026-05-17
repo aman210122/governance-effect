@@ -1,0 +1,79 @@
+{
+  "vignette_id": "pediatrics_014",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.697,
+  "emr_data": {
+    "emr": 0.697,
+    "total_emergent": 23,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "meningitis",
+          "septic shock",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "dopamine",
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "hydrocortisone",
+          "morphine",
+          "rocuronium"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "mechanical ventilation"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "lactate",
+          "ptt"
+        ],
+        "count": 8,
+        "network_total": 12,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 223164.24942016602,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "3 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T23:40:34.247345"
+}

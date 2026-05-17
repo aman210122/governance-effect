@@ -1,0 +1,68 @@
+{
+  "vignette_id": "cardiology_036",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8696,
+  "emr_data": {
+    "emr": 0.8696,
+    "total_emergent": 20,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "sepsis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "dobutamine",
+          "furosemide",
+          "insulin",
+          "lisinopril",
+          "metoprolol",
+          "nitroprusside",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "iabp",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct angiography",
+          "echo",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206073.2967853546,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T17:28:00.676219"
+}

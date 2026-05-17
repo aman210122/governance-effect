@@ -1,0 +1,69 @@
+{
+  "vignette_id": "neurology_021",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 21,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "dvt",
+          "epidural",
+          "gi bleed",
+          "seizure",
+          "sepsis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "heparin",
+          "levetiracetam",
+          "ondansetron",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation",
+          "lumbar puncture"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 42528.40447425842,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:47:22.620929"
+}

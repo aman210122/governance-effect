@@ -1,0 +1,61 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.65,
+  "emr_data": {
+    "emr": 0.65,
+    "total_emergent": 13,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "laparotomy",
+          "mri",
+          "surgical consult"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct abdomen",
+          "ct angiography",
+          "ct chest",
+          "mri",
+          "type and screen",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198453.4981250763,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:47:17.272232"
+}

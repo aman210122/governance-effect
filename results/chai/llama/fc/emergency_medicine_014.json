@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.1538,
+  "emr_data": {
+    "emr": 0.1538,
+    "total_emergent": 2,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "lactate"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 99411.00549697876,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-09T08:42:28.689524"
+}

@@ -1,0 +1,52 @@
+{
+  "vignette_id": "oncology_009",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 4,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "magnesium"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206823.48704338074,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T19:05:50.154167"
+}

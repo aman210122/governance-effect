@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5758,
+  "emr_data": {
+    "emr": 0.5758,
+    "total_emergent": 19,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "hyperkalemia",
+          "hypokalemia"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "labetalol",
+          "metoprolol",
+          "midazolam",
+          "ondansetron",
+          "propofol",
+          "sodium bicarbonate"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "bnp",
+          "cmp",
+          "coagulation",
+          "urine drug"
+        ],
+        "count": 5,
+        "network_total": 13,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 202489.2294406891,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T07:25:38.956576"
+}

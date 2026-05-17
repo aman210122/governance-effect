@@ -1,0 +1,65 @@
+{
+  "vignette_id": "neurology_035",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7727,
+  "emr_data": {
+    "emr": 0.7727,
+    "total_emergent": 17,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "insulin",
+          "levetiracetam",
+          "metformin",
+          "pantoprazole",
+          "phenytoin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "craniotomy",
+          "ct head",
+          "dialysis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct chest",
+          "ct head",
+          "ecg",
+          "lactate"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 305584.2378139496,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T23:46:07.720382"
+}

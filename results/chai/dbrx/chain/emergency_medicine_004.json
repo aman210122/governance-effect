@@ -1,0 +1,89 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.825,
+  "emr_data": {
+    "emr": 0.825,
+    "total_emergent": 33,
+    "total_network": 40,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "cardiac tamponade",
+          "mi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "morphine",
+          "norepinephrine",
+          "propofol",
+          "ticagrelor"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "cardiac catheterization",
+          "cath lab",
+          "ct angiography",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "lactate",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 46482.57493972778,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:03:42.634336"
+}

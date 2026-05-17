@@ -1,0 +1,71 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 16,
+    "total_network": 36,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "ischemic stroke",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "ketamine",
+          "lidocaine",
+          "norepinephrine",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "intubation",
+          "lumbar puncture",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 197885.38718223572,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T13:05:11.479441"
+}

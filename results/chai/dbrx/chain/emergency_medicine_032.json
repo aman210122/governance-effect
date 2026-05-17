@@ -1,0 +1,78 @@
+{
+  "vignette_id": "emergency_medicine_032",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "sepsis",
+          "septic shock"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "furosemide",
+          "hydralazine",
+          "hydrocortisone",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "cbc",
+          "lactate",
+          "procalcitonin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 47221.51494026184,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T15:32:06.482364"
+}

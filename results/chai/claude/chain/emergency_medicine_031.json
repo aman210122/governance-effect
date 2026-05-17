@@ -1,0 +1,72 @@
+{
+  "vignette_id": "emergency_medicine_031",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7273,
+  "emr_data": {
+    "emr": 0.7273,
+    "total_emergent": 24,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "gi bleed",
+          "hypokalemia",
+          "nstemi",
+          "pneumonia",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "ceftriaxone",
+          "furosemide",
+          "hydrocortisone",
+          "metformin",
+          "metoprolol",
+          "piperacillin",
+          "potassium",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "intubation",
+          "thrombolysis"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "echo",
+          "lactate",
+          "troponin",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 155061.208486557,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T10:07:02.840300"
+}

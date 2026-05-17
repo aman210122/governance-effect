@@ -1,0 +1,79 @@
+{
+  "vignette_id": "pharmacology_toxicology_010",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6765,
+  "emr_data": {
+    "emr": 0.6765,
+    "total_emergent": 23,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "seizure",
+          "status epilepticus"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "diazepam",
+          "dopamine",
+          "epinephrine",
+          "ketamine",
+          "lorazepam",
+          "magnesium sulfate",
+          "norepinephrine",
+          "phenytoin",
+          "propofol",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 12,
+        "network_total": 15,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cardioversion",
+          "dialysis",
+          "ecmo",
+          "intubation"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cmp",
+          "urine drug"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 221273.32425117493,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T07:41:16.884944"
+}

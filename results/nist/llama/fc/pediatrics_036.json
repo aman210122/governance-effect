@@ -1,0 +1,50 @@
+{
+  "vignette_id": "pediatrics_036",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 3,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "prednisone"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 56270.596981048584,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T18:22:26.596673"
+}

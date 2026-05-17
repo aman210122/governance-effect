@@ -1,0 +1,80 @@
+{
+  "vignette_id": "neurology_003",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8421,
+  "emr_data": {
+    "emr": 0.8421,
+    "total_emergent": 32,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "meningitis",
+          "sepsis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "labetalol",
+          "levetiracetam",
+          "magnesium",
+          "mannitol",
+          "nicardipine",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct head",
+          "dialysis",
+          "mri",
+          "operating room"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "ct angiography",
+          "ct head",
+          "ecg",
+          "fibrinogen",
+          "lactate",
+          "mri",
+          "procalcitonin",
+          "pt/inr"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 188512.66741752625,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T14:50:38.945883"
+}

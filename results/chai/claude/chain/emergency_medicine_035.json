@@ -1,0 +1,71 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 15,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cholecystitis",
+          "hypoglycemia",
+          "mi",
+          "placental abruption",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "nitroprusside",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "emergent delivery",
+          "intubation",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 136852.9622554779,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T10:17:45.738018"
+}

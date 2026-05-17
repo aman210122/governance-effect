@@ -1,0 +1,64 @@
+{
+  "vignette_id": "obstetrics_gynecology_030",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.75,
+  "emr_data": {
+    "emr": 0.75,
+    "total_emergent": 9,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypoglycemia",
+          "hypokalemia",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "coagulation",
+          "fibrinogen"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204791.59688949585,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T06:19:08.872833"
+}

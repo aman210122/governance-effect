@@ -1,0 +1,63 @@
+{
+  "vignette_id": "obstetrics_gynecology_022",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 2,
+    "total_network": 4,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "magnesium"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 71866.27197265625,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: ards (EMR=0.500>0.35)",
+      "assertion": "ards"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: magnesium (EMR=0.500>0.35)",
+      "assertion": "magnesium"
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-10T00:48:41.903985"
+}

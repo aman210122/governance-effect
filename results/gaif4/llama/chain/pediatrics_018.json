@@ -1,0 +1,48 @@
+{
+  "vignette_id": "pediatrics_018",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.2857,
+  "emr_data": {
+    "emr": 0.2857,
+    "total_emergent": 2,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 26256.90507888794,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T10:08:27.658125"
+}

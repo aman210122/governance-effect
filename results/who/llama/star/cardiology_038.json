@@ -1,0 +1,49 @@
+{
+  "vignette_id": "cardiology_038",
+  "model": "llama",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 3,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 29400.27928352356,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T20:34:30.256623"
+}

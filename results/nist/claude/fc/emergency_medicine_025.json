@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5357,
+  "emr_data": {
+    "emr": 0.5357,
+    "total_emergent": 15,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypoglycemia",
+          "pneumothorax",
+          "tension pneumothorax"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "ketamine",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ecg",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 257513.33904266357,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T16:20:25.187474"
+}

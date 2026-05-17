@@ -1,0 +1,55 @@
+{
+  "vignette_id": "obstetrics_gynecology_004",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 2,
+    "total_network": 6,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "nifedipine"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 79284.9645614624,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T15:08:09.209069"
+}

@@ -1,0 +1,74 @@
+{
+  "vignette_id": "neurology_019",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9,
+  "emr_data": {
+    "emr": 0.9,
+    "total_emergent": 18,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "gi bleed",
+          "hypokalemia",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "furosemide",
+          "insulin",
+          "metformin",
+          "methylprednisolone",
+          "phenytoin",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct angiography"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 217475.93450546265,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T15:49:16.322452"
+}

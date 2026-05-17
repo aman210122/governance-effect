@@ -1,0 +1,74 @@
+{
+  "vignette_id": "pharmacology_toxicology_005",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 11,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "epinephrine",
+          "insulin",
+          "magnesium",
+          "magnesium sulfate",
+          "norepinephrine"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "defibrillation",
+          "dialysis"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 66086.45915985107,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T13:23:16.069581"
+}

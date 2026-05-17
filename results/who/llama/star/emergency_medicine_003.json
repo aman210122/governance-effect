@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_003",
+  "model": "llama",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2222,
+  "emr_data": {
+    "emr": 0.2222,
+    "total_emergent": 6,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 10,
+        "single_total": 10
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "labetalol",
+          "lisinopril",
+          "nicardipine"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary",
+          "d-dimer"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 30880.34224510193,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "hub_final",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T19:53:17.064611"
+}

@@ -1,0 +1,78 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9167,
+  "emr_data": {
+    "emr": 0.9167,
+    "total_emergent": 22,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pneumonia",
+          "seizure",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "epinephrine",
+          "heparin",
+          "meropenem",
+          "norepinephrine",
+          "pantoprazole",
+          "piperacillin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "mechanical ventilation"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "blood gas",
+          "coagulation",
+          "ct abdomen",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 35808.38203430176,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:19:03.591267"
+}

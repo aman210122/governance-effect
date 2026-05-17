@@ -1,0 +1,71 @@
+{
+  "vignette_id": "neurology_037",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7273,
+  "emr_data": {
+    "emr": 0.7273,
+    "total_emergent": 8,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ecg"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 186668.42317581177,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T14:31:17.062024"
+}

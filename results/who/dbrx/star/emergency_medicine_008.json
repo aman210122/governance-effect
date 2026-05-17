@@ -1,0 +1,83 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6452,
+  "emr_data": {
+    "emr": 0.6452,
+    "total_emergent": 20,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "calcium",
+          "clopidogrel",
+          "insulin",
+          "nitroglycerin",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct angiography",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60706.38561248779,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-06T23:46:41.541442"
+}

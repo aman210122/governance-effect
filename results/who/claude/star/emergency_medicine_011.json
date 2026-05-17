@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 16,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "hypoglycemia",
+          "meningitis",
+          "seizure",
+          "stemi",
+          "subdural"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "metformin",
+          "vancomycin"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "lp"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ct abdomen",
+          "echocardiogram",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 194084.4931602478,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:35:01.266384"
+}

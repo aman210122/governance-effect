@@ -1,0 +1,76 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9333,
+  "emr_data": {
+    "emr": 0.9333,
+    "total_emergent": 28,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "heart failure",
+          "hyperkalemia",
+          "mi",
+          "myocardial infarction",
+          "pneumonia",
+          "seizure",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "epinephrine",
+          "hydrocortisone",
+          "insulin",
+          "meropenem",
+          "norepinephrine",
+          "piperacillin",
+          "vancomycin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "ct abdomen",
+          "ecg",
+          "procalcitonin",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 193890.53916931152,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:48:57.949938"
+}

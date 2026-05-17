@@ -1,0 +1,87 @@
+{
+  "vignette_id": "cardiology_025",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.96,
+  "emr_data": {
+    "emr": 0.96,
+    "total_emergent": 24,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "stemi",
+          "tia"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "insulin",
+          "lisinopril",
+          "metformin",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "pci",
+          "stenting",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "echo",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 183945.64032554626,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T11:37:19.115936"
+}

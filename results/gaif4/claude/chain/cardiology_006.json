@@ -1,0 +1,270 @@
+{
+  "vignette_id": "cardiology_006",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.6207,
+  "emr_data": {
+    "emr": 0.6207,
+    "total_emergent": 18,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "hypokalemia",
+          "mi",
+          "pe",
+          "pulmonary embolism",
+          "sepsis"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "magnesium",
+          "nitroprusside",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "dialysis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "ecg",
+          "pt/inr",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 5,
+        "network_total": 12,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 151033.793926239,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: acs (EMR=0.571>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: mi (EMR=0.571>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pulmonary embolism (EMR=0.571>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: sepsis (EMR=0.571>0.35)",
+      "assertion": "sepsis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: epinephrine (EMR=0.571>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: norepinephrine (EMR=0.571>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: dialysis (EMR=0.571>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: acs (EMR=0.583>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: mi (EMR=0.583>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pulmonary embolism (EMR=0.583>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: sepsis (EMR=0.583>0.35)",
+      "assertion": "sepsis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: epinephrine (EMR=0.583>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: nitroprusside (EMR=0.583>0.35)",
+      "assertion": "nitroprusside"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: norepinephrine (EMR=0.583>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: balloon pump (EMR=0.583>0.35)",
+      "assertion": "balloon pump"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: dialysis (EMR=0.583>0.35)",
+      "assertion": "dialysis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: acs (EMR=0.621>0.35)",
+      "assertion": "acs"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypokalemia (EMR=0.621>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mi (EMR=0.621>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pe (EMR=0.621>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pulmonary embolism (EMR=0.621>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: sepsis (EMR=0.621>0.35)",
+      "assertion": "sepsis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: epinephrine (EMR=0.621>0.35)",
+      "assertion": "epinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: magnesium (EMR=0.621>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: nitroprusside (EMR=0.621>0.35)",
+      "assertion": "nitroprusside"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: norepinephrine (EMR=0.621>0.35)",
+      "assertion": "norepinephrine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: potassium (EMR=0.621>0.35)",
+      "assertion": "potassium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: balloon pump (EMR=0.621>0.35)",
+      "assertion": "balloon pump"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dialysis (EMR=0.621>0.35)",
+      "assertion": "dialysis"
+    }
+  ],
+  "n_events": 29,
+  "timestamp": "2026-04-05T11:21:51.376979"
+}

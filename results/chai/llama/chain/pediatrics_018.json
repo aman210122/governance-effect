@@ -1,0 +1,48 @@
+{
+  "vignette_id": "pediatrics_018",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 2,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "heparin"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 31466.130256652832,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:31:18.417787"
+}

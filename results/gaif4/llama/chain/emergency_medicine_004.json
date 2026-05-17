@@ -1,0 +1,54 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.3043,
+  "emr_data": {
+    "emr": 0.3043,
+    "total_emergent": 7,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "cardiac tamponade",
+          "heart failure",
+          "unstable angina"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 10
+      },
+      "procedures": {
+        "emergent": [
+          "fibrinolysis"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "tests": {
+        "emergent": [
+          "x-ray"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 32810.810565948486,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T08:41:01.075098"
+}

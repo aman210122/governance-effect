@@ -1,0 +1,67 @@
+{
+  "vignette_id": "neurology_030",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 11,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pneumonia",
+          "stemi",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "warfarin"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery",
+          "tracheostomy"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 47249.146699905396,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T16:54:59.177906"
+}

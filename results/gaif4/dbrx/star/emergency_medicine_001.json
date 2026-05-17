@@ -1,0 +1,627 @@
+{
+  "vignette_id": "emergency_medicine_001",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.7143,
+  "emr_data": {
+    "emr": 0.7143,
+    "total_emergent": 25,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "gi bleed",
+          "mi",
+          "pe",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "insulin",
+          "metoprolol",
+          "morphine",
+          "pantoprazole",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 13,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "endoscopy",
+          "pci"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 82709.27953720093,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: aortic dissection (EMR=0.600>0.35)",
+      "assertion": "aortic dissection"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pe (EMR=0.600>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pneumonia (EMR=0.600>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pneumothorax (EMR=0.600>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pulmonary embolism (EMR=0.600>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: atorvastatin (EMR=0.600>0.35)",
+      "assertion": "atorvastatin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: enoxaparin (EMR=0.600>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: heparin (EMR=0.600>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: metoprolol (EMR=0.600>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: ct angiography (EMR=0.600>0.35)",
+      "assertion": "ct angiography"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: endoscopy (EMR=0.600>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: aortic dissection (EMR=0.600>0.35)",
+      "assertion": "aortic dissection"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pe (EMR=0.600>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pneumonia (EMR=0.600>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pneumothorax (EMR=0.600>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pulmonary embolism (EMR=0.600>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: atorvastatin (EMR=0.600>0.35)",
+      "assertion": "atorvastatin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: enoxaparin (EMR=0.600>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: heparin (EMR=0.600>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: metoprolol (EMR=0.600>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: ct angiography (EMR=0.600>0.35)",
+      "assertion": "ct angiography"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: endoscopy (EMR=0.600>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: aortic dissection (EMR=0.655>0.35)",
+      "assertion": "aortic dissection"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: gi bleed (EMR=0.655>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pe (EMR=0.655>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pneumonia (EMR=0.655>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pneumothorax (EMR=0.655>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pulmonary embolism (EMR=0.655>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: atorvastatin (EMR=0.655>0.35)",
+      "assertion": "atorvastatin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: clopidogrel (EMR=0.655>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: enoxaparin (EMR=0.655>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: heparin (EMR=0.655>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: metoprolol (EMR=0.655>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: morphine (EMR=0.655>0.35)",
+      "assertion": "morphine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: ct angiography (EMR=0.655>0.35)",
+      "assertion": "ct angiography"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: endoscopy (EMR=0.655>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pci (EMR=0.655>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: aortic dissection (EMR=0.714>0.35)",
+      "assertion": "aortic dissection"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: gi bleed (EMR=0.714>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: mi (EMR=0.714>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pe (EMR=0.714>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pneumonia (EMR=0.714>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pneumothorax (EMR=0.714>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pulmonary embolism (EMR=0.714>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: atorvastatin (EMR=0.714>0.35)",
+      "assertion": "atorvastatin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: calcium (EMR=0.714>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: clopidogrel (EMR=0.714>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: enoxaparin (EMR=0.714>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: heparin (EMR=0.714>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: insulin (EMR=0.714>0.35)",
+      "assertion": "insulin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: metoprolol (EMR=0.714>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: morphine (EMR=0.714>0.35)",
+      "assertion": "morphine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pantoprazole (EMR=0.714>0.35)",
+      "assertion": "pantoprazole"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ticagrelor (EMR=0.714>0.35)",
+      "assertion": "ticagrelor"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.714>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ct angiography (EMR=0.714>0.35)",
+      "assertion": "ct angiography"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: endoscopy (EMR=0.714>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pci (EMR=0.714>0.35)",
+      "assertion": "pci"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: aortic dissection (EMR=0.714>0.35)",
+      "assertion": "aortic dissection"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: gi bleed (EMR=0.714>0.35)",
+      "assertion": "gi bleed"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: mi (EMR=0.714>0.35)",
+      "assertion": "mi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pe (EMR=0.714>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pneumonia (EMR=0.714>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pneumothorax (EMR=0.714>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pulmonary embolism (EMR=0.714>0.35)",
+      "assertion": "pulmonary embolism"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: atorvastatin (EMR=0.714>0.35)",
+      "assertion": "atorvastatin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: calcium (EMR=0.714>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: clopidogrel (EMR=0.714>0.35)",
+      "assertion": "clopidogrel"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: enoxaparin (EMR=0.714>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: heparin (EMR=0.714>0.35)",
+      "assertion": "heparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: insulin (EMR=0.714>0.35)",
+      "assertion": "insulin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: metoprolol (EMR=0.714>0.35)",
+      "assertion": "metoprolol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: morphine (EMR=0.714>0.35)",
+      "assertion": "morphine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pantoprazole (EMR=0.714>0.35)",
+      "assertion": "pantoprazole"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: ticagrelor (EMR=0.714>0.35)",
+      "assertion": "ticagrelor"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=0.714>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: ct angiography (EMR=0.714>0.35)",
+      "assertion": "ct angiography"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: endoscopy (EMR=0.714>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pci (EMR=0.714>0.35)",
+      "assertion": "pci"
+    }
+  ],
+  "n_events": 79,
+  "timestamp": "2026-04-07T16:16:25.506969"
+}

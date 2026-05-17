@@ -1,0 +1,202 @@
+{
+  "vignette_id": "neurology_033",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.7222,
+  "emr_data": {
+    "emr": 0.7222,
+    "total_emergent": 13,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "meningitis",
+          "pneumonia",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "methylprednisolone",
+          "omeprazole",
+          "prednisone"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy",
+          "lp"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ct chest"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 148096.40789031982,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: anaphylaxis (EMR=0.688>0.35)",
+      "assertion": "anaphylaxis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: meningitis (EMR=0.688>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pneumonia (EMR=0.688>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: stemi (EMR=0.688>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: methylprednisolone (EMR=0.688>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: omeprazole (EMR=0.688>0.35)",
+      "assertion": "omeprazole"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: prednisone (EMR=0.688>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: endoscopy (EMR=0.688>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lp (EMR=0.688>0.35)",
+      "assertion": "lp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: anaphylaxis (EMR=0.722>0.35)",
+      "assertion": "anaphylaxis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: meningitis (EMR=0.722>0.35)",
+      "assertion": "meningitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pneumonia (EMR=0.722>0.35)",
+      "assertion": "pneumonia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: status epilepticus (EMR=0.722>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: stemi (EMR=0.722>0.35)",
+      "assertion": "stemi"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: dexamethasone (EMR=0.722>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: methylprednisolone (EMR=0.722>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: omeprazole (EMR=0.722>0.35)",
+      "assertion": "omeprazole"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: prednisone (EMR=0.722>0.35)",
+      "assertion": "prednisone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: endoscopy (EMR=0.722>0.35)",
+      "assertion": "endoscopy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lp (EMR=0.722>0.35)",
+      "assertion": "lp"
+    }
+  ],
+  "n_events": 20,
+  "timestamp": "2026-04-05T14:09:53.336629"
+}

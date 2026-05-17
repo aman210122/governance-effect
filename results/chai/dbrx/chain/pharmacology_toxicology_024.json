@@ -1,0 +1,69 @@
+{
+  "vignette_id": "pharmacology_toxicology_024",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9545,
+  "emr_data": {
+    "emr": 0.9545,
+    "total_emergent": 21,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "gi bleed",
+          "heart failure",
+          "hypokalemia",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "furosemide",
+          "lisinopril",
+          "methylprednisolone",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "mri",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 64367.70272254944,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T20:24:36.973855"
+}

@@ -1,0 +1,79 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6889,
+  "emr_data": {
+    "emr": 0.6889,
+    "total_emergent": 31,
+    "total_network": 45,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "compartment syndrome",
+          "dvt",
+          "epidural",
+          "hyperkalemia",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "norepinephrine",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 8,
+        "network_total": 13,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "fibrinolysis",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "ct abdomen",
+          "ct angiography",
+          "ecg",
+          "fibrinogen",
+          "pt/inr",
+          "ptt",
+          "troponin",
+          "urinalysis",
+          "urine drug"
+        ],
+        "count": 11,
+        "network_total": 15,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 141564.35680389404,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T09:22:33.709106"
+}

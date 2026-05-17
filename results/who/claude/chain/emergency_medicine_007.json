@@ -1,0 +1,59 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2941,
+  "emr_data": {
+    "emr": 0.2941,
+    "total_emergent": 5,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ischemic stroke",
+          "stroke"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "intubation"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 126065.02413749695,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T15:26:05.648154"
+}

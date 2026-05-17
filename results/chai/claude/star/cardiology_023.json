@@ -1,0 +1,71 @@
+{
+  "vignette_id": "cardiology_023",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5172,
+  "emr_data": {
+    "emr": 0.5172,
+    "total_emergent": 15,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "ards",
+          "gi bleed",
+          "myocardial infarction",
+          "sepsis"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "metformin",
+          "phenytoin",
+          "prasugrel"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "pci",
+          "stenting",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 212007.06481933594,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T16:37:59.514390"
+}

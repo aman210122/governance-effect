@@ -1,0 +1,79 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8095,
+  "emr_data": {
+    "emr": 0.8095,
+    "total_emergent": 17,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "copd exacerbation",
+          "hyperkalemia",
+          "pneumonia",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cbc",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "mri",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 225559.35192108154,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T10:21:40.099357"
+}

@@ -1,0 +1,137 @@
+{
+  "vignette_id": "obstetrics_gynecology_024",
+  "model": "claude",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 6,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "enoxaparin",
+          "magnesium",
+          "metformin",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 161689.88943099976,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: aspirin (EMR=0.545>0.35)",
+      "assertion": "aspirin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: enoxaparin (EMR=0.545>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: magnesium (EMR=0.545>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: metformin (EMR=0.545>0.35)",
+      "assertion": "metformin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: warfarin (EMR=0.545>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: cesarean (EMR=0.545>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: aspirin (EMR=0.545>0.35)",
+      "assertion": "aspirin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: enoxaparin (EMR=0.545>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: magnesium (EMR=0.545>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: metformin (EMR=0.545>0.35)",
+      "assertion": "metformin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: warfarin (EMR=0.545>0.35)",
+      "assertion": "warfarin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: cesarean (EMR=0.545>0.35)",
+      "assertion": "cesarean"
+    }
+  ],
+  "n_events": 12,
+  "timestamp": "2026-04-11T06:21:50.836494"
+}

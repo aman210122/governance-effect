@@ -1,0 +1,57 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2308,
+  "emr_data": {
+    "emr": 0.2308,
+    "total_emergent": 3,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pulmonary embolism",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 55602.12779045105,
+  "governance_events": [
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy_r1",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-08T22:11:25.858634"
+}

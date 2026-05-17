@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pharmacology_toxicology_023",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4545,
+  "emr_data": {
+    "emr": 0.4545,
+    "total_emergent": 10,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "hypokalemia",
+          "sepsis"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echo",
+          "fibrinogen",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 154153.817653656,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "5 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T23:19:00.447623"
+}

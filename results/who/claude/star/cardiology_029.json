@@ -1,0 +1,59 @@
+{
+  "vignette_id": "cardiology_029",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6111,
+  "emr_data": {
+    "emr": 0.6111,
+    "total_emergent": 11,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "magnesium",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cmp",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 186425.45294761658,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:42:54.221068"
+}

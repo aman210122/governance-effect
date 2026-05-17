@@ -1,0 +1,70 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7586,
+  "emr_data": {
+    "emr": 0.7586,
+    "total_emergent": 22,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "seizure",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "clopidogrel",
+          "labetalol",
+          "nicardipine",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct scan",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 194399.90949630737,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T10:08:22.437189"
+}

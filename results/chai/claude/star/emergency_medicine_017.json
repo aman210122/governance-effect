@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_017",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 20,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "ards",
+          "hyperkalemia",
+          "sepsis"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "ketamine",
+          "propofol",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct angiography",
+          "ct scan",
+          "intubation"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "coagulation",
+          "ct abdomen",
+          "ct angiography",
+          "ct chest",
+          "ecg",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 210171.11659049988,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T13:43:07.079515"
+}

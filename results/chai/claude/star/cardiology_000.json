@@ -1,0 +1,77 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7,
+  "emr_data": {
+    "emr": 0.7,
+    "total_emergent": 21,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dobutamine",
+          "magnesium",
+          "metformin",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cath lab",
+          "intubation"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "echo",
+          "echocardiogram",
+          "troponin",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 208670.9201335907,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T15:09:50.609395"
+}

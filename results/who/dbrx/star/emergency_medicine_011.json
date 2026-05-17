@@ -1,0 +1,97 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9333,
+  "emr_data": {
+    "emr": 0.9333,
+    "total_emergent": 28,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypokalemia",
+          "pneumonia",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "epinephrine",
+          "furosemide",
+          "hydrocortisone",
+          "insulin",
+          "lisinopril",
+          "magnesium",
+          "meropenem",
+          "metformin",
+          "norepinephrine",
+          "piperacillin",
+          "potassium",
+          "vancomycin"
+        ],
+        "count": 13,
+        "network_total": 13,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "blood gas",
+          "coagulation",
+          "ct abdomen",
+          "ecg",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 56459.5890045166,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "hub_final",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-06T23:49:25.402487"
+}

@@ -1,0 +1,86 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8108,
+  "emr_data": {
+    "emr": 0.8108,
+    "total_emergent": 30,
+    "total_network": 37,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "hyperkalemia",
+          "mi",
+          "nstemi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "unstable angina"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "clopidogrel",
+          "enoxaparin",
+          "fentanyl",
+          "heparin",
+          "lisinopril",
+          "metoprolol",
+          "morphine",
+          "pantoprazole",
+          "prasugrel",
+          "tenecteplase",
+          "ticagrelor"
+        ],
+        "count": 12,
+        "network_total": 14,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "fibrinolysis"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 32075.7896900177,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:12:14.517631"
+}

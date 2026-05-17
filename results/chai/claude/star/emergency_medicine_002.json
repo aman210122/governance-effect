@@ -1,0 +1,71 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5897,
+  "emr_data": {
+    "emr": 0.5897,
+    "total_emergent": 23,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "myocardial infarction",
+          "pe"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "dopamine",
+          "epinephrine",
+          "magnesium",
+          "magnesium sulfate",
+          "metformin",
+          "morphine",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 10,
+        "network_total": 14,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "pci",
+          "pericardiocentesis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "lactate"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 196785.65287590027,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T12:46:09.990138"
+}

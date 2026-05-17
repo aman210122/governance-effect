@@ -1,0 +1,59 @@
+{
+  "vignette_id": "neurology_008",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6111,
+  "emr_data": {
+    "emr": 0.6111,
+    "total_emergent": 11,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "hypoglycemia",
+          "status epilepticus"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "dialysis",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct head",
+          "lactate"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 171038.60306739807,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T17:04:31.018248"
+}

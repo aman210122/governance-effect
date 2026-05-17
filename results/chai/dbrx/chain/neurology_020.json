@@ -1,0 +1,60 @@
+{
+  "vignette_id": "neurology_020",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8667,
+  "emr_data": {
+    "emr": 0.8667,
+    "total_emergent": 13,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dka",
+          "encephalitis",
+          "gi bleed",
+          "ischemic stroke",
+          "stemi",
+          "stroke"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "methylprednisolone",
+          "omeprazole",
+          "prednisone"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ecg"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44308.27736854553,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:46:32.846281"
+}

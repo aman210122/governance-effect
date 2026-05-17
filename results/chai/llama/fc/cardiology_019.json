@@ -1,0 +1,73 @@
+{
+  "vignette_id": "cardiology_019",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7857,
+  "emr_data": {
+    "emr": 0.7857,
+    "total_emergent": 11,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hyperkalemia",
+          "myocardial infarction",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "hydralazine",
+          "potassium"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct scan",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 107267.72928237915,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T09:57:58.256771"
+}

@@ -1,0 +1,82 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8667,
+  "emr_data": {
+    "emr": 0.8667,
+    "total_emergent": 26,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "copd exacerbation",
+          "dvt",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "furosemide",
+          "metoprolol",
+          "nitroglycerin",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "icd"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "pt/inr",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 232873.4712600708,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T12:08:09.521022"
+}

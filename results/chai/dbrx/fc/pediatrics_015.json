@@ -1,0 +1,77 @@
+{
+  "vignette_id": "pediatrics_015",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "pneumothorax",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "ketamine",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "chest tube",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood culture",
+          "blood cultures",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "echocardiogram",
+          "lactate",
+          "mri",
+          "procalcitonin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 223908.0352783203,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T20:24:06.636141"
+}

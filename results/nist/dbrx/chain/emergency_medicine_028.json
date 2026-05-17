@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 21,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pancreatitis",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "norepinephrine",
+          "piperacillin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "embolectomy",
+          "laparotomy",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct abdomen",
+          "ct angiography",
+          "ecg",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 69454.29515838623,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:51:24.674791"
+}

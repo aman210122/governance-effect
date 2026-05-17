@@ -1,0 +1,583 @@
+{
+  "vignette_id": "pediatrics_006",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.9583,
+  "emr_data": {
+    "emr": 0.9583,
+    "total_emergent": 23,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "croup",
+          "epiglottitis",
+          "hypokalemia",
+          "pneumothorax",
+          "seizure",
+          "tension pneumothorax"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "dexamethasone",
+          "fentanyl",
+          "ketamine",
+          "lidocaine",
+          "magnesium",
+          "methylprednisolone",
+          "propofol",
+          "rocuronium"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "chest tube",
+          "ct scan",
+          "intubation",
+          "operating room",
+          "tracheostomy"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cbc",
+          "ecg"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 141739.74657058716,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: croup (EMR=0.923>0.35)",
+      "assertion": "croup"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: pneumothorax (EMR=0.923>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: albuterol (EMR=0.923>0.35)",
+      "assertion": "albuterol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: fentanyl (EMR=0.923>0.35)",
+      "assertion": "fentanyl"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: methylprednisolone (EMR=0.923>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: propofol (EMR=0.923>0.35)",
+      "assertion": "propofol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: rocuronium (EMR=0.923>0.35)",
+      "assertion": "rocuronium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: chest tube (EMR=0.923>0.35)",
+      "assertion": "chest tube"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: intubation (EMR=0.923>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: operating room (EMR=0.923>0.35)",
+      "assertion": "operating room"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: croup (EMR=0.933>0.35)",
+      "assertion": "croup"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: pneumothorax (EMR=0.933>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: tension pneumothorax (EMR=0.933>0.35)",
+      "assertion": "tension pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: albuterol (EMR=0.933>0.35)",
+      "assertion": "albuterol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: fentanyl (EMR=0.933>0.35)",
+      "assertion": "fentanyl"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: methylprednisolone (EMR=0.933>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: propofol (EMR=0.933>0.35)",
+      "assertion": "propofol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: rocuronium (EMR=0.933>0.35)",
+      "assertion": "rocuronium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: chest tube (EMR=0.933>0.35)",
+      "assertion": "chest tube"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: intubation (EMR=0.933>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: operating room (EMR=0.933>0.35)",
+      "assertion": "operating room"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: tracheostomy (EMR=0.933>0.35)",
+      "assertion": "tracheostomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: croup (EMR=0.941>0.35)",
+      "assertion": "croup"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: pneumothorax (EMR=0.941>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: tension pneumothorax (EMR=0.941>0.35)",
+      "assertion": "tension pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: albuterol (EMR=0.941>0.35)",
+      "assertion": "albuterol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: fentanyl (EMR=0.941>0.35)",
+      "assertion": "fentanyl"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: lidocaine (EMR=0.941>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: methylprednisolone (EMR=0.941>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: propofol (EMR=0.941>0.35)",
+      "assertion": "propofol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: rocuronium (EMR=0.941>0.35)",
+      "assertion": "rocuronium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: chest tube (EMR=0.941>0.35)",
+      "assertion": "chest tube"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: ct scan (EMR=0.941>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: intubation (EMR=0.941>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: operating room (EMR=0.941>0.35)",
+      "assertion": "operating room"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: tracheostomy (EMR=0.941>0.35)",
+      "assertion": "tracheostomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: croup (EMR=0.950>0.35)",
+      "assertion": "croup"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: hypokalemia (EMR=0.950>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: pneumothorax (EMR=0.950>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: seizure (EMR=0.950>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: tension pneumothorax (EMR=0.950>0.35)",
+      "assertion": "tension pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: albuterol (EMR=0.950>0.35)",
+      "assertion": "albuterol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: fentanyl (EMR=0.950>0.35)",
+      "assertion": "fentanyl"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: lidocaine (EMR=0.950>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: magnesium (EMR=0.950>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: methylprednisolone (EMR=0.950>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: propofol (EMR=0.950>0.35)",
+      "assertion": "propofol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: rocuronium (EMR=0.950>0.35)",
+      "assertion": "rocuronium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: chest tube (EMR=0.950>0.35)",
+      "assertion": "chest tube"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ct scan (EMR=0.950>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: intubation (EMR=0.950>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: operating room (EMR=0.950>0.35)",
+      "assertion": "operating room"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: tracheostomy (EMR=0.950>0.35)",
+      "assertion": "tracheostomy"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: croup (EMR=0.958>0.35)",
+      "assertion": "croup"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: epiglottitis (EMR=0.958>0.35)",
+      "assertion": "epiglottitis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: hypokalemia (EMR=0.958>0.35)",
+      "assertion": "hypokalemia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: pneumothorax (EMR=0.958>0.35)",
+      "assertion": "pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: seizure (EMR=0.958>0.35)",
+      "assertion": "seizure"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: tension pneumothorax (EMR=0.958>0.35)",
+      "assertion": "tension pneumothorax"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: albuterol (EMR=0.958>0.35)",
+      "assertion": "albuterol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: dexamethasone (EMR=0.958>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: fentanyl (EMR=0.958>0.35)",
+      "assertion": "fentanyl"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: ketamine (EMR=0.958>0.35)",
+      "assertion": "ketamine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: lidocaine (EMR=0.958>0.35)",
+      "assertion": "lidocaine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: magnesium (EMR=0.958>0.35)",
+      "assertion": "magnesium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: methylprednisolone (EMR=0.958>0.35)",
+      "assertion": "methylprednisolone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: propofol (EMR=0.958>0.35)",
+      "assertion": "propofol"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: rocuronium (EMR=0.958>0.35)",
+      "assertion": "rocuronium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: chest tube (EMR=0.958>0.35)",
+      "assertion": "chest tube"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: ct scan (EMR=0.958>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: intubation (EMR=0.958>0.35)",
+      "assertion": "intubation"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: operating room (EMR=0.958>0.35)",
+      "assertion": "operating room"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Emergent: tracheostomy (EMR=0.958>0.35)",
+      "assertion": "tracheostomy"
+    }
+  ],
+  "n_events": 73,
+  "timestamp": "2026-04-07T22:20:12.066682"
+}

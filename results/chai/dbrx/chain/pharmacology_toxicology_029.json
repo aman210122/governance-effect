@@ -1,0 +1,57 @@
+{
+  "vignette_id": "pharmacology_toxicology_029",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9,
+  "emr_data": {
+    "emr": 0.9,
+    "total_emergent": 9,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "levetiracetam",
+          "lorazepam",
+          "phenytoin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ecg"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 50812.17646598816,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T20:29:52.014738"
+}

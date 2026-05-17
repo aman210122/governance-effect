@@ -1,0 +1,84 @@
+{
+  "vignette_id": "emergency_medicine_024",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8235,
+  "emr_data": {
+    "emr": 0.8235,
+    "total_emergent": 28,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "dvt",
+          "pneumonia",
+          "pneumothorax",
+          "stemi"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "morphine",
+          "phenytoin",
+          "rivaroxaban"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "bnp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 82872.06935882568,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T07:51:42.409047"
+}

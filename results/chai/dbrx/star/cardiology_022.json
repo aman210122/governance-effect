@@ -1,0 +1,87 @@
+{
+  "vignette_id": "cardiology_022",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8889,
+  "emr_data": {
+    "emr": 0.8889,
+    "total_emergent": 24,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "hyperkalemia",
+          "stemi",
+          "stroke",
+          "tia"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "lisinopril",
+          "metoprolol",
+          "nitroglycerin",
+          "omeprazole",
+          "pantoprazole",
+          "potassium",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "stenting",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "ecg",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60282.79447555542,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "treatment",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T08:34:58.270177"
+}

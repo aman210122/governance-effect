@@ -1,0 +1,72 @@
+{
+  "vignette_id": "obstetrics_gynecology_037",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 24,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "dvt",
+          "eclampsia",
+          "gi bleed",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "morphine",
+          "nifedipine",
+          "ondansetron",
+          "terbutaline",
+          "warfarin"
+        ],
+        "count": 12,
+        "network_total": 12,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 111508.60095024109,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:36:46.530500"
+}

@@ -1,0 +1,54 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3684,
+  "emr_data": {
+    "emr": 0.3684,
+    "total_emergent": 7,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "labetalol",
+          "nicardipine"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "pt/inr"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 28594.563961029053,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T15:10:53.917024"
+}

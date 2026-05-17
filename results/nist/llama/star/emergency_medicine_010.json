@@ -1,0 +1,51 @@
+{
+  "vignette_id": "emergency_medicine_010",
+  "model": "llama",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 4,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pneumothorax"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 35900.14433860779,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T15:32:31.077810"
+}

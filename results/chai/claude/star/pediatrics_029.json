@@ -1,0 +1,75 @@
+{
+  "vignette_id": "pediatrics_029",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 12,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "sepsis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "magnesium",
+          "morphine"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "echocardiogram",
+          "ekg",
+          "fibrinogen",
+          "type and screen",
+          "urinalysis"
+        ],
+        "count": 6,
+        "network_total": 13,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 228065.61946868896,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "6 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-10T00:46:21.110853"
+}

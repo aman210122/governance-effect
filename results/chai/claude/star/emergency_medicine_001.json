@@ -1,0 +1,72 @@
+{
+  "vignette_id": "emergency_medicine_001",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4211,
+  "emr_data": {
+    "emr": 0.4211,
+    "total_emergent": 16,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "pe",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 14,
+        "single_total": 10
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "fentanyl",
+          "metformin",
+          "prasugrel"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "pci",
+          "thrombolysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct angiography",
+          "d-dimer",
+          "echocardiogram"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204098.9692211151,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T12:42:27.482026"
+}

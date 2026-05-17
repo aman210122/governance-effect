@@ -1,0 +1,70 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 22,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pneumothorax",
+          "seizure",
+          "sepsis",
+          "tension pneumothorax"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "ketamine",
+          "nitroprusside",
+          "succinylcholine",
+          "tranexamic acid"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "chest tube",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct abdomen",
+          "ct chest",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 71772.22442626953,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:35:44.953976"
+}

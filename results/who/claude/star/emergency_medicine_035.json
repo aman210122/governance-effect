@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5357,
+  "emr_data": {
+    "emr": 0.5357,
+    "total_emergent": 15,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "heart failure",
+          "hypoglycemia",
+          "placental abruption",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "nicardipine",
+          "nitroprusside",
+          "phenytoin"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "emergent delivery",
+          "lp"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "fibrinogen",
+          "ptt",
+          "type and screen"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 183607.21611976624,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:51:23.508304"
+}

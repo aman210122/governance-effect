@@ -1,0 +1,47 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.1333,
+  "emr_data": {
+    "emr": 0.1333,
+    "total_emergent": 2,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 61002.07710266113,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T20:07:36.697562"
+}

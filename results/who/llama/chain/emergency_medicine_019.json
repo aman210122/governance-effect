@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_019",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "blood transfusion",
+          "fasciotomy",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "lactate"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 26505.13195991516,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T18:53:14.831667"
+}

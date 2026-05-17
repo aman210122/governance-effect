@@ -1,0 +1,72 @@
+{
+  "vignette_id": "pharmacology_toxicology_028",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8095,
+  "emr_data": {
+    "emr": 0.8095,
+    "total_emergent": 17,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypoglycemia",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "diazepam",
+          "fentanyl",
+          "lorazepam",
+          "metformin",
+          "potassium",
+          "propofol",
+          "rocuronium"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "ecg",
+          "urine drug"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 196646.22282981873,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T08:49:18.565013"
+}

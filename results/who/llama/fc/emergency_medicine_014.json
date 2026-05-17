@@ -1,0 +1,76 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.1333,
+  "emr_data": {
+    "emr": 0.1333,
+    "total_emergent": 2,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 51677.74486541748,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "triage_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 4,
+  "timestamp": "2026-04-08T22:03:39.647037"
+}

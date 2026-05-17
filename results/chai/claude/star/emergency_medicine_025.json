@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.52,
+  "emr_data": {
+    "emr": 0.52,
+    "total_emergent": 13,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "pneumothorax",
+          "sepsis",
+          "tension pneumothorax"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "epinephrine",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ecg"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 199827.63147354126,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T14:13:43.601423"
+}

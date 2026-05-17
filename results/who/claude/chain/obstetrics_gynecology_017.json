@@ -1,0 +1,52 @@
+{
+  "vignette_id": "obstetrics_gynecology_017",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2778,
+  "emr_data": {
+    "emr": 0.2778,
+    "total_emergent": 5,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hellp",
+          "ischemic stroke",
+          "preeclampsia"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "oxytocin"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 145908.3342552185,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T01:43:13.144797"
+}

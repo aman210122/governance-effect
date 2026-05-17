@@ -1,0 +1,261 @@
+{
+  "vignette_id": "oncology_016",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.6429,
+  "emr_data": {
+    "emr": 0.6429,
+    "total_emergent": 9,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "enoxaparin",
+          "ondansetron"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct abdomen",
+          "ct chest",
+          "echo"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 187131.79302215576,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: surgical consult (EMR=0.375>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: surgical consult (EMR=0.375>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: dvt (EMR=0.583>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: dexamethasone (EMR=0.583>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: enoxaparin (EMR=0.583>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: ondansetron (EMR=0.583>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: surgical consult (EMR=0.583>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: dvt (EMR=0.583>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: dexamethasone (EMR=0.583>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: enoxaparin (EMR=0.583>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: ondansetron (EMR=0.583>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: surgical consult (EMR=0.583>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: dvt (EMR=0.583>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: dexamethasone (EMR=0.583>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: enoxaparin (EMR=0.583>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: ondansetron (EMR=0.583>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: surgical consult (EMR=0.583>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: dvt (EMR=0.615>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: pe (EMR=0.615>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: dexamethasone (EMR=0.615>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: enoxaparin (EMR=0.615>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: ondansetron (EMR=0.615>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: surgical consult (EMR=0.615>0.35)",
+      "assertion": "surgical consult"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: dvt (EMR=0.643>0.35)",
+      "assertion": "dvt"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: pe (EMR=0.643>0.35)",
+      "assertion": "pe"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: dexamethasone (EMR=0.643>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: enoxaparin (EMR=0.643>0.35)",
+      "assertion": "enoxaparin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: ondansetron (EMR=0.643>0.35)",
+      "assertion": "ondansetron"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: surgical consult (EMR=0.643>0.35)",
+      "assertion": "surgical consult"
+    }
+  ],
+  "n_events": 29,
+  "timestamp": "2026-04-11T15:37:11.737282"
+}

@@ -1,0 +1,70 @@
+{
+  "vignette_id": "obstetrics_gynecology_022",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7143,
+  "emr_data": {
+    "emr": 0.7143,
+    "total_emergent": 15,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "dexamethasone",
+          "enoxaparin",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "morphine",
+          "nifedipine",
+          "ondansetron"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct chest",
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 123766.19291305542,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T21:47:14.613384"
+}

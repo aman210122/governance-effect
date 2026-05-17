@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pediatrics_030",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 12,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "sepsis",
+          "subdural"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "insulin",
+          "magnesium",
+          "mannitol",
+          "omeprazole",
+          "phenytoin",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "pt/inr",
+          "type and screen"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 295683.3403110504,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T05:52:45.513597"
+}

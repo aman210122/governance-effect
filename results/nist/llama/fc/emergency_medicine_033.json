@@ -1,0 +1,51 @@
+{
+  "vignette_id": "emergency_medicine_033",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 4,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "morphine"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "d-dimer",
+          "echocardiogram"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 56176.99384689331,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:50:36.816435"
+}

@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5143,
+  "emr_data": {
+    "emr": 0.5143,
+    "total_emergent": 18,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "hydralazine",
+          "nitroprusside",
+          "potassium",
+          "propofol",
+          "rocuronium"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cath lab"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "d-dimer",
+          "echo",
+          "lactate",
+          "procalcitonin",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 274295.07517814636,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T16:11:18.096694"
+}

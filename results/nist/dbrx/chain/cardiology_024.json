@@ -1,0 +1,64 @@
+{
+  "vignette_id": "cardiology_024",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "myocardial infarction",
+          "stemi",
+          "unstable angina"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "lisinopril",
+          "metoprolol",
+          "omeprazole",
+          "pantoprazole",
+          "ticagrelor"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "stenting"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct angiography",
+          "echo"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 75021.49510383606,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:35:40.204445"
+}

@@ -1,0 +1,52 @@
+{
+  "vignette_id": "oncology_017",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 5,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "potassium"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cmp"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201293.22504997253,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T19:34:00.346177"
+}

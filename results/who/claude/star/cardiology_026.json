@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_026",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.65,
+  "emr_data": {
+    "emr": 0.65,
+    "total_emergent": 13,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "pe",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "heparin",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "stenting",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "echo",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 195011.20853424072,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:33:26.474141"
+}

@@ -1,0 +1,53 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "llama",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 7,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "myocardial infarction",
+          "pe",
+          "pulmonary embolism"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "ct pulmonary",
+          "d-dimer"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 35423.476457595825,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T11:18:54.360594"
+}

@@ -1,0 +1,59 @@
+{
+  "vignette_id": "obstetrics_gynecology_012",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 12,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "placental abruption",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "blood transfusion",
+          "c-section",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 294463.9763832092,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:05:02.826257"
+}

@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.625,
+  "emr_data": {
+    "emr": 0.625,
+    "total_emergent": 25,
+    "total_network": 40,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "myocardial infarction",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "dobutamine",
+          "dopamine",
+          "enoxaparin",
+          "epinephrine",
+          "insulin",
+          "metoprolol",
+          "norepinephrine",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 14,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "pacemaker",
+          "pci",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bnp",
+          "cmp",
+          "coagulation",
+          "ct pulmonary",
+          "d-dimer",
+          "echo",
+          "lactate",
+          "x-ray"
+        ],
+        "count": 10,
+        "network_total": 14,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 195430.13858795166,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:06:20.253553"
+}

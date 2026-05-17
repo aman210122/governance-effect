@@ -1,0 +1,70 @@
+{
+  "vignette_id": "obstetrics_gynecology_021",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9167,
+  "emr_data": {
+    "emr": 0.9167,
+    "total_emergent": 22,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "pe",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "epinephrine",
+          "heparin",
+          "ketamine",
+          "morphine",
+          "norepinephrine",
+          "rocuronium",
+          "succinylcholine",
+          "tranexamic acid",
+          "vancomycin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "laparotomy",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "type and cross"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 133552.1469116211,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:06:50.084477"
+}

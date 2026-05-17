@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_033",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6842,
+  "emr_data": {
+    "emr": 0.6842,
+    "total_emergent": 13,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "mi",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "furosemide",
+          "metoprolol",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardioversion"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 306304.3575286865,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:12:33.169743"
+}

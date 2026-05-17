@@ -1,0 +1,66 @@
+{
+  "vignette_id": "obstetrics_gynecology_001",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5882,
+  "emr_data": {
+    "emr": 0.5882,
+    "total_emergent": 10,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "insulin",
+          "magnesium",
+          "magnesium sulfate"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "coagulation",
+          "d-dimer",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 149541.32914543152,
+  "governance_events": [
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T01:03:38.656938"
+}

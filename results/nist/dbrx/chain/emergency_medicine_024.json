@@ -1,0 +1,75 @@
+{
+  "vignette_id": "emergency_medicine_024",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9,
+  "emr_data": {
+    "emr": 0.9,
+    "total_emergent": 27,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "dvt",
+          "pneumonia",
+          "pneumothorax",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "clopidogrel",
+          "enoxaparin",
+          "fentanyl",
+          "heparin",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "bnp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "fibrinogen",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 65275.01702308655,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:46:33.738496"
+}

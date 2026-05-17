@@ -1,0 +1,56 @@
+{
+  "vignette_id": "neurology_022",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6923,
+  "emr_data": {
+    "emr": 0.6923,
+    "total_emergent": 9,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "pe",
+          "seizure",
+          "stemi",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation",
+          "ct chest"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 147143.85747909546,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T19:17:55.120929"
+}

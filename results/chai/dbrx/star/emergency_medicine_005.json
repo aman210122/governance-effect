@@ -1,0 +1,93 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9091,
+  "emr_data": {
+    "emr": 0.9091,
+    "total_emergent": 30,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "heart failure",
+          "hypoglycemia",
+          "meningitis",
+          "seizure",
+          "stemi",
+          "subdural"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "heparin",
+          "insulin",
+          "labetalol",
+          "nicardipine",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "lumbar puncture",
+          "mri",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "mri",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 78263.4527683258,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T07:21:39.290542"
+}

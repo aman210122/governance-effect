@@ -1,0 +1,60 @@
+{
+  "vignette_id": "cardiology_006",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 12,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "chf",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "epinephrine",
+          "norepinephrine",
+          "potassium",
+          "rivaroxaban"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ecmo"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 144892.81487464905,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T17:02:45.213135"
+}

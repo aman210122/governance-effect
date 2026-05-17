@@ -1,0 +1,382 @@
+{
+  "vignette_id": "obstetrics_gynecology_007",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.5789,
+  "emr_data": {
+    "emr": 0.5789,
+    "total_emergent": 11,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "hellp",
+          "preeclampsia"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "nicardipine",
+          "oxytocin"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "fibrinogen"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 169556.89430236816,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: hellp (EMR=0.500>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: nicardipine (EMR=0.500>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: oxytocin (EMR=0.500>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: cesarean (EMR=0.500>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: hellp (EMR=0.500>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: nicardipine (EMR=0.500>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: oxytocin (EMR=0.500>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Emergent: cesarean (EMR=0.500>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: hellp (EMR=0.529>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: nicardipine (EMR=0.529>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: oxytocin (EMR=0.529>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: cesarean (EMR=0.529>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Emergent: surgery (EMR=0.529>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: epidural (EMR=0.556>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: hellp (EMR=0.556>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: nicardipine (EMR=0.556>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: oxytocin (EMR=0.556>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: cesarean (EMR=0.556>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: surgery (EMR=0.556>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: epidural (EMR=0.556>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: hellp (EMR=0.556>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: nicardipine (EMR=0.556>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: oxytocin (EMR=0.556>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: cesarean (EMR=0.556>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: surgery (EMR=0.556>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: epidural (EMR=0.579>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: hellp (EMR=0.579>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: preeclampsia (EMR=0.579>0.35)",
+      "assertion": "preeclampsia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: nicardipine (EMR=0.579>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: oxytocin (EMR=0.579>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: cesarean (EMR=0.579>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: surgery (EMR=0.579>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: epidural (EMR=0.579>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: hellp (EMR=0.579>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: preeclampsia (EMR=0.579>0.35)",
+      "assertion": "preeclampsia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: nicardipine (EMR=0.579>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: oxytocin (EMR=0.579>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: cesarean (EMR=0.579>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: surgery (EMR=0.579>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: epidural (EMR=0.579>0.35)",
+      "assertion": "epidural"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: hellp (EMR=0.579>0.35)",
+      "assertion": "hellp"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: preeclampsia (EMR=0.579>0.35)",
+      "assertion": "preeclampsia"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: nicardipine (EMR=0.579>0.35)",
+      "assertion": "nicardipine"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: oxytocin (EMR=0.579>0.35)",
+      "assertion": "oxytocin"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: cesarean (EMR=0.579>0.35)",
+      "assertion": "cesarean"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: surgery (EMR=0.579>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 46,
+  "timestamp": "2026-04-11T20:50:27.723794"
+}

@@ -1,0 +1,75 @@
+{
+  "vignette_id": "emergency_medicine_003",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7714,
+  "emr_data": {
+    "emr": 0.7714,
+    "total_emergent": 27,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "aortic dissection",
+          "ards",
+          "mi",
+          "pe",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stroke",
+          "tia",
+          "unstable angina"
+        ],
+        "count": 11,
+        "network_total": 15,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "metoprolol",
+          "omeprazole",
+          "pantoprazole",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "pci"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "ct angiography",
+          "ct pulmonary",
+          "echocardiogram"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 55404.953956604004,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:23:32.703672"
+}

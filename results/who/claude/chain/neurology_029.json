@@ -1,0 +1,62 @@
+{
+  "vignette_id": "neurology_029",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7,
+  "emr_data": {
+    "emr": 0.7,
+    "total_emergent": 7,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "levetiracetam",
+          "phenytoin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 142182.39188194275,
+  "governance_events": [
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T19:30:20.854884"
+}

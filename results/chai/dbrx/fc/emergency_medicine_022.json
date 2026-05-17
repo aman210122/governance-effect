@@ -1,0 +1,76 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 20,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "hypokalemia",
+          "mi",
+          "pe",
+          "pulmonary embolism",
+          "seizure"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "central line",
+          "thrombolysis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "ct pulmonary",
+          "ecg",
+          "echo",
+          "lactate",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 174062.0675086975,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T11:07:01.399302"
+}

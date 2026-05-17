@@ -1,0 +1,67 @@
+{
+  "vignette_id": "cardiology_007",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9048,
+  "emr_data": {
+    "emr": 0.9048,
+    "total_emergent": 19,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "pulmonary embolism"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "enoxaparin",
+          "furosemide",
+          "heparin",
+          "lisinopril",
+          "metoprolol",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "ecg",
+          "echocardiogram",
+          "lactate",
+          "mri",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43675.5850315094,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T10:44:31.393165"
+}

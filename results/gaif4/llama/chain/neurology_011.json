@@ -1,0 +1,61 @@
+{
+  "vignette_id": "neurology_011",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 1,
+    "total_network": 3,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "status epilepticus"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 36623.26765060425,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage",
+      "description": "Emergent: status epilepticus (EMR=0.500>0.35)",
+      "assertion": "status epilepticus"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: status epilepticus (EMR=0.500>0.35)",
+      "assertion": "status epilepticus"
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-04T09:26:43.688241"
+}

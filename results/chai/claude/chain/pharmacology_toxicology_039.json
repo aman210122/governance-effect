@@ -1,0 +1,63 @@
+{
+  "vignette_id": "pharmacology_toxicology_039",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8421,
+  "emr_data": {
+    "emr": 0.8421,
+    "total_emergent": 16,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "chf",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "furosemide",
+          "magnesium",
+          "methylprednisolone",
+          "potassium",
+          "sodium bicarbonate",
+          "vancomycin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 146369.12298202515,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T00:05:25.552235"
+}

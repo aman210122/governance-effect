@@ -1,0 +1,48 @@
+{
+  "vignette_id": "cardiology_022",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.2222,
+  "emr_data": {
+    "emr": 0.2222,
+    "total_emergent": 2,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "mi"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 71570.09530067444,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T21:05:55.574584"
+}

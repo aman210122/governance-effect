@@ -1,0 +1,72 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.3636,
+  "emr_data": {
+    "emr": 0.3636,
+    "total_emergent": 4,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "lisinopril",
+          "metoprolol"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 72729.10523414612,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: calcium (EMR=0.364>0.35)",
+      "assertion": "calcium"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: lisinopril (EMR=0.364>0.35)",
+      "assertion": "lisinopril"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: metoprolol (EMR=0.364>0.35)",
+      "assertion": "metoprolol"
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-09T20:36:37.957551"
+}

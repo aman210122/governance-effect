@@ -1,0 +1,65 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7391,
+  "emr_data": {
+    "emr": 0.7391,
+    "total_emergent": 17,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "pneumonia"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "ketamine",
+          "magnesium",
+          "magnesium sulfate",
+          "prednisone",
+          "succinylcholine"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "cbc",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 79566.62893295288,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T07:53:11.863797"
+}

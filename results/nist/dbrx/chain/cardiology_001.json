@@ -1,0 +1,78 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9091,
+  "emr_data": {
+    "emr": 0.9091,
+    "total_emergent": 30,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "cardiac tamponade",
+          "hypokalemia",
+          "mi",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "sepsis",
+          "septic shock",
+          "stemi"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "dobutamine",
+          "epinephrine",
+          "heparin",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "ecmo",
+          "iabp",
+          "intubation",
+          "pci"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "ct pulmonary",
+          "ecg",
+          "lactate",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 79066.7576789856,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:08:01.966841"
+}

@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_037",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 21,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "enoxaparin",
+          "furosemide",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "ct angiography",
+          "defibrillation",
+          "ecmo",
+          "iabp",
+          "icd"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct angiography",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 180658.07127952576,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:28:46.784411"
+}

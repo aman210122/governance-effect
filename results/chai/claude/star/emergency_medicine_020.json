@@ -1,0 +1,79 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5227,
+  "emr_data": {
+    "emr": 0.5227,
+    "total_emergent": 23,
+    "total_network": 44,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "copd exacerbation",
+          "dvt",
+          "hemorrhagic stroke",
+          "hypokalemia",
+          "ischemic stroke",
+          "pulmonary embolism",
+          "stemi",
+          "stroke"
+        ],
+        "count": 10,
+        "network_total": 17,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "alteplase",
+          "heparin",
+          "lidocaine",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "icd",
+          "pci",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "coagulation"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 212852.5607585907,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T13:54:46.674875"
+}

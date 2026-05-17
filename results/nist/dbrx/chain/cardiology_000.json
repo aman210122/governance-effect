@@ -1,0 +1,68 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8333,
+  "emr_data": {
+    "emr": 0.8333,
+    "total_emergent": 20,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "copd exacerbation",
+          "hyperkalemia",
+          "mi",
+          "pneumonia",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "furosemide",
+          "lisinopril",
+          "metoprolol",
+          "nitroglycerin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "mri",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 74629.02855873108,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:06:42.857584"
+}

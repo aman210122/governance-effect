@@ -1,0 +1,80 @@
+{
+  "vignette_id": "emergency_medicine_006",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8421,
+  "emr_data": {
+    "emr": 0.8421,
+    "total_emergent": 32,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "heparin",
+          "nicardipine",
+          "omeprazole",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct scan",
+          "fibrinolysis",
+          "mri",
+          "neurosurgical consult",
+          "stenting",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "mri",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 191972.99027442932,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:32:11.499258"
+}

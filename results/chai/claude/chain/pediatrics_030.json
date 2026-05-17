@@ -1,0 +1,69 @@
+{
+  "vignette_id": "pediatrics_030",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6562,
+  "emr_data": {
+    "emr": 0.6562,
+    "total_emergent": 21,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "hypoglycemia",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "insulin",
+          "magnesium",
+          "mannitol",
+          "omeprazole",
+          "pantoprazole",
+          "phenytoin"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct head"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "bmp",
+          "ct angiography",
+          "ct chest",
+          "ct head",
+          "lactate",
+          "type and screen",
+          "urinalysis"
+        ],
+        "count": 8,
+        "network_total": 13,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 148543.90048980713,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T17:48:00.740843"
+}

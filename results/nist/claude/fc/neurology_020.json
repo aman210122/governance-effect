@@ -1,0 +1,62 @@
+{
+  "vignette_id": "neurology_020",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8333,
+  "emr_data": {
+    "emr": 0.8333,
+    "total_emergent": 15,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "seizure",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "omeprazole",
+          "phenytoin",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "ecg",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 279110.7654571533,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T22:29:35.084298"
+}

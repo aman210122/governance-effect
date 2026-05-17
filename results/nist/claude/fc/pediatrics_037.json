@@ -1,0 +1,60 @@
+{
+  "vignette_id": "pediatrics_037",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7647,
+  "emr_data": {
+    "emr": 0.7647,
+    "total_emergent": 13,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pancreatitis",
+          "seizure",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "ondansetron"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "d-dimer",
+          "ecg",
+          "fibrinogen",
+          "lactate",
+          "type and screen",
+          "urine drug"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 288247.16305732727,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T06:26:15.408257"
+}

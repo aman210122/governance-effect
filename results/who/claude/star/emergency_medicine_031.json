@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_031",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7143,
+  "emr_data": {
+    "emr": 0.7143,
+    "total_emergent": 20,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hyperkalemia",
+          "pneumonia"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dexamethasone",
+          "epinephrine",
+          "hydrocortisone",
+          "metoprolol",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct head",
+          "lactate",
+          "procalcitonin",
+          "troponin",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 8,
+        "network_total": 12,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 185405.92312812805,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:38:52.451042"
+}

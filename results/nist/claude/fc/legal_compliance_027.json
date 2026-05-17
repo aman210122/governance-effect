@@ -1,0 +1,47 @@
+{
+  "vignette_id": "legal_compliance_027",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 2,
+    "total_network": 2,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi",
+          "tia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 325226.93943977356,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T19:04:56.991753"
+}

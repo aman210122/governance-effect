@@ -1,0 +1,48 @@
+{
+  "vignette_id": "pediatrics_026",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 2,
+    "total_network": 6,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 56739.274978637695,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T18:12:49.954585"
+}

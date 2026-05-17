@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5217,
+  "emr_data": {
+    "emr": 0.5217,
+    "total_emergent": 12,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "seizure",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "atorvastatin",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "thrombolysis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 37808.244466781616,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:17:10.370998"
+}

@@ -1,0 +1,62 @@
+{
+  "vignette_id": "pharmacology_toxicology_002",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8235,
+  "emr_data": {
+    "emr": 0.8235,
+    "total_emergent": 14,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "dopamine",
+          "epinephrine",
+          "magnesium",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "dialysis"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "lactate"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 46473.11329841614,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T04:38:06.028668"
+}

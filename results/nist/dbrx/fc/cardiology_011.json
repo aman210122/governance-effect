@@ -1,0 +1,74 @@
+{
+  "vignette_id": "cardiology_011",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8667,
+  "emr_data": {
+    "emr": 0.8667,
+    "total_emergent": 26,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "hypokalemia",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "calcium",
+          "epinephrine",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate",
+          "metoprolol",
+          "norepinephrine",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "mri",
+          "pci"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "cbc",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "mri",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 257891.4246559143,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:04:39.923466"
+}

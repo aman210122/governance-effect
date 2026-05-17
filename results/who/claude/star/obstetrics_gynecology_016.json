@@ -1,0 +1,57 @@
+{
+  "vignette_id": "obstetrics_gynecology_016",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6429,
+  "emr_data": {
+    "emr": 0.6429,
+    "total_emergent": 9,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "preeclampsia",
+          "pulmonary embolism"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "tranexamic acid"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "ecg",
+          "lactate",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 288226.91106796265,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:22:19.132803"
+}

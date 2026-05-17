@@ -1,0 +1,51 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.2667,
+  "emr_data": {
+    "emr": 0.2667,
+    "total_emergent": 4,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "myocardial infarction"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 29057.912588119507,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T19:01:17.144753"
+}

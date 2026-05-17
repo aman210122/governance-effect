@@ -1,0 +1,52 @@
+{
+  "vignette_id": "obstetrics_gynecology_022",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "laparotomy"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct abdomen"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 169728.36923599243,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:42:04.768264"
+}

@@ -1,0 +1,51 @@
+{
+  "vignette_id": "emergency_medicine_034",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.3571,
+  "emr_data": {
+    "emr": 0.3571,
+    "total_emergent": 5,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "sepsis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "coagulation",
+          "pt/inr",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 58060.81318855286,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T22:20:47.180045"
+}

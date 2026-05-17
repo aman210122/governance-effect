@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_027",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.95,
+  "emr_data": {
+    "emr": 0.95,
+    "total_emergent": 19,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "pancreatitis",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "heparin",
+          "ondansetron",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "lactate",
+          "pt/inr"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 205464.11800384521,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T23:15:25.617187"
+}

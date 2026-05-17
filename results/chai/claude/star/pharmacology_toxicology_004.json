@@ -1,0 +1,82 @@
+{
+  "vignette_id": "pharmacology_toxicology_004",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6333,
+  "emr_data": {
+    "emr": 0.6333,
+    "total_emergent": 19,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "hypoglycemia",
+          "status epilepticus",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "furosemide",
+          "heparin",
+          "lorazepam",
+          "midazolam",
+          "phenytoin",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "lactate",
+          "procalcitonin",
+          "pt/inr",
+          "ptt",
+          "urine drug"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 208569.2594051361,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-10T07:17:30.207017"
+}

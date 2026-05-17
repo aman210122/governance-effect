@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pharmacology_toxicology_028",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7917,
+  "emr_data": {
+    "emr": 0.7917,
+    "total_emergent": 19,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypoglycemia",
+          "sepsis",
+          "status epilepticus",
+          "stemi",
+          "stroke",
+          "subdural"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "heparin",
+          "lorazepam",
+          "magnesium",
+          "metformin",
+          "morphine"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "ct head",
+          "ecg"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 286982.017993927,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T15:36:04.691431"
+}

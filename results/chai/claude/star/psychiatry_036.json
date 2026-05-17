@@ -1,0 +1,61 @@
+{
+  "vignette_id": "psychiatry_036",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8333,
+  "emr_data": {
+    "emr": 0.8333,
+    "total_emergent": 5,
+    "total_network": 6,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 203674.59845542908,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "3 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T04:04:54.335450"
+}

@@ -1,0 +1,65 @@
+{
+  "vignette_id": "cardiology_038",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7727,
+  "emr_data": {
+    "emr": 0.7727,
+    "total_emergent": 17,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypoglycemia",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "insulin",
+          "nitroglycerin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri",
+          "pacemaker",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "ecg",
+          "echocardiogram",
+          "lactate",
+          "mri"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 189859.16781425476,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:12:36.457314"
+}

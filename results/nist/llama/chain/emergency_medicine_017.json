@@ -1,0 +1,49 @@
+{
+  "vignette_id": "emergency_medicine_017",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 3,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "tension pneumothorax"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 28074.231147766113,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T15:15:41.107862"
+}

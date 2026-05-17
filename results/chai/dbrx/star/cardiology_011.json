@@ -1,0 +1,88 @@
+{
+  "vignette_id": "cardiology_011",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8621,
+  "emr_data": {
+    "emr": 0.8621,
+    "total_emergent": 25,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "heart failure",
+          "hypokalemia",
+          "mi"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "furosemide",
+          "lisinopril",
+          "magnesium",
+          "magnesium sulfate",
+          "metoprolol",
+          "ondansetron",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 12,
+        "network_total": 12,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "mri",
+          "pci"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "echo",
+          "mri",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 52480.841636657715,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T08:22:33.593982"
+}

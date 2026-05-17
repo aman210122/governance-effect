@@ -1,0 +1,69 @@
+{
+  "vignette_id": "psychiatry_019",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.65,
+  "emr_data": {
+    "emr": 0.65,
+    "total_emergent": 13,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "hypoglycemia",
+          "hypokalemia",
+          "pancreatitis",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ketamine",
+          "propofol"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "intubation",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ecg",
+          "mri",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204260.9679698944,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T02:57:33.388334"
+}

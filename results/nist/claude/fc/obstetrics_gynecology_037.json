@@ -1,0 +1,58 @@
+{
+  "vignette_id": "obstetrics_gynecology_037",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 12,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "eclampsia",
+          "preeclampsia",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "dexamethasone",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "ondansetron",
+          "terbutaline",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 277946.35820388794,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T13:07:01.203321"
+}

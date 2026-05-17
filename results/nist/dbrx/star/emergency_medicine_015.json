@@ -1,0 +1,65 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8947,
+  "emr_data": {
+    "emr": 0.8947,
+    "total_emergent": 17,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "pneumothorax"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "morphine",
+          "ondansetron",
+          "vancomycin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct chest",
+          "lactate",
+          "mri"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 70017.413854599,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T17:54:11.168705"
+}

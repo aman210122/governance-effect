@@ -1,0 +1,76 @@
+{
+  "vignette_id": "emergency_medicine_013",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9032,
+  "emr_data": {
+    "emr": 0.9032,
+    "total_emergent": 28,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "seizure",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "epinephrine",
+          "norepinephrine",
+          "piperacillin",
+          "potassium",
+          "vancomycin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct abdomen",
+          "ct pulmonary",
+          "ecg",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 222460.040807724,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:56:18.305239"
+}

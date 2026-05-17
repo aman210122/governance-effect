@@ -1,0 +1,83 @@
+{
+  "vignette_id": "emergency_medicine_001",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7297,
+  "emr_data": {
+    "emr": 0.7297,
+    "total_emergent": 27,
+    "total_network": 37,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "gi bleed",
+          "hyperkalemia",
+          "hypoglycemia",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "clopidogrel",
+          "enoxaparin",
+          "heparin",
+          "lisinopril",
+          "metoprolol",
+          "morphine",
+          "omeprazole",
+          "pantoprazole",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 11,
+        "network_total": 13,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "ct angiography"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echocardiogram",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 163571.12956047058,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T08:22:37.287758"
+}

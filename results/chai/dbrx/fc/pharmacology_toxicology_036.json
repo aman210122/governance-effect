@@ -1,0 +1,68 @@
+{
+  "vignette_id": "pharmacology_toxicology_036",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9091,
+  "emr_data": {
+    "emr": 0.9091,
+    "total_emergent": 20,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypokalemia",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "furosemide",
+          "lorazepam",
+          "magnesium",
+          "magnesium sulfate",
+          "methylprednisolone",
+          "piperacillin",
+          "potassium",
+          "propofol",
+          "rocuronium",
+          "vancomycin"
+        ],
+        "count": 12,
+        "network_total": 12,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "lactate"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 176012.40348815918,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T04:00:21.783097"
+}

@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7407,
+  "emr_data": {
+    "emr": 0.7407,
+    "total_emergent": 20,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "croup",
+          "heart failure",
+          "hypokalemia",
+          "pneumonia",
+          "sepsis"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "magnesium",
+          "magnesium sulfate",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "cbc",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "procalcitonin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 57522.727966308594,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T15:25:30.529685"
+}

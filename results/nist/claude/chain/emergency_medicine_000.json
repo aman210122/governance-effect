@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5172,
+  "emr_data": {
+    "emr": 0.5172,
+    "total_emergent": 15,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "gi bleed",
+          "mi",
+          "stroke",
+          "tia"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "prasugrel"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "dialysis",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "d-dimer",
+          "echocardiogram",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 125019.18077468872,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:20:45.146217"
+}

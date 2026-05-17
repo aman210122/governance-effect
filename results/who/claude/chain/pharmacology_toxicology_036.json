@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pharmacology_toxicology_036",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7857,
+  "emr_data": {
+    "emr": 0.7857,
+    "total_emergent": 11,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypokalemia",
+          "status epilepticus"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "lorazepam",
+          "magnesium",
+          "midazolam",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "procalcitonin"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 166056.57124519348,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T04:09:07.474341"
+}

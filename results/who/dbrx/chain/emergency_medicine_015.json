@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9,
+  "emr_data": {
+    "emr": 0.9,
+    "total_emergent": 18,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "anaphylaxis",
+          "pneumothorax"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "fentanyl",
+          "ketamine",
+          "magnesium",
+          "ondansetron",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct chest",
+          "ecg",
+          "lactate"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 38002.426862716675,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T10:21:39.368077"
+}

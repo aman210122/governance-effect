@@ -1,0 +1,64 @@
+{
+  "vignette_id": "cardiology_021",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8889,
+  "emr_data": {
+    "emr": 0.8889,
+    "total_emergent": 16,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "stemi",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "enoxaparin",
+          "heparin",
+          "vancomycin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp",
+          "cbc",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 62279.37173843384,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:04:56.622567"
+}

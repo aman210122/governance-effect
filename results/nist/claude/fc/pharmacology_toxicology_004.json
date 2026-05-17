@@ -1,0 +1,61 @@
+{
+  "vignette_id": "pharmacology_toxicology_004",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6087,
+  "emr_data": {
+    "emr": 0.6087,
+    "total_emergent": 14,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "status epilepticus"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "diazepam",
+          "fentanyl",
+          "furosemide",
+          "lisinopril",
+          "lorazepam",
+          "phenytoin",
+          "potassium",
+          "sodium bicarbonate",
+          "succinylcholine",
+          "vancomycin"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 291143.1620121002,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T13:41:22.903946"
+}

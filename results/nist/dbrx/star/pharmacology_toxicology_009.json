@@ -1,0 +1,62 @@
+{
+  "vignette_id": "pharmacology_toxicology_009",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 14,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "aspirin",
+          "epinephrine",
+          "heparin",
+          "tranexamic acid"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "dialysis",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "ct head",
+          "fibrinogen"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 40245.131492614746,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T22:20:00.313600"
+}

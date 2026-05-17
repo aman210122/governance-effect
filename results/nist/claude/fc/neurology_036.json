@@ -1,0 +1,66 @@
+{
+  "vignette_id": "neurology_036",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6923,
+  "emr_data": {
+    "emr": 0.6923,
+    "total_emergent": 18,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "pe",
+          "pneumonia",
+          "status epilepticus"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "lorazepam",
+          "ondansetron",
+          "pantoprazole",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "craniotomy",
+          "ct head",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ct head",
+          "ct pulmonary",
+          "lactate"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 316928.2464981079,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T23:51:24.681414"
+}

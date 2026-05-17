@@ -1,0 +1,62 @@
+{
+  "vignette_id": "pharmacology_toxicology_008",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 14,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "diabetic ketoacidosis",
+          "dka",
+          "hypoglycemia",
+          "hypokalemia",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "lactate"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 153524.6820449829,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T22:36:38.933852"
+}

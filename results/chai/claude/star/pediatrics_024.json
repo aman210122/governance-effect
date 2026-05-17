@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_024",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7037,
+  "emr_data": {
+    "emr": 0.7037,
+    "total_emergent": 19,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "pneumonia",
+          "seizure",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "furosemide",
+          "hydralazine",
+          "lisinopril",
+          "morphine",
+          "nicardipine",
+          "ondansetron",
+          "potassium"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "dialysis",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "mri",
+          "type and screen"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 233219.62141990662,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T00:25:15.878031"
+}

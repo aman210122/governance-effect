@@ -1,0 +1,60 @@
+{
+  "vignette_id": "oncology_026",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 12,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stemi"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "fentanyl",
+          "midazolam",
+          "morphine",
+          "propofol"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 207513.89694213867,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T20:04:55.067295"
+}

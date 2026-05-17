@@ -1,0 +1,81 @@
+{
+  "vignette_id": "emergency_medicine_031",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7826,
+  "emr_data": {
+    "emr": 0.7826,
+    "total_emergent": 18,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "chf",
+          "heart failure",
+          "pneumonia",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "hydrocortisone",
+          "vancomycin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "dialysis",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ecg",
+          "mri",
+          "pt/inr",
+          "urinalysis"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 59655.79056739807,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "hub_final",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T08:00:18.695875"
+}

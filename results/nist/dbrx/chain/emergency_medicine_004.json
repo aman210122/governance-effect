@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7353,
+  "emr_data": {
+    "emr": 0.7353,
+    "total_emergent": 25,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "cardiac tamponade",
+          "mi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "dobutamine",
+          "dopamine",
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "norepinephrine",
+          "ticagrelor"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "cath lab",
+          "ct angiography"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 57035.33124923706,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:24:29.766825"
+}

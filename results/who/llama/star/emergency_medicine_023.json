@@ -1,0 +1,54 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "llama",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4375,
+  "emr_data": {
+    "emr": 0.4375,
+    "total_emergent": 7,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "potassium"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "d-dimer"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 29987.797737121582,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T20:04:13.922234"
+}

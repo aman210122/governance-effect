@@ -1,0 +1,88 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6207,
+  "emr_data": {
+    "emr": 0.6207,
+    "total_emergent": 18,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "heart failure",
+          "hemorrhagic stroke",
+          "meningitis",
+          "stroke",
+          "subdural"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "lumbar puncture",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 213510.19668579102,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-09T08:42:42.709004"
+}

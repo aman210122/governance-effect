@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pharmacology_toxicology_020",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6316,
+  "emr_data": {
+    "emr": 0.6316,
+    "total_emergent": 12,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hyperkalemia"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "potassium",
+          "vancomycin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "d-dimer",
+          "fibrinogen",
+          "procalcitonin",
+          "ptt",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 150136.02566719055,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T23:10:19.445166"
+}

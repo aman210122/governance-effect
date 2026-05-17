@@ -1,0 +1,62 @@
+{
+  "vignette_id": "oncology_025",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 14,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dexamethasone",
+          "magnesium",
+          "ondansetron"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct abdomen",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 277743.40295791626,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T20:27:22.627081"
+}

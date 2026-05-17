@@ -1,0 +1,73 @@
+{
+  "vignette_id": "neurology_007",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8929,
+  "emr_data": {
+    "emr": 0.8929,
+    "total_emergent": 25,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "myocardial infarction",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "labetalol",
+          "levetiracetam",
+          "mannitol",
+          "nicardipine",
+          "omeprazole",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct head",
+          "mri",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct head",
+          "fibrinogen",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 64186.85173988342,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T09:07:04.595023"
+}

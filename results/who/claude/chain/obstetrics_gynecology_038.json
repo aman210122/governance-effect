@@ -1,0 +1,60 @@
+{
+  "vignette_id": "obstetrics_gynecology_038",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.75,
+  "emr_data": {
+    "emr": 0.75,
+    "total_emergent": 6,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "hypoglycemia",
+          "preeclampsia"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "magnesium"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 157453.44829559326,
+  "governance_events": [
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T02:34:21.285832"
+}

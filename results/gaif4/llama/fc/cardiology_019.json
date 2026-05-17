@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_019",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 1,
+    "total_network": 4,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "metoprolol"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 93834.99431610107,
+  "governance_events": [
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "T1PR=0.317 > YELLOW.",
+      "assertion": null
+    },
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "T1PR=0.400 > YELLOW.",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-09T21:02:25.866979"
+}

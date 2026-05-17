@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_020",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "hyperkalemia",
+          "hypokalemia",
+          "stroke",
+          "upper gi bleed"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "magnesium",
+          "pantoprazole",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd",
+          "mri",
+          "pacemaker"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 171260.72692871094,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:37:48.167289"
+}

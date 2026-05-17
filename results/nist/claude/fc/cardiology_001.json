@@ -1,0 +1,76 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7179,
+  "emr_data": {
+    "emr": 0.7179,
+    "total_emergent": 28,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "hypokalemia",
+          "mi",
+          "pulmonary embolism",
+          "septic shock",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "ketamine",
+          "magnesium",
+          "midazolam",
+          "norepinephrine",
+          "potassium",
+          "propofol"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cath lab",
+          "dialysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ct pulmonary",
+          "ecg",
+          "echo",
+          "lactate",
+          "procalcitonin",
+          "troponin",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 309543.15090179443,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T17:33:46.359254"
+}

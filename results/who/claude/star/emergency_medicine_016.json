@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_016",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8182,
+  "emr_data": {
+    "emr": 0.8182,
+    "total_emergent": 18,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "compartment syndrome",
+          "pneumothorax",
+          "septic shock"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "ketamine",
+          "morphine",
+          "norepinephrine"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct head",
+          "fibrinolysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "coagulation",
+          "ct abdomen",
+          "ct head",
+          "fibrinogen",
+          "type and screen",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 197827.3687362671,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:50:35.120893"
+}

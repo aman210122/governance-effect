@@ -1,0 +1,65 @@
+{
+  "vignette_id": "neurology_031",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9444,
+  "emr_data": {
+    "emr": 0.9444,
+    "total_emergent": 17,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "gi bleed",
+          "meningitis",
+          "pe",
+          "stemi",
+          "stroke"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ecg",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43871.76609039307,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:55:50.766289"
+}

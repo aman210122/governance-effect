@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4643,
+  "emr_data": {
+    "emr": 0.4643,
+    "total_emergent": 13,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "d-dimer",
+          "echocardiogram",
+          "fibrinogen",
+          "lactate",
+          "procalcitonin",
+          "ptt"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 129425.95934867859,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:51:36.550427"
+}

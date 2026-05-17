@@ -1,0 +1,46 @@
+{
+  "vignette_id": "emergency_medicine_027",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.125,
+  "emr_data": {
+    "emr": 0.125,
+    "total_emergent": 1,
+    "total_network": 8,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "type and cross"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 29049.424648284912,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T22:31:36.903175"
+}

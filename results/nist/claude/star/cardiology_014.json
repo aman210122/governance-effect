@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_014",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5417,
+  "emr_data": {
+    "emr": 0.5417,
+    "total_emergent": 13,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "hyperkalemia",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "defibrillation",
+          "ecmo",
+          "iabp",
+          "intubation"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "cmp",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 192381.55603408813,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T14:33:18.462052"
+}

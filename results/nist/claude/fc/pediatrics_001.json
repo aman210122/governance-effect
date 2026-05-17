@@ -1,0 +1,55 @@
+{
+  "vignette_id": "pediatrics_001",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6429,
+  "emr_data": {
+    "emr": 0.6429,
+    "total_emergent": 9,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "croup",
+          "epiglottitis",
+          "hypokalemia",
+          "pneumonia",
+          "pneumothorax"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cbc",
+          "x-ray"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 281375.8752346039,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T03:31:39.455431"
+}

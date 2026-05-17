@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_025",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6471,
+  "emr_data": {
+    "emr": 0.6471,
+    "total_emergent": 22,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "dka",
+          "hypoglycemia",
+          "mi"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "dobutamine",
+          "lisinopril",
+          "metformin",
+          "metoprolol",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 13,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp",
+          "bnp",
+          "cbc",
+          "ecg",
+          "mri",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204992.92993545532,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T16:45:47.893927"
+}

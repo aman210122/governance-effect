@@ -1,0 +1,72 @@
+{
+  "vignette_id": "neurology_012",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5161,
+  "emr_data": {
+    "emr": 0.5161,
+    "total_emergent": 16,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "ischemic stroke",
+          "pancreatitis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 12,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "ketamine",
+          "rocuronium",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "dialysis",
+          "lp",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct head",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 141241.32633209229,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T13:05:43.709410"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "cardiology_039",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "gi bleed",
+          "mi"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "clopidogrel",
+          "metoprolol",
+          "nitroglycerin",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "lp",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198367.06519126892,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T15:54:49.448183"
+}

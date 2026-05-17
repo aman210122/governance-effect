@@ -1,0 +1,72 @@
+{
+  "vignette_id": "pediatrics_035",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7273,
+  "emr_data": {
+    "emr": 0.7273,
+    "total_emergent": 16,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "asthma exacerbation",
+          "heart failure",
+          "hypoglycemia",
+          "hypokalemia",
+          "pulmonary embolism",
+          "seizure"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "calcium",
+          "magnesium",
+          "metoprolol"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "pacemaker"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "cmp",
+          "echocardiogram"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43956.55083656311,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T18:25:36.795034"
+}

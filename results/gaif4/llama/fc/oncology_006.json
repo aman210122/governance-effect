@@ -1,0 +1,133 @@
+{
+  "vignette_id": "oncology_006",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.4,
+  "emr_data": {
+    "emr": 0.4,
+    "total_emergent": 2,
+    "total_network": 5,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 59766.00694656372,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r0",
+      "description": "Emergent: surgery (EMR=1.000>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "T1PR=0.433 > YELLOW.",
+      "assertion": null
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: dexamethasone (EMR=0.400>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Emergent: surgery (EMR=0.400>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: dexamethasone (EMR=0.400>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "triage_r1",
+      "description": "Emergent: surgery (EMR=0.400>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: dexamethasone (EMR=0.400>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Emergent: surgery (EMR=0.400>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: dexamethasone (EMR=0.400>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Emergent: surgery (EMR=0.400>0.35)",
+      "assertion": "surgery"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: dexamethasone (EMR=0.400>0.35)",
+      "assertion": "dexamethasone"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: surgery (EMR=0.400>0.35)",
+      "assertion": "surgery"
+    }
+  ],
+  "n_events": 12,
+  "timestamp": "2026-04-09T22:21:24.263950"
+}

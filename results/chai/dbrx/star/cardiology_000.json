@@ -1,0 +1,73 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8929,
+  "emr_data": {
+    "emr": 0.8929,
+    "total_emergent": 25,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "chf",
+          "copd exacerbation",
+          "mi",
+          "pe",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "hydralazine",
+          "lisinopril",
+          "nitroglycerin",
+          "nitroprusside",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "mri",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 59132.519006729126,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T08:10:20.741943"
+}

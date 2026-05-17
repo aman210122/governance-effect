@@ -1,0 +1,67 @@
+{
+  "vignette_id": "cardiology_010",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6129,
+  "emr_data": {
+    "emr": 0.6129,
+    "total_emergent": 19,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "fentanyl",
+          "insulin",
+          "ketamine",
+          "magnesium",
+          "metoprolol",
+          "midazolam",
+          "norepinephrine",
+          "potassium",
+          "propofol"
+        ],
+        "count": 10,
+        "network_total": 14,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "icd",
+          "pci",
+          "thrombolysis"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 308110.99457740784,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:18:32.300724"
+}

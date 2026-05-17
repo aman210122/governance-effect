@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_003",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5172,
+  "emr_data": {
+    "emr": 0.5172,
+    "total_emergent": 15,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "dka",
+          "epidural",
+          "myocardial infarction",
+          "stroke",
+          "tia"
+        ],
+        "count": 7,
+        "network_total": 14,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "metformin",
+          "omeprazole",
+          "prasugrel"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "pci",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 135869.84372138977,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T15:17:27.380399"
+}

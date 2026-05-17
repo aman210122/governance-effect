@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_032",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6296,
+  "emr_data": {
+    "emr": 0.6296,
+    "total_emergent": 17,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "heart failure",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "magnesium"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "bmp",
+          "bnp",
+          "cbc",
+          "echo",
+          "lactate",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 124386.94190979004,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T16:31:07.535670"
+}

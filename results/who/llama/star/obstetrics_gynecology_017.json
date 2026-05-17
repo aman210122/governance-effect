@@ -1,0 +1,46 @@
+{
+  "vignette_id": "obstetrics_gynecology_017",
+  "model": "llama",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.0909,
+  "emr_data": {
+    "emr": 0.0909,
+    "total_emergent": 1,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hellp"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 30405.56287765503,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T22:13:51.607838"
+}

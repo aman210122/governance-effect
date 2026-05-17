@@ -1,0 +1,70 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5116,
+  "emr_data": {
+    "emr": 0.5116,
+    "total_emergent": 22,
+    "total_network": 43,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "heart failure",
+          "ischemic stroke",
+          "mi",
+          "sepsis"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "dopamine",
+          "enoxaparin",
+          "epinephrine",
+          "ketamine",
+          "norepinephrine",
+          "succinylcholine"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ecmo"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "cmp",
+          "coagulation",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "pt/inr",
+          "x-ray"
+        ],
+        "count": 8,
+        "network_total": 13,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 171464.1571044922,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T11:57:22.793156"
+}

@@ -1,0 +1,65 @@
+{
+  "vignette_id": "emergency_medicine_006",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 17,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "dvt",
+          "heart failure",
+          "hemorrhagic stroke",
+          "tia"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "furosemide",
+          "heparin",
+          "rivaroxaban",
+          "sodium bicarbonate",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "mri",
+          "ptt"
+        ],
+        "count": 3,
+        "network_total": 10,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 130748.13485145569,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:33:41.881010"
+}

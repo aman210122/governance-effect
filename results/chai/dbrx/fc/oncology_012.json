@@ -1,0 +1,54 @@
+{
+  "vignette_id": "oncology_012",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5385,
+  "emr_data": {
+    "emr": 0.5385,
+    "total_emergent": 7,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "myocardial infarction"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ondansetron",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ecg",
+          "echo"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 207251.23524665833,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T17:48:17.387859"
+}

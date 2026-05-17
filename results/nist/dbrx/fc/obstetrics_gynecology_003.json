@@ -1,0 +1,58 @@
+{
+  "vignette_id": "obstetrics_gynecology_003",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6111,
+  "emr_data": {
+    "emr": 0.6111,
+    "total_emergent": 11,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "epidural",
+          "hypokalemia",
+          "myocardial infarction",
+          "seizure"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "labetalol",
+          "nifedipine",
+          "terbutaline"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "emergent delivery",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 143432.47866630554,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T02:16:14.482200"
+}

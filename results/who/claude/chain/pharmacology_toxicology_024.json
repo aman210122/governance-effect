@@ -1,0 +1,57 @@
+{
+  "vignette_id": "pharmacology_toxicology_024",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 9,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "epinephrine",
+          "heparin",
+          "methylprednisolone",
+          "norepinephrine"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 145521.0359096527,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T03:39:14.758570"
+}

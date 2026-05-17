@@ -1,0 +1,73 @@
+{
+  "vignette_id": "cardiology_034",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7353,
+  "emr_data": {
+    "emr": 0.7353,
+    "total_emergent": 25,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "epidural",
+          "hypokalemia",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "hydralazine",
+          "nifedipine",
+          "nitroprusside",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "bmp",
+          "bnp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct abdomen",
+          "d-dimer",
+          "ecg",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 13,
+        "network_total": 17,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 148737.7097606659,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T18:09:25.137416"
+}

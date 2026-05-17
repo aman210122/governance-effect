@@ -1,0 +1,76 @@
+{
+  "vignette_id": "pharmacology_toxicology_007",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6897,
+  "emr_data": {
+    "emr": 0.6897,
+    "total_emergent": 20,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypokalemia",
+          "seizure",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "diazepam",
+          "dopamine",
+          "fentanyl",
+          "magnesium",
+          "magnesium sulfate",
+          "midazolam"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp",
+          "ecg",
+          "pt/inr",
+          "troponin",
+          "urinalysis",
+          "urine drug"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 210949.14746284485,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T07:29:32.254722"
+}

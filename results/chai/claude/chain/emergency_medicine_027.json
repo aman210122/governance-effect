@@ -1,0 +1,79 @@
+{
+  "vignette_id": "emergency_medicine_027",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5862,
+  "emr_data": {
+    "emr": 0.5862,
+    "total_emergent": 17,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "hypoglycemia",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "epinephrine",
+          "insulin",
+          "ketamine",
+          "norepinephrine",
+          "succinylcholine",
+          "tranexamic acid",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "fibrinogen"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 136602.6735305786,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-04T09:55:45.075867"
+}

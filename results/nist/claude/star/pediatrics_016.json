@@ -1,0 +1,57 @@
+{
+  "vignette_id": "pediatrics_016",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7692,
+  "emr_data": {
+    "emr": 0.7692,
+    "total_emergent": 10,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "meningitis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "heparin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "coagulation",
+          "fibrinogen",
+          "procalcitonin",
+          "ptt"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 200570.69444656372,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T21:18:26.066385"
+}

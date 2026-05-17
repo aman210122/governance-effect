@@ -1,0 +1,68 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5217,
+  "emr_data": {
+    "emr": 0.5217,
+    "total_emergent": 12,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hemorrhagic stroke",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dopamine",
+          "insulin",
+          "metoprolol",
+          "phenytoin",
+          "propofol"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "coagulation"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 152433.03680419922,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T22:30:58.377213"
+}

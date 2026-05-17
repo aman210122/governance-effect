@@ -1,0 +1,60 @@
+{
+  "vignette_id": "neurology_038",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 12,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "stroke",
+          "subdural"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "dexamethasone",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "stenting"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "urinalysis"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 205772.52507209778,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T18:28:37.591965"
+}

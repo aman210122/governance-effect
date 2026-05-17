@@ -1,0 +1,58 @@
+{
+  "vignette_id": "pharmacology_toxicology_025",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6471,
+  "emr_data": {
+    "emr": 0.6471,
+    "total_emergent": 11,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "mi"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "calcium",
+          "methylprednisolone"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct chest",
+          "ecg",
+          "echocardiogram",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 295967.467546463,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T06:21:40.379306"
+}

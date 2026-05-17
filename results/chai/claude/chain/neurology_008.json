@@ -1,0 +1,67 @@
+{
+  "vignette_id": "neurology_008",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6471,
+  "emr_data": {
+    "emr": 0.6471,
+    "total_emergent": 11,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "hypoglycemia",
+          "status epilepticus"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "lorazepam",
+          "metformin",
+          "phenytoin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 143911.50879859924,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T12:53:56.475113"
+}

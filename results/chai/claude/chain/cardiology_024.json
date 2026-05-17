@@ -1,0 +1,75 @@
+{
+  "vignette_id": "cardiology_024",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6786,
+  "emr_data": {
+    "emr": 0.6786,
+    "total_emergent": 19,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "gi bleed",
+          "hyperkalemia",
+          "mi",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "insulin",
+          "metformin",
+          "omeprazole",
+          "pantoprazole",
+          "phenytoin",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "pci"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "echo",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 170169.98887062073,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "8 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T11:43:38.051440"
+}

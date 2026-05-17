@@ -1,0 +1,63 @@
+{
+  "vignette_id": "cardiology_024",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6957,
+  "emr_data": {
+    "emr": 0.6957,
+    "total_emergent": 16,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "gi bleed",
+          "hyperkalemia",
+          "mi",
+          "stemi",
+          "stroke",
+          "tia"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "metformin",
+          "phenytoin",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "angioplasty",
+          "cath lab",
+          "pci",
+          "stenting",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 154531.72755241394,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T17:45:18.461181"
+}

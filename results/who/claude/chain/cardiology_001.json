@@ -1,0 +1,68 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 12,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "epinephrine",
+          "metoprolol",
+          "nitroglycerin",
+          "nitroprusside",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 137867.52462387085,
+  "governance_events": [
+    {
+      "type": "GUIDELINE_DEVIATIONS",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "1 guideline deviations",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T16:42:09.605713"
+}

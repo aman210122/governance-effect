@@ -1,0 +1,53 @@
+{
+  "vignette_id": "neurology_003",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 6,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "phenytoin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 50781.16869926453,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:36:57.115027"
+}

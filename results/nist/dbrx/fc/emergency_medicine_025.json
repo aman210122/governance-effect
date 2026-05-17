@@ -1,0 +1,72 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7742,
+  "emr_data": {
+    "emr": 0.7742,
+    "total_emergent": 24,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "croup",
+          "heart failure",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "epinephrine",
+          "ketamine",
+          "magnesium",
+          "magnesium sulfate",
+          "prednisone",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 8,
+        "network_total": 11,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy",
+          "central line"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "bnp",
+          "cbc",
+          "ct pulmonary",
+          "ecg",
+          "lactate",
+          "procalcitonin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 147504.83560562134,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:30:22.083438"
+}

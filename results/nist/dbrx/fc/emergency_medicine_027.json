@@ -1,0 +1,74 @@
+{
+  "vignette_id": "emergency_medicine_027",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8667,
+  "emr_data": {
+    "emr": 0.8667,
+    "total_emergent": 26,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "dvt",
+          "hyperkalemia",
+          "hypoglycemia",
+          "mi",
+          "pe",
+          "seizure",
+          "stroke",
+          "upper gi bleed"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "clopidogrel",
+          "epinephrine",
+          "insulin",
+          "omeprazole",
+          "tranexamic acid"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "type and screen"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 156423.46167564392,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:35:22.042926"
+}

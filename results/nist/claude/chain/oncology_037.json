@@ -1,0 +1,54 @@
+{
+  "vignette_id": "oncology_037",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 8,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "hypoglycemia",
+          "meningitis"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ecg",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 146754.0102005005,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T21:32:21.943486"
+}

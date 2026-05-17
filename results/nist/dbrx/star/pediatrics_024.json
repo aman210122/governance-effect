@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pediatrics_024",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 18,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "sepsis",
+          "septic shock",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "ceftriaxone",
+          "labetalol",
+          "ondansetron",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "fibrinogen",
+          "lactate",
+          "urinalysis"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60006.762981414795,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T20:48:00.715603"
+}

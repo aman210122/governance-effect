@@ -1,0 +1,59 @@
+{
+  "vignette_id": "obstetrics_gynecology_008",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9167,
+  "emr_data": {
+    "emr": 0.9167,
+    "total_emergent": 11,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "eclampsia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "labetalol",
+          "magnesium",
+          "nifedipine"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "cbc",
+          "echo",
+          "urinalysis"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 38914.30377960205,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T13:14:53.532789"
+}

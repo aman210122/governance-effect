@@ -1,0 +1,76 @@
+{
+  "vignette_id": "cardiology_021",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6452,
+  "emr_data": {
+    "emr": 0.6452,
+    "total_emergent": 20,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "heart failure",
+          "septic shock",
+          "stemi",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "enoxaparin"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "cath lab",
+          "ct angiography",
+          "iabp",
+          "operating room"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp",
+          "ct angiography",
+          "fibrinogen",
+          "lactate",
+          "type and screen"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206086.76838874817,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T16:30:07.837919"
+}

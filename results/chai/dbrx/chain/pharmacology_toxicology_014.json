@@ -1,0 +1,62 @@
+{
+  "vignette_id": "pharmacology_toxicology_014",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7,
+  "emr_data": {
+    "emr": 0.7,
+    "total_emergent": 14,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "stemi",
+          "stroke",
+          "tia"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "prasugrel",
+          "ticagrelor",
+          "tranexamic acid"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "endoscopy"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 56979.56728935242,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T20:12:01.024167"
+}

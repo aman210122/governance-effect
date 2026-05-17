@@ -1,0 +1,60 @@
+{
+  "vignette_id": "obstetrics_gynecology_000",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 12,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "mi",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "nicardipine",
+          "oxytocin"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "cesarean",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 207772.0124721527,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T04:20:13.493288"
+}

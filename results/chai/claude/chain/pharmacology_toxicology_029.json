@@ -1,0 +1,82 @@
+{
+  "vignette_id": "pharmacology_toxicology_029",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.95,
+  "emr_data": {
+    "emr": 0.95,
+    "total_emergent": 19,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "hypoglycemia",
+          "hypokalemia",
+          "placental abruption"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "ketamine",
+          "levetiracetam",
+          "ondansetron",
+          "potassium",
+          "propofol",
+          "rocuronium",
+          "sodium bicarbonate",
+          "succinylcholine"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "ecg",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 148033.7336063385,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "8 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-04T23:36:18.627951"
+}

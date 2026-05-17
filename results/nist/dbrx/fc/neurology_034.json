@@ -1,0 +1,70 @@
+{
+  "vignette_id": "neurology_034",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 22,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "epidural",
+          "meningitis",
+          "stroke",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "hydrocortisone",
+          "levetiracetam",
+          "lidocaine",
+          "morphine",
+          "phenytoin",
+          "prednisone",
+          "rivaroxaban",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 197445.07217407227,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T18:29:35.006756"
+}

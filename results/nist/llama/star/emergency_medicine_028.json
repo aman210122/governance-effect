@@ -1,0 +1,49 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "llama",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.25,
+  "emr_data": {
+    "emr": 0.25,
+    "total_emergent": 3,
+    "total_network": 12,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cholecystitis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 7
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ptt"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 36424.182176589966,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T15:42:43.172541"
+}

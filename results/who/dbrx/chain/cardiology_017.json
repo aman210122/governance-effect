@@ -1,0 +1,80 @@
+{
+  "vignette_id": "cardiology_017",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.85,
+  "emr_data": {
+    "emr": 0.85,
+    "total_emergent": 17,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "heparin"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "bronchoscopy",
+          "cardioversion"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "coagulation",
+          "ct pulmonary",
+          "echocardiogram",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 52206.801414489746,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T10:51:51.773557"
+}

@@ -1,0 +1,77 @@
+{
+  "vignette_id": "emergency_medicine_036",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8077,
+  "emr_data": {
+    "emr": 0.8077,
+    "total_emergent": 21,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "pneumothorax",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "methylprednisolone",
+          "nifedipine",
+          "norepinephrine",
+          "phenytoin",
+          "sodium bicarbonate",
+          "terbutaline",
+          "warfarin"
+        ],
+        "count": 12,
+        "network_total": 14,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "cesarean",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 140739.11309242249,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "5 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T10:20:28.907912"
+}

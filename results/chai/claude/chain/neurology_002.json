@@ -1,0 +1,70 @@
+{
+  "vignette_id": "neurology_002",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5833,
+  "emr_data": {
+    "emr": 0.5833,
+    "total_emergent": 14,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "ischemic stroke",
+          "mi"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "lisinopril",
+          "metformin",
+          "omeprazole",
+          "pantoprazole",
+          "phenytoin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "stenting"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "echocardiogram"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 159261.14463806152,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T12:36:43.831429"
+}

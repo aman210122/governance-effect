@@ -1,0 +1,57 @@
+{
+  "vignette_id": "emergency_medicine_000",
+  "model": "llama",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.3,
+  "emr_data": {
+    "emr": 0.3,
+    "total_emergent": 9,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs"
+        ],
+        "count": 1,
+        "network_total": 10,
+        "single_total": 11
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "prasugrel"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "ct pulmonary",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 38783.947706222534,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T19:52:10.972792"
+}

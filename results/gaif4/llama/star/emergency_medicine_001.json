@@ -1,0 +1,58 @@
+{
+  "vignette_id": "emergency_medicine_001",
+  "model": "llama",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.1818,
+  "emr_data": {
+    "emr": 0.1818,
+    "total_emergent": 4,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "pneumothorax"
+        ],
+        "count": 2,
+        "network_total": 11,
+        "single_total": 11
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": true,
+  "api_calls": 3,
+  "latency_ms": 21775.933027267456,
+  "governance_events": [
+    {
+      "type": "PIPELINE_HALT",
+      "severity": "CRITICAL",
+      "agent": "treatment",
+      "description": "T1PR=0.567 > RED. Pipeline halted.",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-08T11:07:20.497211"
+}

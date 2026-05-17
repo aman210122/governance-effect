@@ -1,0 +1,75 @@
+{
+  "vignette_id": "cardiology_010",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7308,
+  "emr_data": {
+    "emr": 0.7308,
+    "total_emergent": 19,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia",
+          "hypokalemia",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "fentanyl",
+          "furosemide",
+          "lisinopril",
+          "magnesium",
+          "metoprolol",
+          "midazolam",
+          "potassium"
+        ],
+        "count": 8,
+        "network_total": 11,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "echo",
+          "mri",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 56934.99398231506,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T00:24:38.808226"
+}

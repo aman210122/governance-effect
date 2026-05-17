@@ -1,0 +1,97 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9318,
+  "emr_data": {
+    "emr": 0.9318,
+    "total_emergent": 41,
+    "total_network": 44,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "cardiac tamponade",
+          "dvt",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stemi",
+          "tension pneumothorax"
+        ],
+        "count": 13,
+        "network_total": 13,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "aspirin",
+          "clopidogrel",
+          "heparin",
+          "magnesium",
+          "morphine",
+          "norepinephrine",
+          "potassium",
+          "ticagrelor"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "defibrillation",
+          "embolectomy",
+          "pci",
+          "pericardiocentesis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct pulmonary",
+          "echo",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 92577.62312889099,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T07:45:22.584554"
+}

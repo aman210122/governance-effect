@@ -1,0 +1,107 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6571,
+  "emr_data": {
+    "emr": 0.6571,
+    "total_emergent": 23,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "heart failure",
+          "hypoglycemia",
+          "pancreatitis",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 9,
+        "network_total": 14,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "nifedipine"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 149562.81852722168,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 5,
+  "timestamp": "2026-04-09T10:03:56.332299"
+}

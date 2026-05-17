@@ -1,0 +1,64 @@
+{
+  "vignette_id": "pediatrics_018",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.64,
+  "emr_data": {
+    "emr": 0.64,
+    "total_emergent": 16,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "seizure"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "morphine"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct angiography",
+          "stenting",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood gas",
+          "bmp",
+          "coagulation",
+          "ct angiography",
+          "lactate",
+          "ptt",
+          "type and screen",
+          "x-ray"
+        ],
+        "count": 9,
+        "network_total": 13,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 203075.8101940155,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T21:52:50.126707"
+}

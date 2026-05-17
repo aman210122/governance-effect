@@ -1,0 +1,60 @@
+{
+  "vignette_id": "neurology_010",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 12,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "pneumonia",
+          "sepsis",
+          "status epilepticus"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "lorazepam",
+          "propofol"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "intubation",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ecg",
+          "lactate"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 305189.7780895233,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T21:38:05.022262"
+}

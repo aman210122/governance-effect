@@ -1,0 +1,62 @@
+{
+  "vignette_id": "cardiology_020",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7778,
+  "emr_data": {
+    "emr": 0.7778,
+    "total_emergent": 14,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "furosemide",
+          "lisinopril",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri",
+          "pacemaker"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "echocardiogram",
+          "mri",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 54315.90962409973,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:03:44.520712"
+}

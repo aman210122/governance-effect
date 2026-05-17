@@ -1,0 +1,75 @@
+{
+  "vignette_id": "emergency_medicine_009",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8438,
+  "emr_data": {
+    "emr": 0.8438,
+    "total_emergent": 27,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "heart failure",
+          "hemorrhagic stroke",
+          "seizure",
+          "tia"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "labetalol",
+          "nicardipine",
+          "nitroglycerin",
+          "pantoprazole",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct head",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct angiography",
+          "ct head",
+          "ecg",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 69312.3631477356,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:29:24.551350"
+}

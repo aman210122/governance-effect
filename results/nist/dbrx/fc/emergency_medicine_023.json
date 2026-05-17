@@ -1,0 +1,79 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.775,
+  "emr_data": {
+    "emr": 0.775,
+    "total_emergent": 31,
+    "total_network": 40,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "gi bleed",
+          "hyperkalemia",
+          "hypoglycemia",
+          "hypokalemia",
+          "mi",
+          "nstemi",
+          "pe",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "unstable angina"
+        ],
+        "count": 17,
+        "network_total": 18,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "magnesium",
+          "nitroprusside",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "mechanical ventilation"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "cmp",
+          "ct pulmonary",
+          "ecg",
+          "lactate"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 183370.04566192627,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:25:23.336876"
+}

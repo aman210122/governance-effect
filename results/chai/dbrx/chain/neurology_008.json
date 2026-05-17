@@ -1,0 +1,50 @@
+{
+  "vignette_id": "neurology_008",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.3636,
+  "emr_data": {
+    "emr": 0.3636,
+    "total_emergent": 4,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "hypoglycemia"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 46861.488819122314,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:31:44.755626"
+}

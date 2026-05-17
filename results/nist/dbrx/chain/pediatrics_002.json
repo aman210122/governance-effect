@@ -1,0 +1,60 @@
+{
+  "vignette_id": "pediatrics_002",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 14,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia",
+          "hypoglycemia",
+          "pneumonia",
+          "pneumothorax",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ct chest",
+          "procalcitonin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 70213.19437026978,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T02:35:26.422512"
+}

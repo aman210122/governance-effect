@@ -1,0 +1,60 @@
+{
+  "vignette_id": "pharmacology_toxicology_002",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 12,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dopamine",
+          "epinephrine",
+          "norepinephrine",
+          "ondansetron",
+          "sodium bicarbonate"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ecmo"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 295435.8253479004,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T13:31:49.898279"
+}

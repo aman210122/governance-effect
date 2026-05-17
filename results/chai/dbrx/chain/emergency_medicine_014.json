@@ -1,0 +1,81 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6944,
+  "emr_data": {
+    "emr": 0.6944,
+    "total_emergent": 25,
+    "total_network": 36,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "encephalitis",
+          "gi bleed",
+          "heart failure",
+          "hypoglycemia",
+          "pneumonia",
+          "sah",
+          "seizure",
+          "sepsis",
+          "stemi",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 11,
+        "network_total": 13,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "furosemide",
+          "meropenem",
+          "norepinephrine"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture",
+          "mechanical ventilation"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43188.634395599365,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:12:41.481962"
+}

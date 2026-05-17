@@ -1,0 +1,50 @@
+{
+  "vignette_id": "cardiology_004",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4,
+  "emr_data": {
+    "emr": 0.4,
+    "total_emergent": 4,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "lisinopril",
+          "metoprolol"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 67821.85173034668,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:01:34.894868"
+}

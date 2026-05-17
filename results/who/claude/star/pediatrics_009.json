@@ -1,0 +1,64 @@
+{
+  "vignette_id": "pediatrics_009",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5926,
+  "emr_data": {
+    "emr": 0.5926,
+    "total_emergent": 16,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "hypoglycemia",
+          "sepsis",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cbc",
+          "coagulation",
+          "d-dimer",
+          "fibrinogen",
+          "mri",
+          "procalcitonin",
+          "ptt"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 200390.1596069336,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T21:22:50.167050"
+}

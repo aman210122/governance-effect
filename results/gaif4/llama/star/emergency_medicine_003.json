@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_003",
+  "model": "llama",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.1739,
+  "emr_data": {
+    "emr": 0.1739,
+    "total_emergent": 4,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 10,
+        "single_total": 10
+      },
+      "medications": {
+        "emergent": [
+          "labetalol"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary",
+          "d-dimer",
+          "urinalysis"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 31615.719318389893,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T11:07:52.138749"
+}

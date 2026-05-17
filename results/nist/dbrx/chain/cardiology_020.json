@@ -1,0 +1,58 @@
+{
+  "vignette_id": "cardiology_020",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7692,
+  "emr_data": {
+    "emr": 0.7692,
+    "total_emergent": 10,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypokalemia",
+          "pulmonary embolism"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "potassium"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "pacemaker"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "troponin"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 64974.998235702515,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T00:31:04.170063"
+}

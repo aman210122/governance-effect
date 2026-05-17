@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pediatrics_021",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 4,
+    "total_network": 6,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 176720.64208984375,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: anaphylaxis (EMR=0.667>0.35)",
+      "assertion": "anaphylaxis"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Emergent: epinephrine (EMR=0.667>0.35)",
+      "assertion": "epinephrine"
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-11T17:37:16.589886"
+}

@@ -1,0 +1,58 @@
+{
+  "vignette_id": "pediatrics_009",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5263,
+  "emr_data": {
+    "emr": 0.5263,
+    "total_emergent": 10,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "encephalitis",
+          "sepsis",
+          "subdural"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "lactate",
+          "mri",
+          "procalcitonin"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 144868.34025382996,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T22:01:26.020615"
+}

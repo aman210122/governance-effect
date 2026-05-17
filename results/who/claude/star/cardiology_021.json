@@ -1,0 +1,58 @@
+{
+  "vignette_id": "cardiology_021",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 10,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hemorrhagic stroke",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "enoxaparin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "iabp"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 203353.01756858826,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:16:52.985964"
+}

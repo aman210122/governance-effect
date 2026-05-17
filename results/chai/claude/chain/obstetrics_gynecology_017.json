@@ -1,0 +1,76 @@
+{
+  "vignette_id": "obstetrics_gynecology_017",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 20,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "ards",
+          "epidural",
+          "heart failure",
+          "hellp",
+          "ischemic stroke",
+          "placental abruption",
+          "preeclampsia",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 9,
+        "network_total": 13,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "levetiracetam",
+          "lisinopril",
+          "oxytocin",
+          "phenytoin",
+          "tranexamic acid"
+        ],
+        "count": 6,
+        "network_total": 13,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "cesarean",
+          "intubation"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "fibrinogen"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 150268.550157547,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T21:06:25.685056"
+}

@@ -1,0 +1,69 @@
+{
+  "vignette_id": "pharmacology_toxicology_022",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "pe",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "aspirin",
+          "clopidogrel",
+          "phenytoin",
+          "piperacillin",
+          "vancomycin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "central line",
+          "dialysis",
+          "thrombolysis"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct pulmonary",
+          "d-dimer",
+          "fibrinogen",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 299566.3948059082,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T15:07:28.970351"
+}

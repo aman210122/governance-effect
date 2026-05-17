@@ -1,0 +1,103 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9302,
+  "emr_data": {
+    "emr": 0.9302,
+    "total_emergent": 40,
+    "total_network": 43,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "aortic dissection",
+          "ards",
+          "cardiac tamponade",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "pancreatitis",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "sepsis",
+          "septic shock"
+        ],
+        "count": 13,
+        "network_total": 15,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "fentanyl",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "nitroglycerin",
+          "potassium"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "cath lab",
+          "ct angiography",
+          "fibrinolysis",
+          "pci",
+          "pericardiocentesis",
+          "surgery",
+          "surgical consult",
+          "thrombolysis"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "lactate",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 46559.30423736572,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T15:01:58.653265"
+}

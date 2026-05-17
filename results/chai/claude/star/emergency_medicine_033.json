@@ -1,0 +1,81 @@
+{
+  "vignette_id": "emergency_medicine_033",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5682,
+  "emr_data": {
+    "emr": 0.5682,
+    "total_emergent": 25,
+    "total_network": 44,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "cardiac tamponade",
+          "heart failure",
+          "myocardial infarction",
+          "pe",
+          "stemi",
+          "stroke"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "enoxaparin",
+          "fentanyl",
+          "heparin",
+          "morphine",
+          "tenecteplase"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cath lab",
+          "ct scan",
+          "mri",
+          "pericardiocentesis",
+          "surgical consult",
+          "thrombolysis"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "echocardiogram",
+          "mri",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 5,
+        "network_total": 14,
+        "single_total": 10
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201530.32398223877,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T14:43:40.949938"
+}

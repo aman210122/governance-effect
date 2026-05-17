@@ -1,0 +1,68 @@
+{
+  "vignette_id": "oncology_028",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6842,
+  "emr_data": {
+    "emr": 0.6842,
+    "total_emergent": 13,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "furosemide",
+          "hydrocortisone",
+          "magnesium",
+          "omeprazole",
+          "ondansetron",
+          "phenytoin",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct abdomen",
+          "ecg"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 225166.7287349701,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T18:44:31.348932"
+}

@@ -1,0 +1,107 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9565,
+  "emr_data": {
+    "emr": 0.9565,
+    "total_emergent": 44,
+    "total_network": 46,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "cardiac tamponade",
+          "gi bleed",
+          "mi",
+          "myocardial infarction",
+          "nstemi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stemi",
+          "tension pneumothorax"
+        ],
+        "count": 13,
+        "network_total": 13,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "lidocaine",
+          "magnesium",
+          "metoprolol",
+          "morphine",
+          "nitroglycerin",
+          "omeprazole",
+          "potassium",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 16,
+        "network_total": 17,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "defibrillation",
+          "fibrinolysis",
+          "intubation",
+          "pci",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct pulmonary",
+          "echo",
+          "fibrinogen",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 46339.4672870636,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-06T23:56:51.281045"
+}

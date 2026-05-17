@@ -1,0 +1,88 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8621,
+  "emr_data": {
+    "emr": 0.8621,
+    "total_emergent": 25,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "hyperkalemia",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "heparin",
+          "lisinopril",
+          "metoprolol",
+          "potassium",
+          "prednisone",
+          "ticagrelor",
+          "vancomycin",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "pericardiocentesis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echocardiogram",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 214511.76762580872,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-10T14:22:22.789838"
+}

@@ -1,0 +1,58 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4583,
+  "emr_data": {
+    "emr": 0.4583,
+    "total_emergent": 11,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "calcium",
+          "midazolam",
+          "nitroprusside",
+          "ondansetron",
+          "phenytoin",
+          "propofol"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation",
+          "urine drug"
+        ],
+        "count": 3,
+        "network_total": 10,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204439.29934501648,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T05:10:39.706362"
+}

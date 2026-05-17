@@ -1,0 +1,53 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "llama",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.3333,
+  "emr_data": {
+    "emr": 0.3333,
+    "total_emergent": 6,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "lorazepam"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "pt/inr"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 26580.652475357056,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T11:10:28.974073"
+}

@@ -1,0 +1,61 @@
+{
+  "vignette_id": "pharmacology_toxicology_019",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8667,
+  "emr_data": {
+    "emr": 0.8667,
+    "total_emergent": 13,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "hyperkalemia"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "lidocaine",
+          "magnesium",
+          "magnesium sulfate",
+          "ondansetron",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "defibrillation"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 75243.08133125305,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T20:18:42.250597"
+}

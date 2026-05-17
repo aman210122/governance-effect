@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_016",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "pneumothorax",
+          "seizure",
+          "subdural",
+          "tension pneumothorax"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct abdomen",
+          "ct head",
+          "fibrinogen",
+          "mri",
+          "type and screen"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 133494.21548843384,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:56:05.189728"
+}

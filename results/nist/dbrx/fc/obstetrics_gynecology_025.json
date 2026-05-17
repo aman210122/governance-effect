@@ -1,0 +1,68 @@
+{
+  "vignette_id": "obstetrics_gynecology_025",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9524,
+  "emr_data": {
+    "emr": 0.9524,
+    "total_emergent": 20,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "heart failure",
+          "hyperkalemia",
+          "hypokalemia",
+          "seizure",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dexamethasone",
+          "magnesium",
+          "magnesium sulfate",
+          "metformin",
+          "nifedipine",
+          "phenytoin",
+          "potassium",
+          "terbutaline"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "lactate",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 88689.41617012024,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:12:26.927142"
+}

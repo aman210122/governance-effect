@@ -1,0 +1,79 @@
+{
+  "vignette_id": "neurology_024",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7419,
+  "emr_data": {
+    "emr": 0.7419,
+    "total_emergent": 23,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "dexamethasone",
+          "furosemide",
+          "phenytoin",
+          "vancomycin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "mri",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct head",
+          "lactate",
+          "mri",
+          "procalcitonin",
+          "pt/inr"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 42022.844314575195,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T16:49:51.637228"
+}

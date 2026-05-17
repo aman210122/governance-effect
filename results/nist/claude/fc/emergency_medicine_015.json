@@ -1,0 +1,67 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5758,
+  "emr_data": {
+    "emr": 0.5758,
+    "total_emergent": 19,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "compartment syndrome",
+          "epidural",
+          "hyperkalemia",
+          "sah",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "magnesium",
+          "methylprednisolone",
+          "norepinephrine"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "fibrinolysis",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "ct angiography",
+          "ct chest",
+          "mri",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 290211.8434906006,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T15:33:46.073615"
+}

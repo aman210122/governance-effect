@@ -1,0 +1,82 @@
+{
+  "vignette_id": "neurology_005",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.65,
+  "emr_data": {
+    "emr": 0.65,
+    "total_emergent": 26,
+    "total_network": 40,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "hypoglycemia",
+          "mi",
+          "seizure",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "heparin",
+          "insulin",
+          "levetiracetam",
+          "metformin",
+          "omeprazole",
+          "phenytoin",
+          "rivaroxaban",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 18,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [
+          "angioplasty",
+          "dialysis",
+          "mri",
+          "stenting",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ecg",
+          "echocardiogram",
+          "mri",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 205399.5532989502,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "3 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T18:02:29.452193"
+}

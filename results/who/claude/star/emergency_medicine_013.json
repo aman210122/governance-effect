@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_013",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7,
+  "emr_data": {
+    "emr": 0.7,
+    "total_emergent": 21,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "dvt",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "surgical consult"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct abdomen",
+          "ct pulmonary",
+          "d-dimer",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 12,
+        "network_total": 14,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 178832.29994773865,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:40:52.189782"
+}

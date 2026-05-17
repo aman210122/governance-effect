@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4839,
+  "emr_data": {
+    "emr": 0.4839,
+    "total_emergent": 15,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "myocardial infarction",
+          "pneumonia"
+        ],
+        "count": 6,
+        "network_total": 13,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "sodium bicarbonate"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cmp",
+          "ct head",
+          "lactate",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 207868.19529533386,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:35:47.021715"
+}

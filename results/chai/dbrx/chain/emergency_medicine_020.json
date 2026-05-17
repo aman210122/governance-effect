@@ -1,0 +1,88 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9143,
+  "emr_data": {
+    "emr": 0.9143,
+    "total_emergent": 32,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "cardiac tamponade",
+          "hypokalemia",
+          "myocardial infarction",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stemi",
+          "tension pneumothorax"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "insulin",
+          "sodium bicarbonate",
+          "ticagrelor"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy",
+          "chest tube",
+          "pericardiocentesis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "coagulation",
+          "ct pulmonary",
+          "echo",
+          "lactate",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 58399.131774902344,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:19:23.718869"
+}

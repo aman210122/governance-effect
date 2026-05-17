@@ -1,0 +1,75 @@
+{
+  "vignette_id": "cardiology_018",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.95,
+  "emr_data": {
+    "emr": 0.95,
+    "total_emergent": 19,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "myocardial infarction"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dobutamine",
+          "heparin",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "operating room",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 57748.67749214172,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T08:30:19.087991"
+}

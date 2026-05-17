@@ -1,0 +1,53 @@
+{
+  "vignette_id": "neurology_012",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2632,
+  "emr_data": {
+    "emr": 0.2632,
+    "total_emergent": 5,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "meningitis"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "warfarin"
+        ],
+        "count": 1,
+        "network_total": 7,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 62143.285512924194,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:45:16.036602"
+}

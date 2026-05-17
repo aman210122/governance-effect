@@ -1,0 +1,54 @@
+{
+  "vignette_id": "neurology_012",
+  "model": "llama",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.2917,
+  "emr_data": {
+    "emr": 0.2917,
+    "total_emergent": 7,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "meningitis"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 7,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "lumbar puncture"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ecg"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 35287.967681884766,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T11:57:44.386393"
+}

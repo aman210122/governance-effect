@@ -1,0 +1,58 @@
+{
+  "vignette_id": "neurology_005",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 10,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "hemorrhagic stroke",
+          "seizure",
+          "status epilepticus"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "levetiracetam"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 145947.80611991882,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T18:29:56.106933"
+}

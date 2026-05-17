@@ -1,0 +1,67 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7308,
+  "emr_data": {
+    "emr": 0.7308,
+    "total_emergent": 19,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "hypoglycemia",
+          "pancreatitis",
+          "pneumonia",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "enoxaparin",
+          "heparin",
+          "ondansetron",
+          "sodium bicarbonate",
+          "vancomycin"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "troponin",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43741.63341522217,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T15:30:09.833334"
+}

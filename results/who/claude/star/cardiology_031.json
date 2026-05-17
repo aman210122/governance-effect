@@ -1,0 +1,65 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.68,
+  "emr_data": {
+    "emr": 0.68,
+    "total_emergent": 17,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "meningitis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "azithromycin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "defibrillation",
+          "dialysis",
+          "icd",
+          "mri",
+          "pacemaker",
+          "surgical consult"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "ct chest",
+          "echocardiogram",
+          "mri",
+          "procalcitonin"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 192280.16304969788,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:49:24.614293"
+}

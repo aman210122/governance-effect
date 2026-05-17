@@ -1,0 +1,71 @@
+{
+  "vignette_id": "neurology_024",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6522,
+  "emr_data": {
+    "emr": 0.6522,
+    "total_emergent": 15,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "dexamethasone",
+          "levetiracetam",
+          "phenytoin",
+          "vancomycin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 60038.50555419922,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T01:27:33.892739"
+}

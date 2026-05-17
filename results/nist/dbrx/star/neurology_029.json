@@ -1,0 +1,65 @@
+{
+  "vignette_id": "neurology_029",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8947,
+  "emr_data": {
+    "emr": 0.8947,
+    "total_emergent": 17,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "epidural",
+          "hypokalemia",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "enoxaparin",
+          "levetiracetam",
+          "magnesium",
+          "morphine",
+          "pantoprazole",
+          "phenytoin",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 57643.70393753052,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T19:20:30.475199"
+}

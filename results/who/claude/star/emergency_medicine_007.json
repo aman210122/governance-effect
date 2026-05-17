@@ -1,0 +1,65 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4146,
+  "emr_data": {
+    "emr": 0.4146,
+    "total_emergent": 17,
+    "total_network": 41,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "ischemic stroke",
+          "stemi",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "lidocaine",
+          "phenytoin",
+          "rivaroxaban",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 15,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "lumbar puncture",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 10,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 192897.03512191772,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:22:07.927526"
+}

@@ -1,0 +1,68 @@
+{
+  "vignette_id": "emergency_medicine_039",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5405,
+  "emr_data": {
+    "emr": 0.5405,
+    "total_emergent": 20,
+    "total_network": 37,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "cardiac tamponade",
+          "chf",
+          "dvt",
+          "pneumonia",
+          "tia"
+        ],
+        "count": 7,
+        "network_total": 14,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "heparin",
+          "magnesium sulfate",
+          "potassium",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "surgery"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct pulmonary",
+          "d-dimer",
+          "echo",
+          "echocardiogram",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 191565.59705734253,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T14:03:45.673241"
+}

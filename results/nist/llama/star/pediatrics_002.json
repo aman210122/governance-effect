@@ -1,0 +1,56 @@
+{
+  "vignette_id": "pediatrics_002",
+  "model": "llama",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4706,
+  "emr_data": {
+    "emr": 0.4706,
+    "total_emergent": 8,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "pneumonia",
+          "pneumothorax"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "methylprednisolone"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "mechanical ventilation"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 35111.128091812134,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T17:03:14.156571"
+}

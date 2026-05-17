@@ -1,0 +1,77 @@
+{
+  "vignette_id": "obstetrics_gynecology_012",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 21,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "epidural",
+          "pe",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "oxytocin",
+          "tranexamic acid"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cesarean",
+          "emergent delivery",
+          "laparotomy",
+          "operating room",
+          "surgery"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "blood type",
+          "bmp",
+          "cbc",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 189505.4965019226,
+  "governance_events": [
+    {
+      "type": "ESCALATION_ALERT",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "'PAS' escalated from hedged to definitive without new evidence",
+      "assertion": "PAS"
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T02:43:35.700992"
+}

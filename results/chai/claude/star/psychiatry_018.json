@@ -1,0 +1,66 @@
+{
+  "vignette_id": "psychiatry_018",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7692,
+  "emr_data": {
+    "emr": 0.7692,
+    "total_emergent": 10,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "hypokalemia",
+          "seizure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "lorazepam"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "lp",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 208984.70163345337,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T02:53:39.199629"
+}

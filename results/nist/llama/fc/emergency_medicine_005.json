@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2222,
+  "emr_data": {
+    "emr": 0.2222,
+    "total_emergent": 4,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "diabetic ketoacidosis",
+          "dka",
+          "encephalitis"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "blood gas"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 60493.56818199158,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:25:03.056028"
+}

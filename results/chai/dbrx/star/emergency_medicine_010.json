@@ -1,0 +1,77 @@
+{
+  "vignette_id": "emergency_medicine_010",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8462,
+  "emr_data": {
+    "emr": 0.8462,
+    "total_emergent": 22,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "methylprednisolone",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "bnp",
+          "cbc",
+          "ct chest",
+          "ct pulmonary",
+          "ecg",
+          "procalcitonin"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 82007.70354270935,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T07:29:28.106705"
+}

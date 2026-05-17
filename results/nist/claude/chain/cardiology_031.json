@@ -1,0 +1,74 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7647,
+  "emr_data": {
+    "emr": 0.7647,
+    "total_emergent": 26,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "dvt",
+          "pe",
+          "stemi",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "fentanyl",
+          "furosemide",
+          "ketamine",
+          "lidocaine",
+          "lisinopril",
+          "metoprolol",
+          "midazolam",
+          "nitroglycerin",
+          "propofol",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "blood type",
+          "cmp",
+          "ct chest",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 9,
+        "network_total": 13,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 139536.06343269348,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T18:02:15.426172"
+}

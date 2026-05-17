@@ -1,0 +1,71 @@
+{
+  "vignette_id": "cardiology_025",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5556,
+  "emr_data": {
+    "emr": 0.5556,
+    "total_emergent": 15,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "gi bleed",
+          "mi"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "metformin",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "ct angiography",
+          "ecg",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 159931.77318572998,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T11:46:40.610138"
+}

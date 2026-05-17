@@ -1,0 +1,56 @@
+{
+  "vignette_id": "pharmacology_toxicology_023",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4091,
+  "emr_data": {
+    "emr": 0.4091,
+    "total_emergent": 9,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "pantoprazole",
+          "potassium"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ct chest",
+          "echo",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 11,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 221886.83032989502,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T06:40:25.641266"
+}

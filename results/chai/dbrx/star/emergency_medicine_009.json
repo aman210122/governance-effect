@@ -1,0 +1,70 @@
+{
+  "vignette_id": "emergency_medicine_009",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8148,
+  "emr_data": {
+    "emr": 0.8148,
+    "total_emergent": 22,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "asthma exacerbation",
+          "heart failure",
+          "tia"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "clopidogrel",
+          "heparin",
+          "labetalol",
+          "nicardipine",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 79547.81818389893,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T07:27:53.699588"
+}

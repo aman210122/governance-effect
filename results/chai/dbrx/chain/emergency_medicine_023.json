@@ -1,0 +1,99 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 36,
+    "total_network": 45,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "copd exacerbation",
+          "gi bleed",
+          "mi",
+          "nstemi",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "stemi",
+          "unstable angina"
+        ],
+        "count": 13,
+        "network_total": 14,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "enoxaparin",
+          "morphine",
+          "potassium"
+        ],
+        "count": 8,
+        "network_total": 12,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "pericardiocentesis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "ct angiography",
+          "ct pulmonary",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "urinalysis"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 78874.9589920044,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T15:23:10.385096"
+}

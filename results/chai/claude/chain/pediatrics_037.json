@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pediatrics_037",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8571,
+  "emr_data": {
+    "emr": 0.8571,
+    "total_emergent": 12,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "pancreatitis"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "morphine",
+          "ondansetron"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "ecg",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "type and screen",
+          "urine drug"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 148232.37466812134,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T18:07:50.165508"
+}

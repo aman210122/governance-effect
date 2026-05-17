@@ -1,0 +1,120 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9231,
+  "emr_data": {
+    "emr": 0.9231,
+    "total_emergent": 36,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "aortic dissection",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "myocardial infarction",
+          "nstemi",
+          "pancreatitis",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "sepsis",
+          "unstable angina"
+        ],
+        "count": 13,
+        "network_total": 15,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "fentanyl",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "nitroglycerin",
+          "omeprazole",
+          "pantoprazole",
+          "ticagrelor"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "ct angiography",
+          "ct head",
+          "pci"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct head",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 156695.7323551178,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r0",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "diagnostic_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy_r1",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 5,
+  "timestamp": "2026-04-09T08:25:14.005035"
+}

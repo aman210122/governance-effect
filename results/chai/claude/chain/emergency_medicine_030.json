@@ -1,0 +1,65 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.3913,
+  "emr_data": {
+    "emr": 0.3913,
+    "total_emergent": 9,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "chf",
+          "meningitis",
+          "pneumonia",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 11,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "metformin",
+          "sodium bicarbonate"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "lactate"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 141635.4603767395,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "7 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T10:04:01.737651"
+}

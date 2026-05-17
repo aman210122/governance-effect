@@ -1,0 +1,49 @@
+{
+  "vignette_id": "obstetrics_gynecology_017",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.1765,
+  "emr_data": {
+    "emr": 0.1765,
+    "total_emergent": 3,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hellp"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 155195.27101516724,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T01:44:31.836466"
+}

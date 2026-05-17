@@ -1,0 +1,55 @@
+{
+  "vignette_id": "emergency_medicine_018",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7,
+  "emr_data": {
+    "emr": 0.7,
+    "total_emergent": 7,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "subdural"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "lidocaine"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "x-ray"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 45544.2578792572,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:36:59.744788"
+}

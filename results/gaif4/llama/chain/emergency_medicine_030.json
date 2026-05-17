@@ -1,0 +1,46 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.1,
+  "emr_data": {
+    "emr": 0.1,
+    "total_emergent": 1,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 30223.65689277649,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T08:55:57.775675"
+}

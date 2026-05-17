@@ -1,0 +1,83 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 20,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "meningitis",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "nicardipine"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "lactate",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 59021.07095718384,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-06T23:43:52.311991"
+}

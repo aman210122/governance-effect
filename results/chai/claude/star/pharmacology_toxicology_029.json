@@ -1,0 +1,85 @@
+{
+  "vignette_id": "pharmacology_toxicology_029",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8788,
+  "emr_data": {
+    "emr": 0.8788,
+    "total_emergent": 29,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "encephalitis",
+          "hellp",
+          "hypoglycemia",
+          "placental abruption",
+          "status epilepticus"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "epinephrine",
+          "fentanyl",
+          "insulin",
+          "levetiracetam",
+          "lorazepam",
+          "magnesium",
+          "magnesium sulfate",
+          "midazolam",
+          "norepinephrine",
+          "sodium bicarbonate",
+          "succinylcholine"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "intubation",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "coagulation",
+          "d-dimer",
+          "ecg",
+          "fibrinogen",
+          "mri",
+          "ptt",
+          "urine drug"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201956.65979385376,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T08:53:03.285929"
+}

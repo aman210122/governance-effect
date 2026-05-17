@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4722,
+  "emr_data": {
+    "emr": 0.4722,
+    "total_emergent": 17,
+    "total_network": 36,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "furosemide",
+          "heparin",
+          "insulin",
+          "ketamine",
+          "nifedipine",
+          "sodium bicarbonate",
+          "succinylcholine"
+        ],
+        "count": 9,
+        "network_total": 14,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation",
+          "lumbar puncture",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "troponin"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 131722.1438884735,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T09:00:27.703597"
+}

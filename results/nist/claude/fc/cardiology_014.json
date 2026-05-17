@@ -1,0 +1,60 @@
+{
+  "vignette_id": "cardiology_014",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 12,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "hyperkalemia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "calcium",
+          "ondansetron"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "dialysis"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 299872.80321121216,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:38:23.530532"
+}

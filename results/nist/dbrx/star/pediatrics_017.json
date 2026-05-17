@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pediatrics_017",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8182,
+  "emr_data": {
+    "emr": 0.8182,
+    "total_emergent": 18,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "encephalitis",
+          "hypoglycemia",
+          "pneumonia",
+          "septic shock",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "morphine"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood culture",
+          "blood gas",
+          "cbc",
+          "lactate",
+          "procalcitonin",
+          "pt/inr",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 72887.76421546936,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T20:39:48.500666"
+}

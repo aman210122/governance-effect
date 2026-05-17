@@ -1,0 +1,62 @@
+{
+  "vignette_id": "pharmacology_toxicology_036",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.875,
+  "emr_data": {
+    "emr": 0.875,
+    "total_emergent": 14,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hyperkalemia",
+          "hypokalemia",
+          "seizure",
+          "status epilepticus"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "magnesium",
+          "methylprednisolone",
+          "potassium",
+          "vancomycin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "lactate",
+          "procalcitonin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 147946.88844680786,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T05:06:05.845136"
+}

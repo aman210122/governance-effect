@@ -1,0 +1,48 @@
+{
+  "vignette_id": "obstetrics_gynecology_000",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.15,
+  "emr_data": {
+    "emr": 0.15,
+    "total_emergent": 3,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 137725.20399093628,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T01:01:09.097877"
+}

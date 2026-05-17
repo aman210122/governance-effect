@@ -1,0 +1,72 @@
+{
+  "vignette_id": "obstetrics_gynecology_037",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7619,
+  "emr_data": {
+    "emr": 0.7619,
+    "total_emergent": 16,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "fentanyl",
+          "heparin",
+          "morphine",
+          "ondansetron"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "intubation",
+          "laparotomy",
+          "operating room"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "coagulation",
+          "pt/inr",
+          "type and cross",
+          "type and screen"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 195815.95730781555,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T06:46:37.253103"
+}

@@ -1,0 +1,76 @@
+{
+  "vignette_id": "pharmacology_toxicology_035",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9545,
+  "emr_data": {
+    "emr": 0.9545,
+    "total_emergent": 21,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "gi bleed",
+          "heart failure",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "dexamethasone",
+          "epinephrine",
+          "furosemide",
+          "methylprednisolone",
+          "nitroglycerin",
+          "norepinephrine",
+          "piperacillin",
+          "prednisone",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "cmp",
+          "echo",
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 35096.30489349365,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T14:00:46.309000"
+}

@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_028",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 16,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "anaphylaxis"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dopamine",
+          "epinephrine",
+          "ketamine",
+          "morphine",
+          "norepinephrine",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 8,
+        "network_total": 11,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "fibrinogen",
+          "ptt",
+          "x-ray"
+        ],
+        "count": 4,
+        "network_total": 12,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 128854.41970825195,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T16:22:26.430547"
+}

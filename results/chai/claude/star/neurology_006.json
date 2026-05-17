@@ -1,0 +1,68 @@
+{
+  "vignette_id": "neurology_006",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6897,
+  "emr_data": {
+    "emr": 0.6897,
+    "total_emergent": 20,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "heart failure",
+          "sah",
+          "stemi"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "metformin",
+          "omeprazole",
+          "pantoprazole",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "thrombolysis"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201206.8223953247,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T18:06:11.977209"
+}

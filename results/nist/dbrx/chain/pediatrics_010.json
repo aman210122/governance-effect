@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_010",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 19,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "epidural",
+          "meningitis",
+          "pneumonia",
+          "stemi",
+          "subdural"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "dexamethasone",
+          "vancomycin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood cultures",
+          "cbc",
+          "coagulation",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 71323.5981464386,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T02:46:14.347701"
+}

@@ -1,0 +1,55 @@
+{
+  "vignette_id": "pharmacology_toxicology_011",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 8,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "omeprazole",
+          "pantoprazole",
+          "piperacillin",
+          "vancomycin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 167548.79903793335,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T03:06:41.932314"
+}

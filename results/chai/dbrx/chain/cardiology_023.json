@@ -1,0 +1,71 @@
+{
+  "vignette_id": "cardiology_023",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7188,
+  "emr_data": {
+    "emr": 0.7188,
+    "total_emergent": 23,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "ischemic stroke",
+          "mi",
+          "pe",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "morphine",
+          "nitroglycerin"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "cath lab",
+          "ct angiography",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 53314.02802467346,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:07:04.569183"
+}

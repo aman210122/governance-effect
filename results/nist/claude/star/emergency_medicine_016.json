@@ -1,0 +1,78 @@
+{
+  "vignette_id": "emergency_medicine_016",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8824,
+  "emr_data": {
+    "emr": 0.8824,
+    "total_emergent": 30,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "epidural",
+          "hyperkalemia",
+          "pneumothorax",
+          "stemi",
+          "subdural",
+          "tension pneumothorax"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "fentanyl",
+          "ketamine",
+          "morphine",
+          "propofol",
+          "rocuronium",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct head",
+          "fibrinolysis",
+          "intubation",
+          "laparotomy"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct abdomen",
+          "ct head",
+          "fibrinogen",
+          "pt/inr",
+          "ptt",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 189619.92263793945,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T12:34:31.909406"
+}

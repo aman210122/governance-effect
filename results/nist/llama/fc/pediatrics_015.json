@@ -1,0 +1,50 @@
+{
+  "vignette_id": "pediatrics_015",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 4,
+    "total_network": 7,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pneumothorax"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "blood gas",
+          "echocardiogram"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 58108.57129096985,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T18:02:19.805773"
+}

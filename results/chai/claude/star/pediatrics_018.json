@@ -1,0 +1,75 @@
+{
+  "vignette_id": "pediatrics_018",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7037,
+  "emr_data": {
+    "emr": 0.7037,
+    "total_emergent": 19,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "dopamine",
+          "heparin",
+          "sodium bicarbonate"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood gas",
+          "bmp",
+          "coagulation",
+          "ct angiography",
+          "echocardiogram",
+          "fibrinogen",
+          "lactate",
+          "ptt",
+          "type and screen",
+          "x-ray"
+        ],
+        "count": 11,
+        "network_total": 15,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 223639.47820663452,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T23:57:50.680420"
+}

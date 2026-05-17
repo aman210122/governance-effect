@@ -1,0 +1,88 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6207,
+  "emr_data": {
+    "emr": 0.6207,
+    "total_emergent": 18,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "cholecystitis",
+          "heart failure",
+          "hypoglycemia",
+          "pancreatitis",
+          "sepsis"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dexamethasone",
+          "nifedipine",
+          "succinylcholine"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct abdomen",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "urinalysis"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 183630.76210021973,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-10T11:51:35.666860"
+}

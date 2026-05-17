@@ -1,0 +1,88 @@
+{
+  "vignette_id": "emergency_medicine_014",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7273,
+  "emr_data": {
+    "emr": 0.7273,
+    "total_emergent": 32,
+    "total_network": 44,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "encephalitis",
+          "hyperkalemia",
+          "hypoglycemia",
+          "pneumonia",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "fentanyl",
+          "heparin",
+          "insulin",
+          "ketamine",
+          "meropenem",
+          "midazolam",
+          "norepinephrine",
+          "propofol",
+          "rocuronium",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 13,
+        "network_total": 16,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct head",
+          "lumbar puncture",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "ct head",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 226749.15719032288,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T10:40:26.837122"
+}

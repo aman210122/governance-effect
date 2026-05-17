@@ -1,0 +1,77 @@
+{
+  "vignette_id": "neurology_005",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6364,
+  "emr_data": {
+    "emr": 0.6364,
+    "total_emergent": 21,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "ards",
+          "heart failure",
+          "mi",
+          "nstemi",
+          "seizure",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "calcium",
+          "hydralazine",
+          "insulin",
+          "metformin",
+          "phenytoin",
+          "rivaroxaban"
+        ],
+        "count": 7,
+        "network_total": 14,
+        "single_total": 8
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct head",
+          "ecg",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 146813.98487091064,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T12:45:21.414847"
+}

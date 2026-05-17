@@ -1,0 +1,59 @@
+{
+  "vignette_id": "neurology_027",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4783,
+  "emr_data": {
+    "emr": 0.4783,
+    "total_emergent": 11,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "status epilepticus",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam",
+          "morphine",
+          "phenytoin"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "ecg"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204170.39561271667,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T19:26:36.726255"
+}

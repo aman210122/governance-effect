@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "llama",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.1905,
+  "emr_data": {
+    "emr": 0.1905,
+    "total_emergent": 4,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 31337.62526512146,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T19:54:28.621538"
+}

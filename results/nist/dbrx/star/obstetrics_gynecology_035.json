@@ -1,0 +1,66 @@
+{
+  "vignette_id": "obstetrics_gynecology_035",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 18,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pe",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "dopamine",
+          "enoxaparin",
+          "furosemide",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine",
+          "ondansetron"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "surgery",
+          "thoracentesis"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 56392.12155342102,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T22:10:09.220035"
+}

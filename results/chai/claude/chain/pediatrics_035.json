@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_035",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.76,
+  "emr_data": {
+    "emr": 0.76,
+    "total_emergent": 19,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "azithromycin",
+          "calcium",
+          "dobutamine",
+          "dopamine",
+          "epinephrine",
+          "magnesium",
+          "nifedipine",
+          "nitroglycerin",
+          "ondansetron"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "echocardiogram",
+          "lactate",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 148579.2899131775,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T18:02:11.305023"
+}

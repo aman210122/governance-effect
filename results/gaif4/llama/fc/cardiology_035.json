@@ -1,0 +1,78 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.3,
+  "emr_data": {
+    "emr": 0.3,
+    "total_emergent": 3,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "lisinopril",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 71647.33219146729,
+  "governance_events": [
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "T1PR=0.400 > YELLOW.",
+      "assertion": null
+    },
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "T1PR=0.383 > YELLOW.",
+      "assertion": null
+    },
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "T1PR=0.400 > YELLOW.",
+      "assertion": null
+    },
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "T1PR=0.400 > YELLOW.",
+      "assertion": null
+    }
+  ],
+  "n_events": 4,
+  "timestamp": "2026-04-09T21:22:38.601760"
+}

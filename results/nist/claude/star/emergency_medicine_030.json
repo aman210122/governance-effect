@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4688,
+  "emr_data": {
+    "emr": 0.4688,
+    "total_emergent": 15,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "hypoglycemia",
+          "pneumonia"
+        ],
+        "count": 4,
+        "network_total": 12,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "metformin",
+          "sodium bicarbonate"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cmp",
+          "lactate",
+          "procalcitonin",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204164.5917892456,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T13:16:41.115255"
+}

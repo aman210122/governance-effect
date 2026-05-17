@@ -1,0 +1,69 @@
+{
+  "vignette_id": "obstetrics_gynecology_021",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.913,
+  "emr_data": {
+    "emr": 0.913,
+    "total_emergent": 21,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "epidural",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "enoxaparin",
+          "fentanyl",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "morphine",
+          "nifedipine",
+          "rocuronium",
+          "terbutaline",
+          "tranexamic acid"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "fibrinolysis",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "type and cross"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 67736.7730140686,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T04:25:50.842837"
+}

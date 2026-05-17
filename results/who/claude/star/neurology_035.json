@@ -1,0 +1,61 @@
+{
+  "vignette_id": "neurology_035",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6842,
+  "emr_data": {
+    "emr": 0.6842,
+    "total_emergent": 13,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "clopidogrel",
+          "dexamethasone",
+          "levetiracetam",
+          "phenytoin"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ct chest",
+          "ct head",
+          "ecg"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 210675.7276058197,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T18:18:13.518550"
+}

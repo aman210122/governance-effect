@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_015",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.75,
+  "emr_data": {
+    "emr": 0.75,
+    "total_emergent": 21,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade",
+          "epidural",
+          "sah",
+          "stemi",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "norepinephrine",
+          "sodium bicarbonate"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct angiography",
+          "fibrinolysis",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "coagulation",
+          "ct angiography",
+          "ct chest",
+          "fibrinogen",
+          "mri"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 135108.60013961792,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:53:51.676335"
+}

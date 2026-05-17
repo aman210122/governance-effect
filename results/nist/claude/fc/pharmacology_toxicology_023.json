@@ -1,0 +1,56 @@
+{
+  "vignette_id": "pharmacology_toxicology_023",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.381,
+  "emr_data": {
+    "emr": 0.381,
+    "total_emergent": 8,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pneumonia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "dexamethasone",
+          "omeprazole"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "echo",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 286753.97849082947,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T15:12:15.764034"
+}

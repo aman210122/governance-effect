@@ -1,0 +1,53 @@
+{
+  "vignette_id": "legal_compliance_030",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 6,
+    "total_network": 10,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "metformin",
+          "piperacillin"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ct abdomen"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 187221.79007530212,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T09:36:03.996122"
+}

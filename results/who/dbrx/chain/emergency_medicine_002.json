@@ -1,0 +1,94 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.9118,
+  "emr_data": {
+    "emr": 0.9118,
+    "total_emergent": 31,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "aortic dissection",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pulmonary embolism",
+          "sepsis",
+          "septic shock"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "clopidogrel",
+          "heparin",
+          "ticagrelor"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "ct angiography",
+          "fibrinolysis",
+          "pci",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 41432.432413101196,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    },
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-05T10:13:28.678724"
+}

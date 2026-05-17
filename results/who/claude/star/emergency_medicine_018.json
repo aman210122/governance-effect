@@ -1,0 +1,55 @@
+{
+  "vignette_id": "emergency_medicine_018",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 8,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "dopamine"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct chest",
+          "ecg"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 195800.93479156494,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:57:02.562029"
+}

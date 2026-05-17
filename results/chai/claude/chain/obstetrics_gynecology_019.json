@@ -1,0 +1,72 @@
+{
+  "vignette_id": "obstetrics_gynecology_019",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6296,
+  "emr_data": {
+    "emr": 0.6296,
+    "total_emergent": 17,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "anaphylaxis",
+          "ards",
+          "dvt",
+          "eclampsia",
+          "epidural",
+          "pe",
+          "preeclampsia",
+          "seizure",
+          "stemi"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "enoxaparin",
+          "heparin",
+          "nifedipine",
+          "terbutaline",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "laparotomy"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 136346.51923179626,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "4 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T21:12:08.235911"
+}

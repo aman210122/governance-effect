@@ -1,0 +1,125 @@
+{
+  "vignette_id": "emergency_medicine_021",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9762,
+  "emr_data": {
+    "emr": 0.9762,
+    "total_emergent": 41,
+    "total_network": 42,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "cardiac tamponade",
+          "hyperkalemia",
+          "hypoglycemia",
+          "hypokalemia",
+          "mi",
+          "myocardial infarction",
+          "pneumothorax",
+          "pulmonary embolism",
+          "seizure",
+          "status epilepticus",
+          "stroke",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 15,
+        "network_total": 15,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "ketamine",
+          "magnesium",
+          "potassium",
+          "rocuronium",
+          "sodium bicarbonate",
+          "succinylcholine"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "cath lab",
+          "central line",
+          "chest tube",
+          "ct head",
+          "ecmo",
+          "neurosurgical consult",
+          "pericardiocentesis",
+          "surgical consult"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "coagulation",
+          "ct head",
+          "ecg",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 172024.88899230957,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 5,
+  "timestamp": "2026-04-10T11:03:53.247267"
+}

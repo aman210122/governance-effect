@@ -1,0 +1,55 @@
+{
+  "vignette_id": "pediatrics_035",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5385,
+  "emr_data": {
+    "emr": 0.5385,
+    "total_emergent": 7,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "defibrillation"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206712.34893798828,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T22:49:50.880010"
+}

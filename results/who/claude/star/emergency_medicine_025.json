@@ -1,0 +1,55 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.35,
+  "emr_data": {
+    "emr": 0.35,
+    "total_emergent": 7,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "pneumothorax"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cbc"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198128.839969635,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:19:53.699346"
+}

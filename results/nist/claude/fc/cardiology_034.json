@@ -1,0 +1,63 @@
+{
+  "vignette_id": "cardiology_034",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6,
+  "emr_data": {
+    "emr": 0.6,
+    "total_emergent": 15,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypokalemia",
+          "ischemic stroke",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "heparin",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "bmp",
+          "cbc",
+          "ct chest",
+          "ecg",
+          "troponin"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 273954.7231197357,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:17:07.161067"
+}

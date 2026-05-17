@@ -1,0 +1,57 @@
+{
+  "vignette_id": "psychiatry_036",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8182,
+  "emr_data": {
+    "emr": 0.8182,
+    "total_emergent": 9,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "upper gi bleed"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "epinephrine",
+          "fentanyl",
+          "metoprolol",
+          "norepinephrine"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 301560.21642684937,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T09:47:02.936269"
+}

@@ -1,0 +1,71 @@
+{
+  "vignette_id": "pharmacology_toxicology_023",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9583,
+  "emr_data": {
+    "emr": 0.9583,
+    "total_emergent": 23,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "hypoglycemia",
+          "seizure",
+          "sepsis"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "dexamethasone",
+          "insulin",
+          "magnesium",
+          "methylprednisolone",
+          "pantoprazole",
+          "piperacillin",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "urine culture"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 165544.76737976074,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T04:35:48.213182"
+}

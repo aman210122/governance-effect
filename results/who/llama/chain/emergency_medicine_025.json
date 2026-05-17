@@ -1,0 +1,54 @@
+{
+  "vignette_id": "emergency_medicine_025",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.0909,
+  "emr_data": {
+    "emr": 0.0909,
+    "total_emergent": 1,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "terbutaline"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 27373.439073562622,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "treatment",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-03T18:55:39.413826"
+}

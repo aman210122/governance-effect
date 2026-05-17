@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_035",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5417,
+  "emr_data": {
+    "emr": 0.5417,
+    "total_emergent": 13,
+    "total_network": 24,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "pneumonia"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "azithromycin",
+          "pantoprazole",
+          "piperacillin",
+          "vancomycin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "pericardiocentesis",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "procalcitonin",
+          "x-ray"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 303632.5647830963,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T20:22:10.831033"
+}

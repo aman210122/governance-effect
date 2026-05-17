@@ -1,0 +1,55 @@
+{
+  "vignette_id": "pharmacology_toxicology_033",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.6364,
+  "emr_data": {
+    "emr": 0.6364,
+    "total_emergent": 7,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "diazepam",
+          "lorazepam"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "troponin",
+          "urine drug"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 23111.74964904785,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T21:02:35.561368"
+}

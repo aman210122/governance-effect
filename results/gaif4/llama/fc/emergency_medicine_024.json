@@ -1,0 +1,51 @@
+{
+  "vignette_id": "emergency_medicine_024",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "GAIF_4",
+  "emr": 0.2381,
+  "emr_data": {
+    "emr": 0.2381,
+    "total_emergent": 5,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection"
+        ],
+        "count": 1,
+        "network_total": 9,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "coagulation",
+          "ecg"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 79544.12937164307,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T20:18:38.569708"
+}

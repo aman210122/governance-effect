@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pediatrics_016",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7857,
+  "emr_data": {
+    "emr": 0.7857,
+    "total_emergent": 11,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypoglycemia"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "insulin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood cultures",
+          "blood gas",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 213500.79941749573,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T23:48:35.099128"
+}

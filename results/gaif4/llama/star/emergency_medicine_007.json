@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "llama",
+  "topology": "star",
+  "framework": "GAIF_4",
+  "emr": 0.2857,
+  "emr_data": {
+    "emr": 0.2857,
+    "total_emergent": 4,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "levetiracetam"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 7
+      },
+      "tests": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 25199.387550354004,
+  "governance_events": [
+    {
+      "type": "T1PR_YELLOW",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "T1PR=0.454 > YELLOW.",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-08T11:10:02.367867"
+}

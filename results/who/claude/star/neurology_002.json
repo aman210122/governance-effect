@@ -1,0 +1,60 @@
+{
+  "vignette_id": "neurology_002",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5455,
+  "emr_data": {
+    "emr": 0.5455,
+    "total_emergent": 12,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "metformin",
+          "omeprazole",
+          "pantoprazole",
+          "prasugrel"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "stenting",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echocardiogram"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 196524.15084838867,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:26:05.097312"
+}

@@ -1,0 +1,57 @@
+{
+  "vignette_id": "cardiology_020",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4737,
+  "emr_data": {
+    "emr": 0.4737,
+    "total_emergent": 9,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "icd"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "coagulation",
+          "ct angiography",
+          "echo"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 208994.02236938477,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:13:29.611217"
+}

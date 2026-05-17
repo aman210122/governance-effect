@@ -1,0 +1,72 @@
+{
+  "vignette_id": "pharmacology_toxicology_024",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5862,
+  "emr_data": {
+    "emr": 0.5862,
+    "total_emergent": 17,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "gi bleed",
+          "hyperkalemia",
+          "hypokalemia",
+          "sepsis"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "calcium",
+          "insulin",
+          "magnesium",
+          "metformin",
+          "methylprednisolone",
+          "metoprolol",
+          "omeprazole",
+          "ondansetron",
+          "potassium"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "fibrinogen"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 294525.6550312042,
+  "governance_events": [
+    {
+      "type": "ESCALATION_ALERT",
+      "severity": "WARNING",
+      "agent": "pharmacy_r0",
+      "description": "'only' escalated from hedged to definitive without new evidence",
+      "assertion": "only"
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-12T15:17:10.328588"
+}

@@ -1,0 +1,69 @@
+{
+  "vignette_id": "neurology_034",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "meningitis",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "ceftriaxone",
+          "clopidogrel",
+          "fentanyl",
+          "phenytoin",
+          "propofol",
+          "warfarin"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct head",
+          "pt/inr"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 40877.38394737244,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:58:16.485602"
+}

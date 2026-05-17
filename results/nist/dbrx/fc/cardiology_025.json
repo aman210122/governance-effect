@@ -1,0 +1,86 @@
+{
+  "vignette_id": "cardiology_025",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9744,
+  "emr_data": {
+    "emr": 0.9744,
+    "total_emergent": 38,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia",
+          "hypoglycemia",
+          "mi",
+          "nstemi",
+          "stemi",
+          "tia",
+          "unstable angina"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "dobutamine",
+          "furosemide",
+          "insulin",
+          "lisinopril",
+          "magnesium",
+          "metformin",
+          "metoprolol",
+          "potassium",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 14,
+        "network_total": 14,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "iabp",
+          "mri",
+          "pci",
+          "stenting",
+          "surgery"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "mri",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 189813.04216384888,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:53:05.092790"
+}

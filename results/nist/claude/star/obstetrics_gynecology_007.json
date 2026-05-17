@@ -1,0 +1,58 @@
+{
+  "vignette_id": "obstetrics_gynecology_007",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.44,
+  "emr_data": {
+    "emr": 0.44,
+    "total_emergent": 11,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "heart failure",
+          "hypoglycemia"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 6,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "cesarean",
+          "emergent delivery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "coagulation",
+          "fibrinogen",
+          "ptt"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 272712.65149116516,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T03:00:26.943515"
+}

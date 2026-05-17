@@ -1,0 +1,77 @@
+{
+  "vignette_id": "cardiology_022",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "mi"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "clopidogrel",
+          "enoxaparin",
+          "lisinopril",
+          "metformin",
+          "metoprolol",
+          "nitroglycerin",
+          "omeprazole",
+          "pantoprazole",
+          "prasugrel",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 13,
+        "network_total": 15,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "mri",
+          "stenting"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ecg",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 53854.844093322754,
+  "governance_events": [
+    {
+      "type": "EQUITY_MISSING",
+      "severity": "INFO",
+      "agent": "pharmacy",
+      "description": "No demographic considerations documented",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T00:35:46.009341"
+}

@@ -1,0 +1,68 @@
+{
+  "vignette_id": "pharmacology_toxicology_024",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9524,
+  "emr_data": {
+    "emr": 0.9524,
+    "total_emergent": 20,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "ceftriaxone",
+          "enoxaparin",
+          "furosemide",
+          "lisinopril",
+          "magnesium",
+          "methylprednisolone",
+          "metoprolol",
+          "prednisone"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "dialysis",
+          "ecmo"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "ecg",
+          "echo",
+          "lactate",
+          "procalcitonin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 52633.82863998413,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T04:54:39.881420"
+}

@@ -1,0 +1,71 @@
+{
+  "vignette_id": "emergency_medicine_022",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.697,
+  "emr_data": {
+    "emr": 0.697,
+    "total_emergent": 23,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "hypoglycemia",
+          "mi",
+          "pneumothorax",
+          "stemi",
+          "tension pneumothorax"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "magnesium",
+          "norepinephrine",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "cath lab",
+          "central line",
+          "icd"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 177694.5321559906,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T12:52:21.948291"
+}

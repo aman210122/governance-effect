@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4737,
+  "emr_data": {
+    "emr": 0.4737,
+    "total_emergent": 18,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "sah",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "heparin",
+          "insulin",
+          "rivaroxaban",
+          "tenecteplase",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 8,
+        "network_total": 13,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "echocardiogram",
+          "lactate",
+          "mri",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 193562.91317939758,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:15:40.793633"
+}

@@ -1,0 +1,66 @@
+{
+  "vignette_id": "cardiology_010",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.72,
+  "emr_data": {
+    "emr": 0.72,
+    "total_emergent": 18,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "hypokalemia",
+          "pneumothorax",
+          "sepsis",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "insulin",
+          "lisinopril",
+          "metoprolol"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "surgery"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "cmp",
+          "mri",
+          "troponin"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 58220.76177597046,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T08:21:32.292665"
+}

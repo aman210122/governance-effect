@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_026",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7241,
+  "emr_data": {
+    "emr": 0.7241,
+    "total_emergent": 21,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "nstemi",
+          "stemi",
+          "stroke",
+          "tia"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "atorvastatin",
+          "clopidogrel",
+          "heparin",
+          "metformin",
+          "omeprazole",
+          "pantoprazole",
+          "potassium",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "echo",
+          "echocardiogram",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 149781.95476531982,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T11:49:32.553586"
+}

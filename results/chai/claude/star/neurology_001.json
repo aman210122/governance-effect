@@ -1,0 +1,84 @@
+{
+  "vignette_id": "neurology_001",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 36,
+    "total_network": 45,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dvt",
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "meningitis",
+          "pneumonia",
+          "status epilepticus",
+          "stemi",
+          "subdural",
+          "tia"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "clopidogrel",
+          "fentanyl",
+          "heparin",
+          "labetalol",
+          "lorazepam",
+          "midazolam",
+          "nicardipine",
+          "prasugrel",
+          "propofol",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 13,
+        "network_total": 15,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "ct head",
+          "fibrinolysis",
+          "intubation",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "bnp",
+          "ct angiography",
+          "ct head",
+          "ecg",
+          "echocardiogram",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 8,
+        "network_total": 11,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201449.58305358887,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T17:46:59.484452"
+}

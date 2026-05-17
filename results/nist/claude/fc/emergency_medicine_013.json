@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_013",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6552,
+  "emr_data": {
+    "emr": 0.6552,
+    "total_emergent": 19,
+    "total_network": 29,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "appendicitis",
+          "ards",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "epinephrine",
+          "hydrocortisone",
+          "norepinephrine"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct abdomen",
+          "echocardiogram",
+          "fibrinogen",
+          "procalcitonin",
+          "pt/inr",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 11,
+        "network_total": 13,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 278932.5678348541,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T15:24:11.568296"
+}

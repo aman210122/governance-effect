@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_018",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9545,
+  "emr_data": {
+    "emr": 0.9545,
+    "total_emergent": 21,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "atorvastatin",
+          "clopidogrel",
+          "furosemide",
+          "heparin",
+          "metoprolol",
+          "omeprazole",
+          "potassium",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "coagulation",
+          "ct chest",
+          "ecg",
+          "echo",
+          "echocardiogram"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 59120.644092559814,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T16:01:34.770742"
+}

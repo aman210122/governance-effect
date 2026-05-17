@@ -1,0 +1,63 @@
+{
+  "vignette_id": "neurology_029",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7143,
+  "emr_data": {
+    "emr": 0.7143,
+    "total_emergent": 15,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "pe",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "ketamine",
+          "methylprednisolone",
+          "morphine",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "cmp",
+          "d-dimer",
+          "mri",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198597.34344482422,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T17:33:55.529973"
+}

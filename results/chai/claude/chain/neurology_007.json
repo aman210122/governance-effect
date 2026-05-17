@@ -1,0 +1,79 @@
+{
+  "vignette_id": "neurology_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7667,
+  "emr_data": {
+    "emr": 0.7667,
+    "total_emergent": 23,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia",
+          "seizure",
+          "status epilepticus"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "fentanyl",
+          "hydralazine",
+          "ketamine",
+          "levetiracetam",
+          "lidocaine",
+          "mannitol",
+          "nitroglycerin",
+          "phenytoin",
+          "propofol",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 12,
+        "network_total": 17,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "intubation",
+          "mri",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 157981.05144500732,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "3 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T12:51:10.749597"
+}

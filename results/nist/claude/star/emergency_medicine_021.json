@@ -1,0 +1,72 @@
+{
+  "vignette_id": "emergency_medicine_021",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6154,
+  "emr_data": {
+    "emr": 0.6154,
+    "total_emergent": 24,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "cva",
+          "hemorrhagic stroke",
+          "pneumonia",
+          "sah",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "dopamine",
+          "fentanyl",
+          "norepinephrine",
+          "phenytoin",
+          "potassium",
+          "rocuronium"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct head"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "bnp",
+          "cmp",
+          "coagulation",
+          "ct chest",
+          "ct head",
+          "echo",
+          "pt/inr",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 10,
+        "network_total": 15,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 185719.5520401001,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T12:49:24.234746"
+}

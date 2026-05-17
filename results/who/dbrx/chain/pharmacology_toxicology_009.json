@@ -1,0 +1,54 @@
+{
+  "vignette_id": "pharmacology_toxicology_009",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.8889,
+  "emr_data": {
+    "emr": 0.8889,
+    "total_emergent": 8,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct head",
+          "dialysis"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct head",
+          "urinalysis"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 34037.96052932739,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T13:44:02.448591"
+}

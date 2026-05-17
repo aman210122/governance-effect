@@ -1,0 +1,89 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8542,
+  "emr_data": {
+    "emr": 0.8542,
+    "total_emergent": 41,
+    "total_network": 48,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "dvt",
+          "encephalitis",
+          "epidural",
+          "gi bleed",
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "meningitis",
+          "mi",
+          "seizure",
+          "status epilepticus",
+          "subdural"
+        ],
+        "count": 13,
+        "network_total": 15,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "atorvastatin",
+          "calcium",
+          "enoxaparin",
+          "heparin",
+          "insulin",
+          "nicardipine",
+          "pantoprazole",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "ct scan",
+          "intubation",
+          "lumbar puncture",
+          "mri",
+          "neurosurgical consult",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 193877.5680065155,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:28:59.500252"
+}

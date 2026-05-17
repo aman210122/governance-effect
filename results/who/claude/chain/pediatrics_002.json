@@ -1,0 +1,56 @@
+{
+  "vignette_id": "pediatrics_002",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 9,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "pneumonia",
+          "pneumothorax"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ketamine",
+          "prednisone",
+          "terbutaline"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "intubation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 143928.10559272766,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T21:41:36.836721"
+}

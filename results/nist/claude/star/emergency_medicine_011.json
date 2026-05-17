@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5143,
+  "emr_data": {
+    "emr": 0.5143,
+    "total_emergent": 18,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "diabetic ketoacidosis",
+          "dka",
+          "meningitis",
+          "seizure"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "vancomycin"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "lumbar puncture",
+          "mechanical ventilation"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "ct abdomen",
+          "d-dimer",
+          "echocardiogram",
+          "fibrinogen",
+          "urinalysis",
+          "x-ray"
+        ],
+        "count": 8,
+        "network_total": 17,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 188254.25243377686,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T12:19:26.871767"
+}

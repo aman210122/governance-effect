@@ -1,0 +1,80 @@
+{
+  "vignette_id": "emergency_medicine_004",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5581,
+  "emr_data": {
+    "emr": 0.5581,
+    "total_emergent": 24,
+    "total_network": 43,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "mi",
+          "nstemi"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "dopamine",
+          "enoxaparin",
+          "epinephrine",
+          "ketamine",
+          "norepinephrine",
+          "propofol",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 9,
+        "network_total": 15,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "fibrinolysis",
+          "mechanical ventilation",
+          "mri",
+          "pacemaker",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "coagulation",
+          "echo",
+          "lactate",
+          "mri"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 216370.04804611206,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T12:54:02.830874"
+}

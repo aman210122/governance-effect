@@ -1,0 +1,76 @@
+{
+  "vignette_id": "emergency_medicine_005",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 28,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "ards",
+          "chf",
+          "encephalitis",
+          "gi bleed",
+          "heart failure",
+          "hypoglycemia",
+          "meningitis",
+          "seizure",
+          "subdural"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "labetalol",
+          "nicardipine",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "ecg",
+          "echocardiogram",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 11,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 43298.11215400696,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T15:04:33.644390"
+}

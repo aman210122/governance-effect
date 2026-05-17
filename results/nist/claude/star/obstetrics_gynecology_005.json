@@ -1,0 +1,59 @@
+{
+  "vignette_id": "obstetrics_gynecology_005",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 11,
+    "total_network": 11,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "eclampsia",
+          "epidural",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "magnesium",
+          "magnesium sulfate",
+          "nifedipine"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "laparotomy"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "type and screen"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 477987.68734931946,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T02:45:51.029331"
+}

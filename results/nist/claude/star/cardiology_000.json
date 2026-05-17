@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_000",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6364,
+  "emr_data": {
+    "emr": 0.6364,
+    "total_emergent": 21,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "dka",
+          "hyperkalemia",
+          "hypokalemia",
+          "mi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "dobutamine",
+          "magnesium",
+          "nitroglycerin",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "dialysis",
+          "iabp",
+          "icd",
+          "intubation",
+          "pci"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "echo",
+          "echocardiogram",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 5,
+        "network_total": 11,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198338.27447891235,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T13:47:16.616342"
+}

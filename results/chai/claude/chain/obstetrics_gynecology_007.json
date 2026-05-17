@@ -1,0 +1,70 @@
+{
+  "vignette_id": "obstetrics_gynecology_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 14,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "epidural",
+          "hypoglycemia"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "lisinopril",
+          "nitroprusside",
+          "oxytocin"
+        ],
+        "count": 3,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "emergent delivery",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "d-dimer",
+          "fibrinogen",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 156824.24926757812,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T20:35:30.824579"
+}

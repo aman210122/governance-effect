@@ -1,0 +1,74 @@
+{
+  "vignette_id": "pharmacology_toxicology_024",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.963,
+  "emr_data": {
+    "emr": 0.963,
+    "total_emergent": 26,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "heart failure",
+          "hypoglycemia",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "enoxaparin",
+          "furosemide",
+          "insulin",
+          "lisinopril",
+          "magnesium",
+          "methylprednisolone",
+          "potassium",
+          "prednisone"
+        ],
+        "count": 10,
+        "network_total": 10,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "balloon pump",
+          "ecmo",
+          "iabp",
+          "mri",
+          "surgery"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "bnp",
+          "cbc",
+          "ecg",
+          "echo",
+          "mri"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 123510.05673408508,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T04:37:51.748931"
+}

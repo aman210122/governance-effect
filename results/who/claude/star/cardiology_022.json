@@ -1,0 +1,61 @@
+{
+  "vignette_id": "cardiology_022",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.65,
+  "emr_data": {
+    "emr": 0.65,
+    "total_emergent": 13,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "mi",
+          "stemi",
+          "stroke",
+          "unstable angina"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "insulin",
+          "metformin",
+          "metoprolol",
+          "omeprazole",
+          "pantoprazole"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "stenting"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "ecg"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 195425.3692626953,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T15:20:08.434559"
+}

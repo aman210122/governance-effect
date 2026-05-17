@@ -1,0 +1,49 @@
+{
+  "vignette_id": "pediatrics_008",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.1579,
+  "emr_data": {
+    "emr": 0.1579,
+    "total_emergent": 3,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "gi bleed"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp"
+        ],
+        "count": 1,
+        "network_total": 12,
+        "single_total": 11
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 153114.77065086365,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T16:44:11.130410"
+}

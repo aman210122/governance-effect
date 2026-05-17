@@ -1,0 +1,71 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7188,
+  "emr_data": {
+    "emr": 0.7188,
+    "total_emergent": 23,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypokalemia",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "epinephrine",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "balloon pump",
+          "ecmo",
+          "iabp"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bmp",
+          "cbc",
+          "cmp",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "procalcitonin",
+          "pt/inr",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206009.0250968933,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T14:10:42.447882"
+}

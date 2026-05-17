@@ -1,0 +1,90 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6923,
+  "emr_data": {
+    "emr": 0.6923,
+    "total_emergent": 27,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hyperkalemia",
+          "hypoglycemia",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage",
+          "subdural"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "atorvastatin",
+          "calcium",
+          "fentanyl",
+          "magnesium",
+          "midazolam",
+          "nitroglycerin",
+          "propofol",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "intubation",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "ct angiography",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 84060.35709381104,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T07:26:21.447466"
+}

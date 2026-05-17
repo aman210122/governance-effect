@@ -1,0 +1,62 @@
+{
+  "vignette_id": "emergency_medicine_009",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.4516,
+  "emr_data": {
+    "emr": 0.4516,
+    "total_emergent": 14,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hemorrhagic stroke",
+          "tia"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "ticagrelor",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "mri",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "pt/inr",
+          "type and screen"
+        ],
+        "count": 3,
+        "network_total": 10,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 188835.5634212494,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:28:45.034752"
+}

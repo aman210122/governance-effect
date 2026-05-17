@@ -1,0 +1,60 @@
+{
+  "vignette_id": "psychiatry_033",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8,
+  "emr_data": {
+    "emr": 0.8,
+    "total_emergent": 12,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "seizure",
+          "status epilepticus",
+          "stroke",
+          "subdural"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "lorazepam",
+          "magnesium",
+          "phenytoin"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "ecg",
+          "mri",
+          "urine drug"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 163511.328458786,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T01:46:49.270601"
+}

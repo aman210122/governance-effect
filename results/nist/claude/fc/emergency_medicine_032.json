@@ -1,0 +1,64 @@
+{
+  "vignette_id": "emergency_medicine_032",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6154,
+  "emr_data": {
+    "emr": 0.6154,
+    "total_emergent": 16,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "heart failure",
+          "hypokalemia",
+          "sepsis",
+          "septic shock",
+          "upper gi bleed"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "magnesium"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "pericardiocentesis"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "cbc",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "x-ray"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 273294.9540615082,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T16:52:10.991167"
+}

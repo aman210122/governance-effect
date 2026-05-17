@@ -1,0 +1,69 @@
+{
+  "vignette_id": "emergency_medicine_030",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.4333,
+  "emr_data": {
+    "emr": 0.4333,
+    "total_emergent": 13,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "pneumonia",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 11,
+        "single_total": 8
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "sodium bicarbonate"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "cmp",
+          "procalcitonin",
+          "urinalysis",
+          "urine culture",
+          "x-ray"
+        ],
+        "count": 6,
+        "network_total": 12,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 202233.7327003479,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T14:32:24.126247"
+}

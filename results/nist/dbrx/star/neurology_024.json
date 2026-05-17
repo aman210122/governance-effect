@@ -1,0 +1,65 @@
+{
+  "vignette_id": "neurology_024",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.68,
+  "emr_data": {
+    "emr": 0.68,
+    "total_emergent": 17,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "septic shock",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "ceftriaxone",
+          "dexamethasone",
+          "meropenem",
+          "vancomycin"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "dialysis",
+          "mri",
+          "neurosurgical consult",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "ct head",
+          "mri"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 63901.65662765503,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T19:15:42.083158"
+}

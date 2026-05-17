@@ -1,0 +1,77 @@
+{
+  "vignette_id": "pediatrics_014",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6774,
+  "emr_data": {
+    "emr": 0.6774,
+    "total_emergent": 21,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hyperkalemia",
+          "hypokalemia",
+          "meningitis",
+          "seizure",
+          "stemi"
+        ],
+        "count": 6,
+        "network_total": 10,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "insulin",
+          "vancomycin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "lp"
+        ],
+        "count": 1,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "d-dimer",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "lactate",
+          "procalcitonin",
+          "pt/inr",
+          "x-ray"
+        ],
+        "count": 11,
+        "network_total": 15,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 141558.64000320435,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T17:01:23.751535"
+}

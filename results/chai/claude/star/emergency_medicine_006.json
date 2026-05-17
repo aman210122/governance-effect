@@ -1,0 +1,77 @@
+{
+  "vignette_id": "emergency_medicine_006",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5385,
+  "emr_data": {
+    "emr": 0.5385,
+    "total_emergent": 21,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "gi bleed",
+          "hemorrhagic stroke",
+          "tia"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "heparin",
+          "hydralazine",
+          "insulin",
+          "nitroprusside",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct scan",
+          "intubation",
+          "mri",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "pt/inr"
+        ],
+        "count": 2,
+        "network_total": 9,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 206064.08500671387,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T13:01:30.119926"
+}

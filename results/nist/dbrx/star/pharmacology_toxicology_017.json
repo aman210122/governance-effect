@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pharmacology_toxicology_017",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.95,
+  "emr_data": {
+    "emr": 0.95,
+    "total_emergent": 19,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "compartment syndrome",
+          "heart failure",
+          "hypokalemia",
+          "sepsis"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "calcium",
+          "heparin",
+          "insulin",
+          "mannitol",
+          "sodium bicarbonate"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "bmp",
+          "coagulation",
+          "ecg",
+          "lactate",
+          "pt/inr",
+          "urinalysis"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 44920.48668861389,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T22:25:12.928659"
+}

@@ -1,0 +1,50 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.3077,
+  "emr_data": {
+    "emr": 0.3077,
+    "total_emergent": 4,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "stemi"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "vancomycin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 26431.22959136963,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T08:44:24.338716"
+}

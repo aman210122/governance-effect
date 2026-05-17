@@ -1,0 +1,98 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9434,
+  "emr_data": {
+    "emr": 0.9434,
+    "total_emergent": 50,
+    "total_network": 53,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "aortic dissection",
+          "chf",
+          "gi bleed",
+          "heart failure",
+          "hyperkalemia",
+          "mi",
+          "myocardial infarction",
+          "nstemi",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "sepsis",
+          "stroke",
+          "tia"
+        ],
+        "count": 15,
+        "network_total": 17,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "clopidogrel",
+          "enoxaparin",
+          "epinephrine",
+          "heparin",
+          "metoprolol",
+          "morphine",
+          "nicardipine",
+          "nitroglycerin",
+          "norepinephrine",
+          "potassium",
+          "prasugrel",
+          "ticagrelor"
+        ],
+        "count": 14,
+        "network_total": 14,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "cath lab",
+          "ct angiography",
+          "fibrinolysis",
+          "pci",
+          "surgery",
+          "surgical consult",
+          "thrombolysis"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "bmp",
+          "bnp",
+          "cbc",
+          "coagulation",
+          "ct angiography",
+          "ct pulmonary",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 13,
+        "network_total": 14,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 79896.8186378479,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T17:39:10.419208"
+}

@@ -1,0 +1,59 @@
+{
+  "vignette_id": "emergency_medicine_031",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7333,
+  "emr_data": {
+    "emr": 0.7333,
+    "total_emergent": 11,
+    "total_network": 15,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "seizure",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "magnesium"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "mri"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "ecg",
+          "mri",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 222389.45269584656,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:47:18.150943"
+}

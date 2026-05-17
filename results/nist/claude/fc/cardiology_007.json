@@ -1,0 +1,69 @@
+{
+  "vignette_id": "cardiology_007",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.84,
+  "emr_data": {
+    "emr": 0.84,
+    "total_emergent": 21,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypokalemia",
+          "pe",
+          "pulmonary embolism",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "dopamine",
+          "epinephrine",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "icd",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 277109.8458766937,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T18:02:56.357958"
+}

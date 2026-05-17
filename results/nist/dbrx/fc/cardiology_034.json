@@ -1,0 +1,70 @@
+{
+  "vignette_id": "cardiology_034",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7857,
+  "emr_data": {
+    "emr": 0.7857,
+    "total_emergent": 22,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "dvt",
+          "heart failure",
+          "sepsis",
+          "septic shock",
+          "stroke"
+        ],
+        "count": 6,
+        "network_total": 7,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "enoxaparin",
+          "furosemide",
+          "heparin",
+          "nitroprusside",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood gas",
+          "bnp",
+          "ecg",
+          "lactate",
+          "mri",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 184998.74472618103,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:18:50.999932"
+}

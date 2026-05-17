@@ -1,0 +1,64 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5333,
+  "emr_data": {
+    "emr": 0.5333,
+    "total_emergent": 16,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "hemorrhagic stroke",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "fentanyl",
+          "ketamine",
+          "labetalol",
+          "midazolam",
+          "phenytoin",
+          "propofol"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "intubation",
+          "lp"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation",
+          "echocardiogram",
+          "urine drug"
+        ],
+        "count": 4,
+        "network_total": 12,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 204667.8867340088,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T05:33:29.901287"
+}

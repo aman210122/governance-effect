@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5,
+  "emr_data": {
+    "emr": 0.5,
+    "total_emergent": 18,
+    "total_network": 36,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "anaphylaxis",
+          "aortic dissection",
+          "ards",
+          "dvt",
+          "pulmonary embolism",
+          "stemi"
+        ],
+        "count": 8,
+        "network_total": 15,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "chest tube",
+          "ecmo",
+          "pci",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "blood gas"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 272534.5220565796,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T15:57:31.796816"
+}

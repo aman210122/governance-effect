@@ -1,0 +1,66 @@
+{
+  "vignette_id": "emergency_medicine_032",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7826,
+  "emr_data": {
+    "emr": 0.7826,
+    "total_emergent": 18,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "hypoglycemia",
+          "hypokalemia",
+          "mi",
+          "sepsis"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "albuterol",
+          "epinephrine",
+          "magnesium",
+          "norepinephrine",
+          "potassium",
+          "sodium bicarbonate"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "lactate",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 228538.7454032898,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:51:06.720539"
+}

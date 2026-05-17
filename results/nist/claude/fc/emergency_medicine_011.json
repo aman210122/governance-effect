@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_011",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6579,
+  "emr_data": {
+    "emr": 0.6579,
+    "total_emergent": 25,
+    "total_network": 38,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dka",
+          "encephalitis",
+          "hypoglycemia",
+          "meningitis",
+          "mi",
+          "myocardial infarction",
+          "stemi"
+        ],
+        "count": 8,
+        "network_total": 10,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "insulin",
+          "ketamine",
+          "metformin",
+          "vancomycin"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "stenting"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood gas",
+          "bmp",
+          "ct abdomen",
+          "d-dimer",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "troponin"
+        ],
+        "count": 10,
+        "network_total": 17,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 259494.8227405548,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T15:14:46.886906"
+}

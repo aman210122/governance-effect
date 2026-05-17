@@ -1,0 +1,77 @@
+{
+  "vignette_id": "emergency_medicine_021",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7073,
+  "emr_data": {
+    "emr": 0.7073,
+    "total_emergent": 29,
+    "total_network": 41,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "pancreatitis",
+          "pneumonia",
+          "sah",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 6
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "dobutamine",
+          "dopamine",
+          "fentanyl",
+          "insulin",
+          "ketamine",
+          "lidocaine",
+          "metoprolol",
+          "midazolam",
+          "morphine",
+          "norepinephrine",
+          "propofol"
+        ],
+        "count": 13,
+        "network_total": 15,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "ct head",
+          "defibrillation"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "coagulation",
+          "ct chest",
+          "ct head",
+          "echocardiogram",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 7,
+        "network_total": 12,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 282725.0380516052,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T16:02:14.559884"
+}

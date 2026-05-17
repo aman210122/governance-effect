@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_010",
+  "model": "llama",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.35,
+  "emr_data": {
+    "emr": 0.35,
+    "total_emergent": 7,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "azithromycin",
+          "warfarin"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "mechanical ventilation"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "echocardiogram"
+        ],
+        "count": 2,
+        "network_total": 8,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 37452.36611366272,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-08T00:25:22.338294"
+}

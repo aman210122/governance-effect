@@ -1,0 +1,66 @@
+{
+  "vignette_id": "obstetrics_gynecology_024",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9,
+  "emr_data": {
+    "emr": 0.9,
+    "total_emergent": 18,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "eclampsia",
+          "placental abruption",
+          "seizure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "ceftriaxone",
+          "enoxaparin",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "morphine",
+          "terbutaline",
+          "tranexamic acid"
+        ],
+        "count": 8,
+        "network_total": 8,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "mri",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "mri",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 91806.86521530151,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-09T03:10:58.214378"
+}

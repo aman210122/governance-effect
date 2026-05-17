@@ -1,0 +1,57 @@
+{
+  "vignette_id": "pharmacology_toxicology_025",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5625,
+  "emr_data": {
+    "emr": 0.5625,
+    "total_emergent": 9,
+    "total_network": 16,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "meningitis",
+          "mi",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "methylprednisolone"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct chest",
+          "ecg",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 294480.2882671356,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T15:22:04.862032"
+}

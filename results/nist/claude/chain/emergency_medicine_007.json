@@ -1,0 +1,63 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4286,
+  "emr_data": {
+    "emr": 0.4286,
+    "total_emergent": 15,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "ards",
+          "heart failure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 9,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "levetiracetam",
+          "ondansetron",
+          "phenytoin"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 7
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "intubation",
+          "lumbar puncture"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 5
+      },
+      "tests": {
+        "emergent": [
+          "troponin",
+          "type and screen"
+        ],
+        "count": 2,
+        "network_total": 9,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 136229.24304008484,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:35:58.126713"
+}

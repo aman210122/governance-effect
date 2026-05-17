@@ -1,0 +1,80 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7273,
+  "emr_data": {
+    "emr": 0.7273,
+    "total_emergent": 32,
+    "total_network": 44,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "encephalitis",
+          "gi bleed",
+          "heart failure",
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "meningitis",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "calcium",
+          "enoxaparin",
+          "heparin",
+          "hydralazine",
+          "metoprolol",
+          "pantoprazole",
+          "propofol",
+          "rocuronium",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 14,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "ct angiography",
+          "ct scan",
+          "intubation",
+          "lumbar puncture",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "echocardiogram",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 183278.76377105713,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T12:38:15.477258"
+}

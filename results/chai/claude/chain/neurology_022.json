@@ -1,0 +1,57 @@
+{
+  "vignette_id": "neurology_022",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7692,
+  "emr_data": {
+    "emr": 0.7692,
+    "total_emergent": 10,
+    "total_network": 13,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "dvt",
+          "hypoglycemia",
+          "pe",
+          "stroke"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "insulin",
+          "warfarin"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "coagulation",
+          "ct chest"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 160123.8124370575,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T13:33:53.469766"
+}

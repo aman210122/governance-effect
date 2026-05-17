@@ -1,0 +1,60 @@
+{
+  "vignette_id": "pediatrics_019",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7222,
+  "emr_data": {
+    "emr": 0.7222,
+    "total_emergent": 13,
+    "total_network": 18,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "diabetic ketoacidosis",
+          "pancreatitis"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "magnesium",
+          "mannitol"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "cmp",
+          "ekg",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 7,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 202020.7314491272,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T21:56:12.169102"
+}

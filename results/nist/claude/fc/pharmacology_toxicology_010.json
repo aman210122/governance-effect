@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pharmacology_toxicology_010",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 18,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "pancreatitis",
+          "seizure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "calcium",
+          "diazepam",
+          "epinephrine",
+          "furosemide",
+          "lorazepam",
+          "magnesium sulfate",
+          "midazolam",
+          "sodium bicarbonate"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "defibrillation",
+          "dialysis",
+          "intubation"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "urine drug"
+        ],
+        "count": 1,
+        "network_total": 6,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 295477.7030944824,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-12T14:10:12.433372"
+}

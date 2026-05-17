@@ -1,0 +1,56 @@
+{
+  "vignette_id": "cardiology_010",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6429,
+  "emr_data": {
+    "emr": 0.6429,
+    "total_emergent": 9,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "heart failure",
+          "hyperkalemia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "lisinopril",
+          "magnesium",
+          "metoprolol",
+          "potassium"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "echocardiogram",
+          "troponin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44379.509925842285,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T15:33:28.153001"
+}

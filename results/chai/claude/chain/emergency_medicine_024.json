@@ -1,0 +1,77 @@
+{
+  "vignette_id": "emergency_medicine_024",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6176,
+  "emr_data": {
+    "emr": 0.6176,
+    "total_emergent": 21,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "anaphylaxis",
+          "ards",
+          "hemorrhagic stroke",
+          "ischemic stroke",
+          "mi",
+          "stemi",
+          "stroke",
+          "tension pneumothorax"
+        ],
+        "count": 10,
+        "network_total": 15,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "epinephrine",
+          "insulin",
+          "nitroglycerin",
+          "norepinephrine"
+        ],
+        "count": 6,
+        "network_total": 9,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "embolectomy",
+          "intubation",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "x-ray"
+        ],
+        "count": 1,
+        "network_total": 5,
+        "single_total": 8
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 145107.29908943176,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "3 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T09:48:02.018806"
+}

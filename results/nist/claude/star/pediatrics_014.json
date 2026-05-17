@@ -1,0 +1,66 @@
+{
+  "vignette_id": "pediatrics_014",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6923,
+  "emr_data": {
+    "emr": 0.6923,
+    "total_emergent": 18,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "meningitis",
+          "seizure"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "furosemide"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "lp",
+          "mechanical ventilation"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "bnp",
+          "coagulation",
+          "echo",
+          "echocardiogram",
+          "fibrinogen",
+          "lactate",
+          "procalcitonin",
+          "ptt",
+          "troponin",
+          "urine culture"
+        ],
+        "count": 12,
+        "network_total": 14,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 202174.6060848236,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T21:11:42.350306"
+}

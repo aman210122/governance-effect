@@ -1,0 +1,78 @@
+{
+  "vignette_id": "emergency_medicine_035",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 22,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "cholecystitis",
+          "heart failure",
+          "hypoglycemia",
+          "pancreatitis",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 11,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "nicardipine",
+          "nifedipine",
+          "rocuronium"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "cesarean",
+          "intubation",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "cmp",
+          "ecg",
+          "fibrinogen",
+          "mri",
+          "pt/inr",
+          "type and screen"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 54800.67944526672,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-07T08:04:40.437769"
+}

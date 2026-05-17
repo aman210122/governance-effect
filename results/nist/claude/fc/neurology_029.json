@@ -1,0 +1,76 @@
+{
+  "vignette_id": "neurology_029",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8235,
+  "emr_data": {
+    "emr": 0.8235,
+    "total_emergent": 28,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "pe"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "amiodarone",
+          "enoxaparin",
+          "epinephrine",
+          "heparin",
+          "ketamine",
+          "labetalol",
+          "levetiracetam",
+          "metformin",
+          "nicardipine",
+          "nitroprusside",
+          "norepinephrine",
+          "potassium",
+          "propofol",
+          "rocuronium",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 16,
+        "network_total": 16,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "lp",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "blood type",
+          "bmp",
+          "cmp",
+          "coagulation",
+          "mri",
+          "type and screen"
+        ],
+        "count": 7,
+        "network_total": 9,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 308315.8748149872,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T23:15:26.192704"
+}

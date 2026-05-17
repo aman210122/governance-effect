@@ -1,0 +1,66 @@
+{
+  "vignette_id": "neurology_027",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 18,
+    "total_network": 27,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ischemic stroke",
+          "stemi",
+          "stroke"
+        ],
+        "count": 3,
+        "network_total": 7,
+        "single_total": 4
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "levetiracetam",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "angioplasty",
+          "arterial line",
+          "ct scan",
+          "dialysis",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct angiography",
+          "mri",
+          "urine drug"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 91859.4069480896,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-04T01:30:13.722741"
+}

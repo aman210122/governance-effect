@@ -1,0 +1,27 @@
+# config.yaml.example
+# Copy this file to config.yaml and fill in your provider keys.
+# config.yaml is gitignored and should never be committed.
+
+openai:
+  api_key: "REPLACE_WITH_YOUR_OPENAI_KEY"
+  models:
+    gpt4o-mini: "gpt-4o-mini"
+    gpt4o: "gpt-4o"
+
+databricks:
+  host: "REPLACE_WITH_YOUR_DATABRICKS_HOST"
+  api_key: "REPLACE_WITH_YOUR_DATABRICKS_TOKEN"
+  endpoints:
+    databricks-claude-sonnet-4-6: "databricks-claude-sonnet-4-6"
+    databricks-llama-4-maverick: "databricks-llama-4-maverick"
+    databricks-gpt-oss-120b: "databricks-gpt-oss-120b"
+
+# Experiment settings
+defaults:
+  n_summaries_synthetic: 400
+  n_summaries_mimic: 200
+  n_summaries_eicu: 200
+  n_paired_validation: 50
+  bootstrap_n: 5000
+  permutation_n: 5000
+  random_seed: 42

@@ -1,0 +1,72 @@
+{
+  "vignette_id": "emergency_medicine_016",
+  "model": "llama",
+  "topology": "chain",
+  "framework": "GAIF_4",
+  "emr": 0.4444,
+  "emr_data": {
+    "emr": 0.4444,
+    "total_emergent": 4,
+    "total_network": 9,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "ct scan"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "lactate",
+          "type and cross"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 26891.73722267151,
+  "governance_events": [
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Emergent: ct scan (EMR=0.571>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Emergent: ct scan (EMR=0.444>0.35)",
+      "assertion": "ct scan"
+    },
+    {
+      "type": "EMERGENT_FLAG",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Emergent: ct scan (EMR=0.444>0.35)",
+      "assertion": "ct scan"
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-04T08:46:45.221825"
+}

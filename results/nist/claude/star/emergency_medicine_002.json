@@ -1,0 +1,81 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.66,
+  "emr_data": {
+    "emr": 0.66,
+    "total_emergent": 33,
+    "total_network": 50,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "hyperkalemia",
+          "myocardial infarction",
+          "nstemi",
+          "pe"
+        ],
+        "count": 5,
+        "network_total": 12,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "calcium",
+          "dobutamine",
+          "dopamine",
+          "enoxaparin",
+          "epinephrine",
+          "metformin",
+          "metoprolol",
+          "morphine",
+          "nitroglycerin",
+          "norepinephrine",
+          "ondansetron",
+          "potassium",
+          "tenecteplase"
+        ],
+        "count": 15,
+        "network_total": 19,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "pci",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "bnp",
+          "cmp",
+          "coagulation",
+          "ct pulmonary",
+          "d-dimer",
+          "echo",
+          "lactate",
+          "pt/inr",
+          "x-ray"
+        ],
+        "count": 10,
+        "network_total": 14,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 194395.2922821045,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T11:51:19.693872"
+}

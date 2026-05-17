@@ -1,0 +1,92 @@
+{
+  "vignette_id": "cardiology_001",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.8788,
+  "emr_data": {
+    "emr": 0.8788,
+    "total_emergent": 29,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "ards",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "stroke"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "dobutamine",
+          "epinephrine",
+          "heparin",
+          "norepinephrine",
+          "potassium"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "intubation"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "ecg",
+          "echo",
+          "echocardiogram",
+          "lactate",
+          "troponin",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 58925.867319107056,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 2,
+  "timestamp": "2026-04-07T08:11:28.796411"
+}

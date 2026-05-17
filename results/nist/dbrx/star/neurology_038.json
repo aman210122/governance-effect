@@ -1,0 +1,68 @@
+{
+  "vignette_id": "neurology_038",
+  "model": "dbrx",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 1.0,
+  "emr_data": {
+    "emr": 1.0,
+    "total_emergent": 20,
+    "total_network": 20,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "hyperkalemia",
+          "hypokalemia",
+          "meningitis",
+          "stemi",
+          "subdural"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "clopidogrel",
+          "furosemide",
+          "omeprazole",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "lp",
+          "lumbar puncture",
+          "mri",
+          "stenting",
+          "surgery"
+        ],
+        "count": 5,
+        "network_total": 5,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cbc",
+          "cmp",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 52567.44122505188,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-06T19:28:23.725907"
+}

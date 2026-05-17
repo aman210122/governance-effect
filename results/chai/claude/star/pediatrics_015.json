@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pediatrics_015",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5217,
+  "emr_data": {
+    "emr": 0.5217,
+    "total_emergent": 12,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "dopamine",
+          "epinephrine",
+          "fentanyl",
+          "furosemide"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "chest tube",
+          "ecmo",
+          "intubation",
+          "lp"
+        ],
+        "count": 4,
+        "network_total": 5,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "coagulation",
+          "echocardiogram",
+          "ptt"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 213903.21588516235,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-09T23:44:35.663853"
+}

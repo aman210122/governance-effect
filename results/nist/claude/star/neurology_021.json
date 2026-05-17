@@ -1,0 +1,79 @@
+{
+  "vignette_id": "neurology_021",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8857,
+  "emr_data": {
+    "emr": 0.8857,
+    "total_emergent": 31,
+    "total_network": 35,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "epidural",
+          "hypokalemia",
+          "pe",
+          "pneumonia",
+          "pneumothorax",
+          "seizure"
+        ],
+        "count": 8,
+        "network_total": 9,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "enoxaparin",
+          "heparin",
+          "insulin",
+          "levetiracetam",
+          "pantoprazole",
+          "phenytoin",
+          "potassium"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "intubation",
+          "lumbar puncture"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct chest",
+          "fibrinogen",
+          "pt/inr",
+          "ptt",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 11,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 198187.5514984131,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T17:07:30.027218"
+}

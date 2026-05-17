@@ -1,0 +1,59 @@
+{
+  "vignette_id": "pharmacology_toxicology_000",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7857,
+  "emr_data": {
+    "emr": 0.7857,
+    "total_emergent": 11,
+    "total_network": 14,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "seizure",
+          "stemi"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "ondansetron"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis"
+        ],
+        "count": 1,
+        "network_total": 1,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "coagulation",
+          "ecg",
+          "urinalysis"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201818.18318367004,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-10T06:59:05.951265"
+}

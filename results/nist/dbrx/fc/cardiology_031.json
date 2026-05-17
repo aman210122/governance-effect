@@ -1,0 +1,73 @@
+{
+  "vignette_id": "cardiology_031",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.8929,
+  "emr_data": {
+    "emr": 0.8929,
+    "total_emergent": 25,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade",
+          "gi bleed"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "azithromycin",
+          "epinephrine",
+          "fentanyl",
+          "methylprednisolone",
+          "midazolam",
+          "norepinephrine",
+          "omeprazole",
+          "prednisone",
+          "rivaroxaban",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "dialysis",
+          "mri",
+          "surgery",
+          "surgical consult"
+        ],
+        "count": 5,
+        "network_total": 6,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct chest",
+          "ecg",
+          "lactate",
+          "mri"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 147571.23637199402,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:09:45.997448"
+}

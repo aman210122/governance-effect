@@ -1,0 +1,81 @@
+{
+  "vignette_id": "pediatrics_005",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9615,
+  "emr_data": {
+    "emr": 0.9615,
+    "total_emergent": 25,
+    "total_network": 26,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "heart failure",
+          "hyperkalemia",
+          "pneumonia",
+          "pneumothorax",
+          "pulmonary embolism",
+          "seizure",
+          "stemi"
+        ],
+        "count": 9,
+        "network_total": 9,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "tranexamic acid",
+          "vancomycin"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy",
+          "central line"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "coagulation",
+          "ct chest",
+          "fibrinogen",
+          "lactate",
+          "pt/inr",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 12,
+        "network_total": 12,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 55360.498666763306,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T17:55:06.430789"
+}

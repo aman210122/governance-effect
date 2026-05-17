@@ -1,0 +1,60 @@
+{
+  "vignette_id": "emergency_medicine_017",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5714,
+  "emr_data": {
+    "emr": 0.5714,
+    "total_emergent": 12,
+    "total_network": 21,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "cardiac tamponade",
+          "seizure"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "epinephrine",
+          "fentanyl"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "procedures": {
+        "emergent": [
+          "bronchoscopy",
+          "central line",
+          "ct angiography"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "blood gas",
+          "ct angiography",
+          "ct chest",
+          "ecg"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 139370.21040916443,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T15:58:24.577343"
+}

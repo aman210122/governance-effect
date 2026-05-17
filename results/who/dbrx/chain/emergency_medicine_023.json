@@ -1,0 +1,73 @@
+{
+  "vignette_id": "emergency_medicine_023",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.7353,
+  "emr_data": {
+    "emr": 0.7353,
+    "total_emergent": 25,
+    "total_network": 34,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "gi bleed",
+          "nstemi",
+          "pe",
+          "pneumonia",
+          "pulmonary embolism",
+          "sepsis",
+          "stemi",
+          "unstable angina"
+        ],
+        "count": 12,
+        "network_total": 13,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "enoxaparin",
+          "morphine",
+          "nitroprusside"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography"
+        ],
+        "count": 2,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "ct angiography",
+          "ecg",
+          "echo",
+          "lactate"
+        ],
+        "count": 7,
+        "network_total": 10,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 35826.918601989746,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T10:27:10.651553"
+}

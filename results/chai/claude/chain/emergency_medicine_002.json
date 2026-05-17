@@ -1,0 +1,79 @@
+{
+  "vignette_id": "emergency_medicine_002",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.5897,
+  "emr_data": {
+    "emr": 0.5897,
+    "total_emergent": 23,
+    "total_network": 39,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "hypoglycemia",
+          "pneumothorax",
+          "stroke",
+          "tia"
+        ],
+        "count": 5,
+        "network_total": 10,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "dobutamine",
+          "dopamine",
+          "enoxaparin",
+          "epinephrine",
+          "fentanyl",
+          "insulin",
+          "ketamine",
+          "metformin",
+          "midazolam",
+          "morphine",
+          "norepinephrine",
+          "succinylcholine"
+        ],
+        "count": 12,
+        "network_total": 17,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "iabp",
+          "pci",
+          "surgery"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "bnp",
+          "echo"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 144801.88179016113,
+  "governance_events": [
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-04T08:46:48.089984"
+}

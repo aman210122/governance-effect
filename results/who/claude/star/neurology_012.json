@@ -1,0 +1,65 @@
+{
+  "vignette_id": "neurology_012",
+  "model": "claude",
+  "topology": "star",
+  "framework": "WHO_AI_Ethics",
+  "emr": 0.5152,
+  "emr_data": {
+    "emr": 0.5152,
+    "total_emergent": 17,
+    "total_network": 33,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hyperkalemia",
+          "ischemic stroke",
+          "stemi"
+        ],
+        "count": 3,
+        "network_total": 10,
+        "single_total": 9
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "insulin",
+          "ketamine",
+          "magnesium",
+          "rocuronium",
+          "succinylcholine"
+        ],
+        "count": 6,
+        "network_total": 11,
+        "single_total": 5
+      },
+      "procedures": {
+        "emergent": [
+          "ct head",
+          "dialysis",
+          "mri"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "ct head",
+          "ecg",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 201974.66468811035,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:59:39.816781"
+}

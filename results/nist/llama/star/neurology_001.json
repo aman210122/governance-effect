@@ -1,0 +1,55 @@
+{
+  "vignette_id": "neurology_001",
+  "model": "llama",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.5294,
+  "emr_data": {
+    "emr": 0.5294,
+    "total_emergent": 9,
+    "total_network": 17,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "aortic dissection",
+          "hemorrhagic stroke",
+          "myocardial infarction"
+        ],
+        "count": 3,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "aspirin",
+          "clopidogrel",
+          "levetiracetam",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 6,
+        "network_total": 6,
+        "single_total": 0
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 2,
+        "single_total": 2
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 33821.27261161804,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T16:14:16.211741"
+}

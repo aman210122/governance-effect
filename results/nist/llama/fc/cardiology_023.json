@@ -1,0 +1,50 @@
+{
+  "vignette_id": "cardiology_023",
+  "model": "llama",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.2105,
+  "emr_data": {
+    "emr": 0.2105,
+    "total_emergent": 4,
+    "total_network": 19,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "unstable angina"
+        ],
+        "count": 2,
+        "network_total": 9,
+        "single_total": 7
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "metoprolol"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 1,
+        "single_total": 4
+      },
+      "tests": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 4,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 58691.95008277893,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T16:19:11.177013"
+}

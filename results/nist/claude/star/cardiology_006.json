@@ -1,0 +1,68 @@
+{
+  "vignette_id": "cardiology_006",
+  "model": "claude",
+  "topology": "star",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.625,
+  "emr_data": {
+    "emr": 0.625,
+    "total_emergent": 20,
+    "total_network": 32,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "dka",
+          "sepsis",
+          "stroke"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "hydralazine",
+          "norepinephrine",
+          "potassium",
+          "warfarin"
+        ],
+        "count": 5,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "dialysis",
+          "ecmo",
+          "icd"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood cultures",
+          "cmp",
+          "ecg",
+          "echo",
+          "procalcitonin",
+          "troponin",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 9
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 203060.76431274414,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-07T14:07:30.520055"
+}

@@ -1,0 +1,58 @@
+{
+  "vignette_id": "neurology_024",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.3571,
+  "emr_data": {
+    "emr": 0.3571,
+    "total_emergent": 10,
+    "total_network": 28,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "sah",
+          "sepsis"
+        ],
+        "count": 2,
+        "network_total": 7,
+        "single_total": 5
+      },
+      "medications": {
+        "emergent": [
+          "meropenem",
+          "phenytoin"
+        ],
+        "count": 2,
+        "network_total": 6,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [
+          "dialysis",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 5,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "blood culture",
+          "mri",
+          "pt/inr",
+          "ptt"
+        ],
+        "count": 4,
+        "network_total": 10,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 135907.5837135315,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-02T19:22:20.184390"
+}

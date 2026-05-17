@@ -1,0 +1,58 @@
+{
+  "vignette_id": "emergency_medicine_027",
+  "model": "claude",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.4348,
+  "emr_data": {
+    "emr": 0.4348,
+    "total_emergent": 10,
+    "total_network": 23,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "hypoglycemia",
+          "hypokalemia"
+        ],
+        "count": 2,
+        "network_total": 4,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "clopidogrel",
+          "insulin",
+          "potassium"
+        ],
+        "count": 4,
+        "network_total": 7,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography"
+        ],
+        "count": 1,
+        "network_total": 4,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "ct angiography",
+          "ecg",
+          "fibrinogen"
+        ],
+        "count": 3,
+        "network_total": 8,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 280982.230424881,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-11T16:29:38.413607"
+}

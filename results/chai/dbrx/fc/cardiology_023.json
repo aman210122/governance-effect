@@ -1,0 +1,102 @@
+{
+  "vignette_id": "cardiology_023",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7805,
+  "emr_data": {
+    "emr": 0.7805,
+    "total_emergent": 32,
+    "total_network": 41,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acs",
+          "acute coronary",
+          "aortic dissection",
+          "ards",
+          "gi bleed",
+          "heart failure",
+          "mi",
+          "pe",
+          "pulmonary embolism",
+          "unstable angina"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      },
+      "medications": {
+        "emergent": [
+          "atorvastatin",
+          "clopidogrel",
+          "lisinopril",
+          "methylprednisolone",
+          "metoprolol",
+          "morphine",
+          "nitroglycerin",
+          "omeprazole",
+          "pantoprazole",
+          "phenytoin",
+          "warfarin"
+        ],
+        "count": 11,
+        "network_total": 14,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "cardiac catheterization",
+          "mri"
+        ],
+        "count": 2,
+        "network_total": 2,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "blood type",
+          "bnp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "ct pulmonary",
+          "echocardiogram",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 9,
+        "network_total": 12,
+        "single_total": 3
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 223357.25831985474,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "diagnostic_r1",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "treatment_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy_r1",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-10T13:39:27.721429"
+}

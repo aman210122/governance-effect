@@ -1,0 +1,80 @@
+{
+  "vignette_id": "emergency_medicine_007",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.6667,
+  "emr_data": {
+    "emr": 0.6667,
+    "total_emergent": 24,
+    "total_network": 36,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "meningitis",
+          "seizure"
+        ],
+        "count": 4,
+        "network_total": 6,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "heparin",
+          "hydralazine",
+          "levetiracetam",
+          "nitroglycerin",
+          "nitroprusside",
+          "phenytoin",
+          "rivaroxaban",
+          "tranexamic acid",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 13,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "ct angiography",
+          "intubation",
+          "lumbar puncture",
+          "mri"
+        ],
+        "count": 5,
+        "network_total": 8,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct angiography",
+          "ecg",
+          "mri",
+          "pt/inr"
+        ],
+        "count": 5,
+        "network_total": 9,
+        "single_total": 5
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 44842.055797576904,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "treatment",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-05T15:06:20.932967"
+}

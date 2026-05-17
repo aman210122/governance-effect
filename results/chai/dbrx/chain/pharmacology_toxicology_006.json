@@ -1,0 +1,67 @@
+{
+  "vignette_id": "pharmacology_toxicology_006",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.9091,
+  "emr_data": {
+    "emr": 0.9091,
+    "total_emergent": 20,
+    "total_network": 22,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "ards",
+          "heart failure",
+          "hypoglycemia",
+          "hypokalemia",
+          "pancreatitis",
+          "status epilepticus",
+          "stemi"
+        ],
+        "count": 7,
+        "network_total": 8,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "aspirin",
+          "calcium",
+          "diazepam",
+          "labetalol",
+          "levetiracetam",
+          "midazolam",
+          "nicardipine",
+          "propofol",
+          "sodium bicarbonate"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 0,
+        "single_total": 0
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "ecg",
+          "lactate",
+          "troponin"
+        ],
+        "count": 4,
+        "network_total": 4,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 56659.36088562012,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-05T20:03:00.090247"
+}

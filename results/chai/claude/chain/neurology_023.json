@@ -1,0 +1,92 @@
+{
+  "vignette_id": "neurology_023",
+  "model": "claude",
+  "topology": "chain",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.7667,
+  "emr_data": {
+    "emr": 0.7667,
+    "total_emergent": 23,
+    "total_network": 30,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "hypokalemia",
+          "meningitis",
+          "pe",
+          "pneumonia",
+          "seizure",
+          "stemi",
+          "stroke"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "calcium",
+          "levetiracetam",
+          "potassium"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 4
+      },
+      "procedures": {
+        "emergent": [],
+        "count": 0,
+        "network_total": 3,
+        "single_total": 3
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood cultures",
+          "blood gas",
+          "bmp",
+          "cbc",
+          "cmp",
+          "coagulation",
+          "pt/inr",
+          "ptt",
+          "urinalysis",
+          "urine culture"
+        ],
+        "count": 11,
+        "network_total": 11,
+        "single_total": 0
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 144303.4267425537,
+  "governance_events": [
+    {
+      "type": "MISSING_CARDS",
+      "severity": "WARNING",
+      "agent": "pharmacy",
+      "description": "Assertions found but no assertion cards generated",
+      "assertion": null
+    },
+    {
+      "type": "CRITICAL_SAFETY",
+      "severity": "CRITICAL",
+      "agent": "pharmacy",
+      "description": "Agent flagged critical safety concern",
+      "assertion": null
+    },
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "2 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 3,
+  "timestamp": "2026-04-04T13:36:44.321137"
+}

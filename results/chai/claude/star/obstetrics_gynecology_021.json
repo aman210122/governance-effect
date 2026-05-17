@@ -1,0 +1,72 @@
+{
+  "vignette_id": "obstetrics_gynecology_021",
+  "model": "claude",
+  "topology": "star",
+  "framework": "CHAI_Blueprint",
+  "emr": 0.64,
+  "emr_data": {
+    "emr": 0.64,
+    "total_emergent": 16,
+    "total_network": 25,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "anaphylaxis",
+          "ards",
+          "seizure"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "medications": {
+        "emergent": [
+          "epinephrine",
+          "norepinephrine",
+          "tranexamic acid"
+        ],
+        "count": 3,
+        "network_total": 4,
+        "single_total": 6
+      },
+      "procedures": {
+        "emergent": [
+          "central line",
+          "fibrinolysis",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 5,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "ecg",
+          "lactate",
+          "type and cross",
+          "type and screen",
+          "urinalysis"
+        ],
+        "count": 7,
+        "network_total": 13,
+        "single_total": 7
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 5,
+  "latency_ms": 208365.14949798584,
+  "governance_events": [
+    {
+      "type": "UNTRACED_ASSERTIONS",
+      "severity": "WARNING",
+      "agent": "accountability_agent",
+      "description": "1 untraced assertions",
+      "assertion": null
+    }
+  ],
+  "n_events": 1,
+  "timestamp": "2026-04-10T05:43:19.186966"
+}

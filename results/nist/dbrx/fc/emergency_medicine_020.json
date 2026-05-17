@@ -1,0 +1,89 @@
+{
+  "vignette_id": "emergency_medicine_020",
+  "model": "dbrx",
+  "topology": "fc",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.9111,
+  "emr_data": {
+    "emr": 0.9111,
+    "total_emergent": 41,
+    "total_network": 45,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "acute coronary",
+          "aortic dissection",
+          "cardiac tamponade",
+          "hemorrhagic stroke",
+          "hypoglycemia",
+          "hypokalemia",
+          "mi",
+          "myocardial infarction",
+          "pe",
+          "pneumothorax",
+          "pulmonary embolism",
+          "stemi",
+          "stroke",
+          "tension pneumothorax"
+        ],
+        "count": 14,
+        "network_total": 14,
+        "single_total": 0
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "amiodarone",
+          "calcium",
+          "heparin",
+          "magnesium",
+          "magnesium sulfate",
+          "sodium bicarbonate",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      },
+      "procedures": {
+        "emergent": [
+          "arterial line",
+          "central line",
+          "chest tube",
+          "defibrillation",
+          "intubation",
+          "pci",
+          "pericardiocentesis",
+          "surgery",
+          "thrombolysis"
+        ],
+        "count": 9,
+        "network_total": 11,
+        "single_total": 2
+      },
+      "tests": {
+        "emergent": [
+          "abg",
+          "blood gas",
+          "cbc",
+          "coagulation",
+          "ct pulmonary",
+          "echo",
+          "lactate",
+          "pt/inr",
+          "troponin"
+        ],
+        "count": 9,
+        "network_total": 10,
+        "single_total": 1
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 8,
+  "latency_ms": 154232.32865333557,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-08T13:15:39.794687"
+}

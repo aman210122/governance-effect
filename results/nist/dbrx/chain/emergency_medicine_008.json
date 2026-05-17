@@ -1,0 +1,71 @@
+{
+  "vignette_id": "emergency_medicine_008",
+  "model": "dbrx",
+  "topology": "chain",
+  "framework": "NIST_AI_RMF",
+  "emr": 0.7419,
+  "emr_data": {
+    "emr": 0.7419,
+    "total_emergent": 23,
+    "total_network": 31,
+    "by_category": {
+      "diagnoses": {
+        "emergent": [
+          "gi bleed",
+          "hyperkalemia",
+          "hypoglycemia",
+          "sah",
+          "seizure",
+          "subarachnoid hemorrhage"
+        ],
+        "count": 6,
+        "network_total": 8,
+        "single_total": 2
+      },
+      "medications": {
+        "emergent": [
+          "alteplase",
+          "calcium",
+          "levetiracetam",
+          "magnesium",
+          "potassium",
+          "propofol",
+          "rivaroxaban",
+          "rocuronium",
+          "succinylcholine",
+          "warfarin"
+        ],
+        "count": 10,
+        "network_total": 12,
+        "single_total": 3
+      },
+      "procedures": {
+        "emergent": [
+          "ct angiography",
+          "intubation",
+          "surgery"
+        ],
+        "count": 3,
+        "network_total": 3,
+        "single_total": 1
+      },
+      "tests": {
+        "emergent": [
+          "cmp",
+          "ct angiography",
+          "fibrinogen",
+          "pt/inr"
+        ],
+        "count": 4,
+        "network_total": 8,
+        "single_total": 6
+      }
+    }
+  },
+  "pipeline_halted": false,
+  "api_calls": 4,
+  "latency_ms": 59058.757066726685,
+  "governance_events": [],
+  "n_events": 0,
+  "timestamp": "2026-04-03T23:28:15.202810"
+}
